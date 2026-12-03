@@ -121,3 +121,12 @@ export interface Progress {
 
 /** Progress bucket for the map: 0 = nothing owned yet, 1..5 = up to 20%, 40%, 60%, 80%, 100%. */
 export const progressStep = ({ owned, total }: Progress): number => (total === 0 || owned === 0 ? 0 : Math.min(5, Math.ceil((5 * owned) / total)));
+
+/** A scarf and the club it belongs to, by the scarf's id. */
+export function findScarf(store: Store, id: string): { scarf: Scarf; club: CatalogClub } | undefined {
+  for (const club of store.catalog.clubs) {
+    const scarf = club.scarves.find((s) => s.id === id);
+    if (scarf) return { scarf, club };
+  }
+  return undefined;
+}

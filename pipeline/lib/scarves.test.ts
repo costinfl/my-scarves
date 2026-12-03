@@ -4,7 +4,8 @@ import { join } from 'node:path';
 import sharp from 'sharp';
 import { afterAll, describe, expect, it } from 'vitest';
 import { dirSize, savePhoto } from './photos.ts';
-import { findClubs, nextScarfId, parsePrice, slug, thumbOf, checkScarfInput, makeScarf } from './scarves.ts';
+import { findClubs, nextScarfId, parsePrice, slug, thumbOf, checkScarfInput, editScarf, makeScarf, scarfInputOf } from './scarves.ts';
+import type { Scarf } from './types.ts';
 import type { Club } from './types.ts';
 
 const club = (qid: string, name: string): Club => ({ qid, name, association: 'ROU', leagues: [], stadiumIds: [] });
@@ -32,6 +33,73 @@ describe('ids and parsing', () => {
     expect(parsePrice('cheap')).toBeUndefined();
   });
   it('derives thumbnail paths', () => expect(thumbOf('x-1/2.jpg')).toBe('x-1/2.thumb.jpg'));
+});
+
+describe('makeScarf', () => {
+  it('keeps the game I was at as one match object, leaving out what I did not type', () => {
+    const s = makeScarf('rapid-1', 'Q1', { opponent: ' Dinamo ', competition: 'Liga I', score: '', date: '2024-05-12' }, []);
+    expect(s.match).toEqual({ opponent: 'Dinamo', competition: 'Liga I' });
+    expect(s.acquired).toEqual({ date: '2024-05-12' });
+  });
+
+  it('has no match key at all when no game was given', () => {
+    expect('match' in makeScarf('rapid-2', 'Q1', { place: 'Giulești', opponent: '  ' }, [])).toBe(false);
+  });
+});
+
+describe('editing a scarf', () => {
+  const full: Scarf = {
+    id: 'rapid-1',
+    clubQid: 'Q1',
+    status: 'wishlist',
+    type: 'match',
+    acquired: { date: '2024-05-12', place: 'Giulești' },
+    match: { opponent: 'Dinamo', competition: 'Liga I', score: '2-1' },
+    price: { amount: 49.9, currency: 'EUR' },
+    condition: 'good',
+    notes: 'from the Sud gate',
+    photos: ['rapid-1/1.jpg', 'rapid-1/3.jpg'],
+  };
+
+  it('fills the form with what is stored and reads it back unchanged', () => {
+    const input = scarfInputOf(full);
+    expect(input.price).toBe('49.9 EUR');
+    expect(checkScarfInput(input)).toBeUndefined();
+    expect(makeScarf(full.id, full.clubQid, input, full.photos!)).toEqual(full);
+    expect(editScarf([full], full.id, input, { remove: [], add: 0 }).changed).toBe(false);
+  });
+
+  it('changes status and fields, and empties the ones I cleared', () => {
+    const r = editScarf([full], 'rapid-1', { ...scarfInputOf(full), status: 'owned', place: '', score: '', notes: '' }, { remove: [], add: 0 });
+    expect(r.changed).toBe(true);
+    expect(r.scarf.status).toBe('owned');
+    expect(r.scarf.acquired).toEqual({ date: '2024-05-12' });
+    expect(r.scarf.match).toEqual({ opponent: 'Dinamo', competition: 'Liga I' });
+    expect('notes' in r.scarf).toBe(false);
+  });
+
+  it('numbers new photos after the highest existing one and never reuses a name', () => {
+    const r = editScarf([full], 'rapid-1', scarfInputOf(full), { remove: ['rapid-1/3.jpg'], add: 2 });
+    expect(r.added).toEqual(['rapid-1/4.jpg', 'rapid-1/5.jpg']);
+    expect(r.removed).toEqual(['rapid-1/3.jpg']);
+    expect(r.scarf.photos).toEqual(['rapid-1/1.jpg', 'rapid-1/4.jpg', 'rapid-1/5.jpg']);
+    expect(r.changed).toBe(true);
+  });
+
+  it('ignores photos the scarf no longer has, and leaves a scarf without photos without a photos key', () => {
+    const r = editScarf([full], 'rapid-1', scarfInputOf(full), { remove: ['rapid-1/9.jpg', 'rapid-1/1.jpg', 'rapid-1/3.jpg'], add: 0 });
+    expect(r.removed).toEqual(['rapid-1/1.jpg', 'rapid-1/3.jpg']);
+    expect('photos' in r.scarf).toBe(false);
+  });
+
+  it('keeps other scarves and fields I added by hand, and refuses a scarf that is gone', () => {
+    const other: Scarf = { id: 'rapid-2', clubQid: 'Q1', status: 'owned' };
+    const handmade = { ...full, vendor: 'eBay' } as Scarf;
+    const r = editScarf([other, handmade], 'rapid-1', { ...scarfInputOf(full), status: 'owned' }, { remove: [], add: 0 });
+    expect(r.scarves[0]).toBe(other);
+    expect((r.scarf as Scarf & { vendor: string }).vendor).toBe('eBay');
+    expect(() => editScarf([other], 'rapid-1', scarfInputOf(full), { remove: [], add: 0 })).toThrow(/no longer in scarves.json/);
+  });
 });
 
 describe('savePhoto', () => {

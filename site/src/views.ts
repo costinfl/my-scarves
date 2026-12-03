@@ -3,6 +3,7 @@ import type { CatalogClub, Filter, Store } from './data.ts';
 import { applyFilter, associationClubs, currentClubs, FILTERS, owned, packClubs, wallItems, wished, type Pack, type WallFilter } from './data.ts';
 import { FAMILIES, familiesOf } from './colours.ts';
 import { newPackForm, packMembershipForm } from './packs-edit.ts';
+import { formatDate, scarfCaption, scarfFacts } from './scarf-facts.ts';
 import { html, type Html } from './html.ts';
 import { href } from './router.ts';
 import { uefaBadgeUrl, uefaTeamUrl } from '../../pipeline/lib/uefa-id.ts';
@@ -172,16 +173,10 @@ export function leagueView(store: Store, qid: string, filter: Filter): Html {
   `;
 }
 
-function scarfDetails(s: Scarf): Html {
-  const facts = [
-    s.type,
-    s.acquired?.date && `acquired ${s.acquired.date}`,
-    s.acquired?.place && `at ${s.acquired.place}`,
-    s.price && `${s.price.amount} ${s.price.currency}`,
-    s.condition && `condition: ${s.condition}`,
-  ].filter(Boolean);
+function scarfDetails(s: Scarf, canEdit: boolean): Html {
   return html`<li class="scarf">
-    <p><span class="badge ${s.status === 'owned' ? 'owned' : 'wish'}">${s.status}</span> ${facts.join(' · ')}</p>
+    <p><span class="badge ${s.status === 'owned' ? 'owned' : 'wish'}">${s.status}</span> ${scarfFacts(s).join(' · ')}
+      ${canEdit && html`<a class="edit-link" href="${href.editScarf(s.id)}">Edit</a>`}</p>
     ${s.notes && html`<p>${s.notes}</p>`}
     ${s.photos?.length &&
     html`<div class="photos">
@@ -218,7 +213,7 @@ export function clubView(store: Store, qid: string, canEdit = false): Html {
       <h2>My scarves</h2>
       ${c.scarves.length === 0
         ? html`<p class="muted">No scarf yet.${canEdit && html` <a href="${href.addScarf(c.qid)}">Add one</a>.`}</p>`
-        : html`<ul class="scarves">${c.scarves.map(scarfDetails)}</ul>`}
+        : html`<ul class="scarves">${c.scarves.map((s) => scarfDetails(s, canEdit))}</ul>`}
     </section>
 
     <section>
@@ -299,7 +294,7 @@ export function statsView(store: Store): Html {
 
     ${recent.length > 0 &&
     html`<h2>Latest</h2>
-      <ul>${recent.map((s) => html`<li>${s.acquired!.date} · <a href="${href.club(s.club.qid)}">${s.club.name}</a>${s.type && ` · ${s.type}`}</li>`)}</ul>`}
+      <ul>${recent.map((s) => html`<li>${formatDate(s.acquired!.date!)} · <a href="${href.club(s.club.qid)}">${s.club.name}</a>${s.type && ` · ${s.type}`}</li>`)}</ul>`}
   `;
 }
 
@@ -338,7 +333,8 @@ export function wallView(store: Store, f: WallFilter): Html {
                     ${photo ? html`<img src="${thumbUrl(photo)}" alt="Scarf of ${club.name}" loading="lazy">` : scarfBand(club, 'tile-band')}
                     ${scarfBand(club, 'thin')}
                     <strong>${club.name}</strong>
-                    <span class="muted">${club.home ?? club.association}${scarf.acquired?.date && ` · ${scarf.acquired.date}`}</span>
+                    <span class="muted">${club.home ?? club.association}${scarf.acquired?.date && ` · ${formatDate(scarf.acquired.date)}`}</span>
+                    ${scarfCaption(scarf) && html`<span class="muted caption" title="${scarfFacts(scarf).join(' · ')}">${scarfCaption(scarf)}</span>`}
                   </a></li>`;
                 })}
               </ul>`}`}

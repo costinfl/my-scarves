@@ -4,6 +4,7 @@
 //   npm run add-scarf -- --club "Rapid" --photo ~/Pictures/rapid.jpg [--photo back.jpg]
 //        [--status owned|wishlist] [--type match|vintage|supporter|other]
 //        [--date 2024-05-12] [--place "Giulești"] [--price "50 RON"] [--condition good] [--notes "..."]
+//        [--opponent "Dinamo"] [--competition "Liga I"] [--score "2-1"]   (the game, if I got it at one)
 // This is my own tool for my own collection; the import/enrichment pipeline never writes there.
 import { existsSync, rmSync } from 'node:fs';
 import { homedir } from 'node:os';
@@ -26,6 +27,9 @@ const { values: opts } = parseArgs({
     type: { type: 'string' },
     date: { type: 'string' },
     place: { type: 'string' },
+    opponent: { type: 'string' },
+    competition: { type: 'string' },
+    score: { type: 'string' },
     price: { type: 'string' },
     condition: { type: 'string' },
     notes: { type: 'string' },
@@ -70,9 +74,9 @@ while (!club) {
 }
 
 // Status and the other fields
-const { type, date, place, price, condition, notes } = opts;
+const { type, date, place, opponent, competition, score, price, condition, notes } = opts;
 const input: ScarfInput = {
-  type, date, place, price, condition, notes,
+  type, date, place, opponent, competition, score, price, condition, notes,
   status: opts.status ?? (interactive && !opts.club ? await ask('Status [owned]/wishlist: ') : undefined),
 };
 const invalid = checkScarfInput(input);

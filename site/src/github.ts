@@ -123,7 +123,7 @@ async function call<T>(c: GitHubConfig, path: string, init: RequestInit = {}): P
   return (await res.json()) as T;
 }
 
-export type FileChange = { path: string; text: string } | { path: string; blobSha: string };
+export type FileChange = { path: string; text: string } | { path: string; blobSha: string } | { path: string; remove: true };
 
 /** Uploads binary content once; the returned sha is used in the commit's tree. */
 export async function createBlob(c: GitHubConfig, bytes: Uint8Array): Promise<string> {
@@ -152,7 +152,13 @@ export async function commitFiles(
       method: 'POST',
       body: JSON.stringify({
         base_tree: base,
-        tree: files.map((f) => ({ path: f.path, mode: '100644', type: 'blob', ...('blobSha' in f ? { sha: f.blobSha } : { content: f.text }) })),
+        // A tree entry with sha null deletes the file.
+        tree: files.map((f) => ({
+          path: f.path,
+          mode: '100644',
+          type: 'blob',
+          ...('remove' in f ? { sha: null } : 'blobSha' in f ? { sha: f.blobSha } : { content: f.text }),
+        })),
       }),
     });
     const commit = await call<{ sha: string }>(c, '/git/commits', { method: 'POST', body: JSON.stringify({ message, tree: tree.sha, parents: [head] }) });
