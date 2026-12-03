@@ -87,13 +87,14 @@ describe('commitFiles', () => {
     await commitFiles(config, 'Add scarf', async (read) => {
       const text = await read('data/collection/scarves.json');
       seen.push(text);
-      return [{ path: 'assets/photos/x-1/1.jpg', blobSha: 'b1' }, { path: 'data/collection/scarves.json', text: `${text}+1` }];
+      return [{ path: 'assets/photos/x-1/1.jpg', blobSha: 'b1' }, { path: 'assets/photos/x-1/2.jpg', remove: true }, { path: 'data/collection/scarves.json', text: `${text}+1` }];
     });
     expect(seen).toEqual(['scarves at c1', 'scarves at c2']);
     expect(trees[1]).toEqual({
       base_tree: 'tree-of-c2',
       tree: [
         { path: 'assets/photos/x-1/1.jpg', mode: '100644', type: 'blob', sha: 'b1' },
+        { path: 'assets/photos/x-1/2.jpg', mode: '100644', type: 'blob', sha: null },
         { path: 'data/collection/scarves.json', mode: '100644', type: 'blob', content: 'scarves at c2+1' },
       ],
     });

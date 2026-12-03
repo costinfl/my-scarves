@@ -7,6 +7,7 @@ export type Route =
   | { view: 'club'; qid: string }
   | { view: 'edit'; qid: string }
   | { view: 'addScarf'; qid: string }
+  | { view: 'editScarf'; id: string }
   | { view: 'settings' }
   | { view: 'map'; mode: 'stadiums' | 'countries' }
   | { view: 'stats' }
@@ -32,6 +33,8 @@ export function parseRoute(hash: string): Route {
       return value ? { view: 'edit', qid: value } : { view: 'notFound' };
     case 'add-scarf':
       return value ? { view: 'addScarf', qid: value } : { view: 'notFound' };
+    case 'edit-scarf':
+      return value ? { view: 'editScarf', id: value } : { view: 'notFound' };
     case 'settings':
       return { view: 'settings' };
     case 'map':
@@ -58,6 +61,7 @@ export const href = {
   club: (qid: string) => `#/club/${qid}`,
   edit: (qid: string) => `#/edit/${qid}`,
   addScarf: (qid: string) => `#/add-scarf/${qid}`,
+  editScarf: (id: string) => `#/edit-scarf/${encodeURIComponent(id)}`,
   settings: () => '#/settings',
   map: () => '#/map',
   progressMap: () => '#/map/countries',

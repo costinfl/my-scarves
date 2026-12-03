@@ -173,9 +173,10 @@ export function leagueView(store: Store, qid: string, filter: Filter): Html {
   `;
 }
 
-function scarfDetails(s: Scarf): Html {
+function scarfDetails(s: Scarf, canEdit: boolean): Html {
   return html`<li class="scarf">
-    <p><span class="badge ${s.status === 'owned' ? 'owned' : 'wish'}">${s.status}</span> ${scarfFacts(s).join(' · ')}</p>
+    <p><span class="badge ${s.status === 'owned' ? 'owned' : 'wish'}">${s.status}</span> ${scarfFacts(s).join(' · ')}
+      ${canEdit && html`<a class="edit-link" href="${href.editScarf(s.id)}">Edit</a>`}</p>
     ${s.notes && html`<p>${s.notes}</p>`}
     ${s.photos?.length &&
     html`<div class="photos">
@@ -212,7 +213,7 @@ export function clubView(store: Store, qid: string, canEdit = false): Html {
       <h2>My scarves</h2>
       ${c.scarves.length === 0
         ? html`<p class="muted">No scarf yet.${canEdit && html` <a href="${href.addScarf(c.qid)}">Add one</a>.`}</p>`
-        : html`<ul class="scarves">${c.scarves.map(scarfDetails)}</ul>`}
+        : html`<ul class="scarves">${c.scarves.map((s) => scarfDetails(s, canEdit))}</ul>`}
     </section>
 
     <section>

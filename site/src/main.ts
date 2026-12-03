@@ -1,13 +1,13 @@
 import './style.css';
 import type { Scarf } from '../../pipeline/lib/types.ts';
-import { associationClubs, FILTERS, loadStore, owned, replacePacks, type Filter, type Pack, type Store, type WallFilter } from './data.ts';
+import { associationClubs, FILTERS, findScarf, loadStore, owned, replacePacks, type Filter, type Pack, type Store, type WallFilter } from './data.ts';
 import { html } from './html.ts';
 import { href, parseRoute, type Route } from './router.ts';
 import { buildSearch } from './search.ts';
 import { collectEdit, editorView, mountEditor } from './editor.ts';
-import { checkAccess, commitFiles, createBlob, DEFAULT_REPO, GitHubError, loadConfig, saveConfig, updateFile } from './github.ts';
-import { checkScarfInput, makeScarf, PHOTO_SIZE, THUMB_SIZE, thumbOf } from '../../pipeline/lib/scarves.ts';
-import { appendScarf, photoPaths, PHOTOS_DIR, previewPhotos, readScarfForm, resizeToJpeg, scarfFormView, scarfIdFor, SCARVES_PATH } from './scarf-form.ts';
+import { checkAccess, commitFiles, createBlob, DEFAULT_REPO, GitHubError, loadConfig, saveConfig, updateFile, type GitHubConfig } from './github.ts';
+import { checkScarfInput, editScarf, makeScarf, PHOTO_SIZE, THUMB_SIZE, thumbOf } from '../../pipeline/lib/scarves.ts';
+import { appendScarf, applyScarfEdit, photoPaths, PHOTOS_DIR, previewPhotos, readScarfForm, resizeToJpeg, scarfFormView, scarfIdFor, SCARVES_PATH } from './scarf-form.ts';
 import { applyEdit, OVERRIDES_PATH, type Edit } from './overrides.ts';
 import { addPack, PACKS_PATH, setMembership, slugify } from './packs-edit.ts';
 import {
@@ -97,6 +97,9 @@ async function main() {
     } else if (form.id === 'scarf-form') {
       e.preventDefault();
       void saveScarf(store, form);
+    } else if (form.id === 'scarf-edit-form') {
+      e.preventDefault();
+      void saveScarfEdit(store, form);
     } else if (form.id === 'packs-form') {
       e.preventDefault();
       void savePackMembership(store, form).then((ok) => ok && render());
@@ -114,9 +117,13 @@ async function main() {
     render();
     status('Token removed from this browser.');
   });
+  // A message like "Nothing changed." is about the form as it was; clear it as soon as the form changes.
+  app.addEventListener('input', (e) => {
+    if ((e.target as HTMLElement).closest('#scarf-edit-form')) status('');
+  });
   app.addEventListener('change', (e) => {
     const target = e.target as HTMLInputElement;
-    if (target.name === 'photos' && target.form?.id === 'scarf-form') previewPhotos(target, app.querySelector('#photo-preview')!);
+    if (target.name === 'photos' && (target.form?.id === 'scarf-form' || target.form?.id === 'scarf-edit-form')) previewPhotos(target, app.querySelector('#photo-preview')!);
     if (target.id === 'wall-country' || target.id === 'wall-colour' || target.id === 'wall-pack') {
       if (target.id === 'wall-country') wall.country = target.value;
       else if (target.id === 'wall-pack') wall.pack = target.value;
@@ -164,6 +171,10 @@ function view(store: Store, route: Route, search: (q: string) => ReturnType<Retu
       return editView(store, route.qid, (c) => editorView(c), !!loadConfig());
     case 'addScarf':
       return editView(store, route.qid, scarfFormView, !!loadConfig(), 'Add a scarf');
+    case 'editScarf': {
+      const found = findScarf(store, route.id);
+      return found ? editView(store, found.club.qid, (c) => scarfFormView(c, found.scarf), !!loadConfig(), 'Edit scarf') : notFoundView();
+    }
     case 'settings':
       return settingsView(loadConfig(), { repo: DEFAULT_REPO });
     case 'map':
@@ -233,6 +244,25 @@ async function saveEdit(store: Store, form: HTMLFormElement): Promise<void> {
   }
 }
 
+/**
+ * Resizes each photo (full size plus thumbnail) in the browser and uploads both as blobs. Blobs don't depend on the
+ * scarf id, so they are uploaded once even if the commit that uses them has to be retried.
+ */
+async function uploadPhotos(config: GitHubConfig, files: File[]): Promise<{ full: string; thumb: string }[]> {
+  const blobs: { full: string; thumb: string }[] = [];
+  for (const [i, file] of files.entries()) {
+    status(`Resizing and uploading photo ${i + 1} of ${files.length}…`);
+    let full: Uint8Array, thumb: Uint8Array;
+    try {
+      [full, thumb] = [await resizeToJpeg(file, PHOTO_SIZE, 0.82), await resizeToJpeg(file, THUMB_SIZE, 0.75)];
+    } catch {
+      throw new Error(`this browser cannot read ${file.name}; save it as JPEG or PNG and try again`);
+    }
+    blobs.push({ full: await createBlob(config, full), thumb: await createBlob(config, thumb) });
+  }
+  return blobs;
+}
+
 /** Resizes the photos, then commits them with the new scarves.json entry in one commit. */
 async function saveScarf(store: Store, form: HTMLFormElement): Promise<void> {
   const config = loadConfig();
@@ -247,18 +277,7 @@ async function saveScarf(store: Store, form: HTMLFormElement): Promise<void> {
   const button = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
   button.disabled = true;
   try {
-    // Blobs don't depend on the scarf id, so they are uploaded once even if the commit is retried.
-    const blobs: { full: string; thumb: string }[] = [];
-    for (const [i, file] of files.entries()) {
-      status(`Resizing and uploading photo ${i + 1} of ${files.length}…`);
-      let full: Uint8Array, thumb: Uint8Array;
-      try {
-        [full, thumb] = [await resizeToJpeg(file, PHOTO_SIZE, 0.82), await resizeToJpeg(file, THUMB_SIZE, 0.75)];
-      } catch {
-        throw new Error(`this browser cannot read ${file.name}; save it as JPEG or PNG and try again`);
-      }
-      blobs.push({ full: await createBlob(config, full), thumb: await createBlob(config, thumb) });
-    }
+    const blobs = await uploadPhotos(config, files);
     status('Saving…');
     let scarf: Scarf | undefined;
     await commitFiles(config, `Add scarf: ${club.name} (${club.qid}), ${input.status || 'owned'}`, async (read) => {
@@ -341,6 +360,62 @@ async function saveNewPack(store: Store, form: HTMLFormElement): Promise<void> {
   const id = String(data.get('slug') ?? '').trim() || slugify(name);
   const description = String(data.get('description') ?? '');
   if (await savePacks(store, form, (text) => addPack(text, { id, name, description }), `New pack: ${name}`)) location.hash = href.pack(id);
+}
+
+/**
+ * Saves the edit form: the fields, new photos (uploaded first) and photos ticked for removal, in one commit. The change
+ * is applied to scarves.json as it is at the branch head, so edits made elsewhere in the meantime are kept.
+ */
+async function saveScarfEdit(store: Store, form: HTMLFormElement): Promise<void> {
+  const config = loadConfig();
+  const found = findScarf(store, form.dataset.scarf!);
+  if (!config || !found) return;
+  const { club, scarf: before } = found;
+  const { input, files, removed } = readScarfForm(form);
+  const invalid = checkScarfInput(input);
+  if (invalid) {
+    status(invalid);
+    return;
+  }
+  if (!editScarf([before], before.id, input, { remove: removed, add: files.length }).changed) {
+    status('Nothing changed.');
+    return;
+  }
+  const button = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
+  button.disabled = true;
+  try {
+    const blobs = await uploadPhotos(config, files);
+    status('Saving…');
+    let saved: ReturnType<typeof applyScarfEdit> | undefined;
+    await commitFiles(config, `Edit scarf: ${club.name} (${before.id})`, async (read) => {
+      saved = applyScarfEdit(await read(SCARVES_PATH), before.id, input, { remove: removed, add: blobs.length });
+      return [
+        ...saved.added.flatMap((p, i) => [
+          { path: `${PHOTOS_DIR}/${p}`, blobSha: blobs[i]!.full },
+          { path: `${PHOTOS_DIR}/${thumbOf(p)}`, blobSha: blobs[i]!.thumb },
+        ]),
+        ...saved.removed.flatMap((p) => [
+          { path: `${PHOTOS_DIR}/${p}`, remove: true as const },
+          { path: `${PHOTOS_DIR}/${thumbOf(p)}`, remove: true as const },
+        ]),
+        { path: SCARVES_PATH, text: saved.text },
+      ];
+    });
+    // Shown right away; new photos are served only after the redeploy, so they are left out until then.
+    if (saved) {
+      const shown = (saved.scarf.photos ?? []).filter((p) => !saved!.added.includes(p));
+      club.scarves[club.scarves.findIndex((s) => s.id === before.id)] = { ...saved.scarf, photos: shown.length ? shown : undefined };
+    }
+    notice = `Saved. The site rebuilds in a couple of minutes${files.length ? '; reload then to see the new photos' : ''}.`;
+    location.hash = href.club(club.qid);
+  } catch (e) {
+    button.disabled = false;
+    status(
+      e instanceof GitHubError && e.status === 401
+        ? 'GitHub rejected the token (expired or revoked). Set a new one in Settings.'
+        : `Not saved: ${e instanceof Error ? e.message : String(e)}`,
+    );
+  }
 }
 
 /** Mirrors a saved edit in the loaded catalogue, so the page reflects it before the redeploy. */

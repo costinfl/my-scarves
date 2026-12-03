@@ -17,6 +17,8 @@ describe('parseRoute', () => {
     ['#/pack', { view: 'notFound' }],
     ['#/edit/Q245162', { view: 'edit', qid: 'Q245162' }],
     ['#/add-scarf/Q245162', { view: 'addScarf', qid: 'Q245162' }],
+    ['#/edit-scarf/fc-rapid-bucuresti-2', { view: 'editScarf', id: 'fc-rapid-bucuresti-2' }],
+    ['#/edit-scarf', { view: 'notFound' }],
     ['#/settings', { view: 'settings' }],
     ['#/search/Bra%C8%99ov', { view: 'search', query: 'Brașov' }],
     ['#/club', { view: 'notFound' }],
