@@ -7,7 +7,7 @@ import { buildSearch } from './search.ts';
 import { collectEdit, editorView, mountEditor } from './editor.ts';
 import { checkAccess, commitFiles, createBlob, DEFAULT_REPO, GitHubError, loadConfig, saveConfig, updateFile, type GitHubConfig } from './github.ts';
 import { checkScarfInput, editScarf, makeScarf, PHOTO_SIZE, THUMB_SIZE, thumbOf } from '../../pipeline/lib/scarves.ts';
-import { appendScarf, applyScarfDelete, applyScarfEdit, photoPaths, PHOTOS_DIR, previewPhotos, readScarfForm, resizeToJpeg, scarfFormView, scarfIdFor, SCARVES_PATH } from './scarf-form.ts';
+import { addPendingPhotos, appendScarf, applyScarfDelete, applyScarfEdit, discardPendingPhoto, photoPaths, PHOTOS_DIR, readScarfForm, releasePreviews, resizeToJpeg, scarfFormView, scarfIdFor, SCARVES_PATH } from './scarf-form.ts';
 import { applyEdit, OVERRIDES_PATH, type Edit } from './overrides.ts';
 import { addPack, PACKS_PATH, setMembership, slugify } from './packs-edit.ts';
 import {
@@ -60,6 +60,7 @@ async function main() {
     const route = parseRoute(location.hash);
     disposeMap?.();
     disposeMap = undefined;
+    releasePreviews(app);
     if (route.view !== 'search') searchInput.value = '';
     app.innerHTML = (notice ? html`<p class="notice" role="status">${notice}</p>` : html``).value + view(store, route, search).value;
     const editor = app.querySelector<HTMLFormElement>('#editor');
@@ -117,7 +118,11 @@ async function main() {
     render();
     status('Token removed from this browser.');
   });
-  app.addEventListener('click', (e) => scarfEditClick(store, e.target as HTMLElement));
+  app.addEventListener('click', (e) => {
+    const drop = (e.target as HTMLElement).closest<HTMLButtonElement>('button[data-photo-drop]');
+    if (drop?.form) discardPendingPhoto(drop.form, Number(drop.dataset.photoDrop));
+    scarfEditClick(store, e.target as HTMLElement);
+  });
   // A message like "Nothing changed." is about the form as it was; clear it as soon as the form changes.
   app.addEventListener('input', (e) => {
     const target = e.target as HTMLElement;
@@ -130,7 +135,11 @@ async function main() {
   });
   app.addEventListener('change', (e) => {
     const target = e.target as HTMLInputElement;
-    if (target.name === 'photos' && (target.form?.id === 'scarf-form' || target.form?.id === 'scarf-edit-form')) previewPhotos(target, app.querySelector('#photo-preview')!);
+    if (target.dataset.photoSource !== undefined && target.form) {
+      // Collect what was picked or taken, then empty the input so the same file can be chosen again.
+      addPendingPhotos(target.form, [...(target.files ?? [])]);
+      target.value = '';
+    }
     if (target.id === 'wall-country' || target.id === 'wall-colour' || target.id === 'wall-pack') {
       if (target.id === 'wall-country') wall.country = target.value;
       else if (target.id === 'wall-pack') wall.pack = target.value;

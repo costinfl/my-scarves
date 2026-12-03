@@ -52,8 +52,7 @@ export function scarfFormView(c: CatalogClub, existing?: Scarf): Html {
           )}
         </div>
         <p class="muted">The first photo is the cover: it is the one the wall and the club lists show. New photos are added last.</p>`}
-        <label class="row">${existing ? 'Add photos' : 'Photos'} <input type="file" name="photos" accept="image/*" multiple></label>
-        <div class="photos" id="photo-preview"></div>
+        ${photoPicker(existing ? 'Add photos' : 'Photos')}
       </fieldset>
       <fieldset>
         <legend>Details <small class="muted">(optional)</small></legend>
@@ -84,6 +83,25 @@ export function scarfFormView(c: CatalogClub, existing?: Scarf): Html {
   `;
 }
 
+/**
+ * The two ways to add photos, built as labels around hidden file inputs so a tap opens the picker natively (no script
+ * has to call click(), which is the most dependable way on phones). "Take photo" asks for the rear camera with
+ * capture="environment" and is shown only on touch screens, where it opens the camera app; on a desktop the attribute
+ * is ignored anyway. "Choose photos" opens the library and takes several at once. Everything picked is collected in a
+ * list (see addPendingPhotos), so several shots can go into one scarf.
+ */
+function photoPicker(title: string): Html {
+  return html`<div class="photo-picker">
+    <span>${title}</span>
+    <label class="button camera-only">Take photo
+      <input type="file" accept="image/*" capture="environment" data-photo-source="camera" class="visually-hidden"></label>
+    <label class="button">Choose photos
+      <input type="file" accept="image/*" multiple data-photo-source="library" class="visually-hidden"></label>
+  </div>
+  <div class="photos" id="photo-preview"></div>
+  <p class="muted" id="photo-count" aria-live="polite"></p>`;
+}
+
 const photoThumbUrl = (path: string) => `${import.meta.env.BASE_URL}photos/${thumbOf(path)}`;
 
 export function readScarfForm(form: HTMLFormElement): { input: ScarfInput; files: File[]; removed: string[]; order: string[]; club: string } {
@@ -102,7 +120,7 @@ export function readScarfForm(form: HTMLFormElement): { input: ScarfInput; files
       condition: text('condition'),
       notes: text('notes'),
     },
-    files: data.getAll('photos').filter((f): f is File => f instanceof File && f.size > 0),
+    files: pendingPhotos(form),
     removed: data.getAll('remove').map(String),
     // The existing photos in the order they are on screen (the order buttons move the elements).
     order: data.getAll('photo').map(String),
@@ -111,12 +129,56 @@ export function readScarfForm(form: HTMLFormElement): { input: ScarfInput; files
   };
 }
 
-/** Shows thumbnails of the chosen files before saving. */
-export function previewPhotos(input: HTMLInputElement, target: HTMLElement): void {
-  for (const img of target.querySelectorAll('img')) URL.revokeObjectURL(img.src);
-  target.replaceChildren(
-    ...[...(input.files ?? [])].map((f) => Object.assign(document.createElement('img'), { src: URL.createObjectURL(f), alt: f.name })),
+/** The photos picked or taken so far, per form. A new form (every page render) starts empty. */
+const pending = new WeakMap<HTMLFormElement, File[]>();
+
+export const pendingPhotos = (form: HTMLFormElement): File[] => pending.get(form) ?? [];
+
+/** Same file twice (picked again from the library) counts once; a name alone is not enough, phones reuse "image.jpg". */
+const sameFile = (a: File, b: File) => a.name === b.name && a.size === b.size && a.lastModified === b.lastModified;
+
+/** `current` plus the files of `added` that are not already in it, in the order they were picked. */
+export function mergePhotos(current: File[], added: File[]): File[] {
+  const merged = [...current];
+  for (const f of added) if (!merged.some((m) => sameFile(m, f))) merged.push(f);
+  return merged;
+}
+
+export function addPendingPhotos(form: HTMLFormElement, files: File[]): void {
+  pending.set(form, mergePhotos(pendingPhotos(form), files));
+  showPendingPhotos(form);
+}
+
+export function discardPendingPhoto(form: HTMLFormElement, index: number): void {
+  pending.set(form, pendingPhotos(form).filter((_, i) => i !== index));
+  showPendingPhotos(form);
+}
+
+/** Thumbnails of the photos waiting to be saved, each with a Discard button. */
+function showPendingPhotos(form: HTMLFormElement): void {
+  const box = form.querySelector<HTMLElement>('#photo-preview');
+  const count = form.querySelector<HTMLElement>('#photo-count');
+  if (!box || !count) return;
+  releasePreviews(box);
+  const files = pendingPhotos(form);
+  box.replaceChildren(
+    ...files.map((file, i) => {
+      const figure = document.createElement('figure');
+      figure.className = 'photo-edit';
+      const img = Object.assign(document.createElement('img'), { alt: `New photo ${i + 1}`, src: URL.createObjectURL(file) });
+      img.dataset.objectUrl = img.src;
+      const drop = Object.assign(document.createElement('button'), { type: 'button', textContent: 'Discard' });
+      drop.dataset.photoDrop = String(i);
+      figure.append(img, drop);
+      return figure;
+    }),
   );
+  count.textContent = files.length === 0 ? '' : `${files.length} new photo${files.length === 1 ? '' : 's'} will be added when you save.`;
+}
+
+/** Frees the memory behind preview thumbnails (an object URL keeps its file alive until it is revoked). */
+export function releasePreviews(root: ParentNode): void {
+  for (const img of root.querySelectorAll<HTMLImageElement>('img[data-object-url]')) URL.revokeObjectURL(img.dataset.objectUrl!);
 }
 
 /** Decodes an image, applies its EXIF rotation and re-encodes it as JPEG (which drops all metadata). */

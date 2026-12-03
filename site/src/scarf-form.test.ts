@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { appendScarf, applyScarfDelete, applyScarfEdit, photoPaths, scarfIdFor } from './scarf-form.ts';
+import { appendScarf, applyScarfDelete, applyScarfEdit, mergePhotos, photoPaths, scarfIdFor } from './scarf-form.ts';
 
 describe('scarf form helpers', () => {
   it('appends to scarves.json, starting from a missing file', () => {
@@ -55,5 +55,30 @@ describe('applyScarfDelete', () => {
   it('refuses a scarf that is not there', () => {
     expect(() => applyScarfDelete(file([b]), 'a-1')).toThrow(/no longer in scarves.json/);
     expect(() => applyScarfDelete('', 'a-1')).toThrow(/no longer in scarves.json/);
+  });
+});
+
+describe('mergePhotos', () => {
+  const photo = (name: string, bytes: number, modified: number) => new File([new Uint8Array(bytes)], name, { lastModified: modified });
+
+  it('collects shots in the order they were taken', () => {
+    const a = photo('image.jpg', 10, 1);
+    const b = photo('image.jpg', 20, 2);
+    const c = photo('IMG_1.jpg', 30, 3);
+    expect(mergePhotos(mergePhotos([], [a]), [b, c])).toEqual([a, b, c]);
+  });
+
+  it('counts the same file picked twice once, but not two different shots that share the name "image.jpg"', () => {
+    const a = photo('image.jpg', 10, 1);
+    const sameAgain = photo('image.jpg', 10, 1);
+    const otherShot = photo('image.jpg', 12, 5);
+    expect(mergePhotos([a], [sameAgain, otherShot])).toEqual([a, otherShot]);
+    expect(mergePhotos([a], [sameAgain])).toHaveLength(1);
+  });
+
+  it('does not change the list it was given', () => {
+    const current = [photo('a.jpg', 1, 1)];
+    mergePhotos(current, [photo('b.jpg', 2, 2)]);
+    expect(current).toHaveLength(1);
   });
 });
