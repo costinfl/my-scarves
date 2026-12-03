@@ -136,6 +136,11 @@ export interface PhotoEdit {
   remove: string[];
   /** How many new photos are being added. */
   add: number;
+  /**
+   * The wanted order of the scarf's existing photos (the first is the cover). A photo missing from the list keeps its
+   * place after the listed ones, so a photo added elsewhere since the page loaded is not lost; unknown paths are ignored.
+   */
+  order?: string[];
 }
 
 export interface ScarfEdit {
@@ -149,19 +154,41 @@ export interface ScarfEdit {
   changed: boolean;
 }
 
+/** The scarf's photos in the wanted order: those in `order` first, then any others in their stored order. */
+function inOrder(current: string[], order: string[] = []): string[] {
+  const wanted = [...new Set(order)].filter((p) => current.includes(p));
+  return [...wanted, ...current.filter((p) => !wanted.includes(p))];
+}
+
 /**
- * Applies the edit form to one scarf in the list. The id, club and any fields I added by hand stay; every field the
- * form knows is replaced by what was typed (an emptied field is removed, like when adding).
+ * Applies the edit form to one scarf in the list. The id and any fields I added by hand stay; every field the form
+ * knows is replaced by what was typed (an emptied field is removed, like when adding). `clubQid` moves the scarf to
+ * another club: the id, and so the photo folder, stay as they are.
  */
-export function editScarf(scarves: Scarf[], id: string, input: ScarfInput, photos: PhotoEdit): ScarfEdit {
+export function editScarf(scarves: Scarf[], id: string, input: ScarfInput, photos: PhotoEdit, clubQid?: string): ScarfEdit {
   const at = scarves.findIndex((s) => s.id === id);
   if (at < 0) throw new Error(`The scarf ${id} is no longer in scarves.json`);
   const before = scarves[at]!;
   const current = before.photos ?? [];
+  const ordered = inOrder(current, photos.order);
   const removed = photos.remove.filter((p) => current.includes(p));
   const highest = Math.max(0, ...current.map((p) => Number(/(\d+)\.jpg$/.exec(p)?.[1] ?? 0)));
   const added = Array.from({ length: photos.add }, (_, i) => `${id}/${highest + i + 1}.jpg`);
   const extras = Object.fromEntries(Object.entries(before).filter(([k]) => !KNOWN_KEYS.includes(k)));
-  const scarf: Scarf = { ...makeScarf(id, before.clubQid, input, [...current.filter((p) => !removed.includes(p)), ...added]), ...extras };
+  const scarf: Scarf = { ...makeScarf(id, clubQid || before.clubQid, input, [...ordered.filter((p) => !removed.includes(p)), ...added]), ...extras };
   return { scarves: scarves.map((s, i) => (i === at ? scarf : s)), scarf, added, removed, changed: canonical(scarf) !== canonical(before) };
+}
+
+export interface ScarfRemoval {
+  scarves: Scarf[];
+  scarf: Scarf;
+  /** The photo paths that went with it (the files, and their thumbnails, are deleted). */
+  photos: string[];
+}
+
+/** Takes one scarf out of the list; its photos are reported so their files can be deleted in the same commit. */
+export function removeScarf(scarves: Scarf[], id: string): ScarfRemoval {
+  const scarf = scarves.find((s) => s.id === id);
+  if (!scarf) throw new Error(`The scarf ${id} is no longer in scarves.json`);
+  return { scarves: scarves.filter((s) => s !== scarf), scarf, photos: scarf.photos ?? [] };
 }

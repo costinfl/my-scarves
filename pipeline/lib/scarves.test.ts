@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import sharp from 'sharp';
 import { afterAll, describe, expect, it } from 'vitest';
 import { dirSize, savePhoto } from './photos.ts';
-import { findClubs, nextScarfId, parsePrice, slug, thumbOf, checkScarfInput, editScarf, makeScarf, scarfInputOf } from './scarves.ts';
+import { findClubs, nextScarfId, parsePrice, slug, thumbOf, checkScarfInput, editScarf, makeScarf, removeScarf, scarfInputOf } from './scarves.ts';
 import type { Scarf } from './types.ts';
 import type { Club } from './types.ts';
 
@@ -99,6 +99,41 @@ describe('editing a scarf', () => {
     expect(r.scarves[0]).toBe(other);
     expect((r.scarf as Scarf & { vendor: string }).vendor).toBe('eBay');
     expect(() => editScarf([other], 'rapid-1', scarfInputOf(full), { remove: [], add: 0 })).toThrow(/no longer in scarves.json/);
+  });
+});
+
+describe('moving, reordering and deleting', () => {
+  const three: Scarf = { id: 'rapid-1', clubQid: 'Q1', status: 'owned', notes: 'n', photos: ['rapid-1/1.jpg', 'rapid-1/2.jpg', 'rapid-1/3.jpg'] };
+  const same = scarfInputOf(three);
+
+  it('moves a scarf to another club and keeps its id, photos and everything else', () => {
+    const r = editScarf([three], 'rapid-1', same, { remove: [], add: 0 }, 'Q2');
+    expect(r.scarf).toEqual({ ...three, clubQid: 'Q2' });
+    expect(r.changed).toBe(true);
+    expect(editScarf([three], 'rapid-1', same, { remove: [], add: 0 }, 'Q1').changed).toBe(false);
+    expect(editScarf([three], 'rapid-1', same, { remove: [], add: 0 }, '').scarf.clubQid).toBe('Q1');
+  });
+
+  it('puts the photos in the wanted order, the first being the cover', () => {
+    const r = editScarf([three], 'rapid-1', same, { remove: [], add: 0, order: ['rapid-1/3.jpg', 'rapid-1/1.jpg', 'rapid-1/2.jpg'] });
+    expect(r.scarf.photos).toEqual(['rapid-1/3.jpg', 'rapid-1/1.jpg', 'rapid-1/2.jpg']);
+    expect(r.changed).toBe(true);
+    expect(editScarf([three], 'rapid-1', same, { remove: [], add: 0, order: three.photos }).changed).toBe(false);
+  });
+
+  it('keeps a photo the page did not know about, ignores unknown paths, and puts new photos last', () => {
+    const r = editScarf([three], 'rapid-1', same, { remove: ['rapid-1/2.jpg'], add: 1, order: ['rapid-1/3.jpg', 'rapid-1/9.jpg', 'rapid-1/3.jpg'] });
+    expect(r.scarf.photos).toEqual(['rapid-1/3.jpg', 'rapid-1/1.jpg', 'rapid-1/4.jpg']);
+    expect(r.added).toEqual(['rapid-1/4.jpg']);
+  });
+
+  it('removes one scarf, reports its photos, and refuses one that is gone', () => {
+    const other: Scarf = { id: 'rapid-2', clubQid: 'Q1', status: 'wishlist' };
+    const r = removeScarf([other, three], 'rapid-1');
+    expect(r.scarves).toEqual([other]);
+    expect(r.photos).toEqual(three.photos);
+    expect(removeScarf([other], 'rapid-2').photos).toEqual([]);
+    expect(() => removeScarf([other], 'rapid-1')).toThrow(/no longer in scarves.json/);
   });
 });
 
