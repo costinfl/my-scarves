@@ -383,6 +383,7 @@ footer {
   margin: 0.35rem 0;
 }
 .editor input[type='text'],
+.editor input[type='search'],
 .editor input[type='url'],
 .editor input[type='password'],
 .editor textarea {
@@ -631,4 +632,66 @@ button.primary:disabled {
 .edit-link {
   margin-left: 0.5rem;
   font-size: 0.85rem;
+}
+/* Edit scarf: photo order controls, club picker, delete. */
+.photo-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+.photo-controls button {
+  min-width: 2.25rem;
+  min-height: 2.25rem;
+}
+#photo-order .photo-edit {
+  position: relative;
+}
+/* The cover label sits on the photo's corner, so it doesn't push the first photo down. */
+#photo-order .photo-edit:first-child::before {
+  content: 'Cover';
+  position: absolute;
+  top: 0.4rem;
+  left: 0.4rem;
+  padding: 0 0.5rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--bg);
+  font-size: 0.75rem;
+}
+.club-picker {
+  flex-basis: 100%;
+}
+.move-results {
+  list-style: none;
+  padding: 0;
+  margin: 0.25rem 0 0;
+}
+.move-results button {
+  width: 100%;
+  text-align: left;
+  min-height: 2.5rem;
+  margin-bottom: 0.25rem;
+}
+.danger-zone {
+  margin-top: 2rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+}
+.danger-zone summary {
+  color: var(--accent);
+  cursor: pointer;
+}
+button.danger {
+  margin: 0;
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  color: var(--bg);
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button.danger:disabled {
+  opacity: 0.6;
 }
