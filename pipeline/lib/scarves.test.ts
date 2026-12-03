@@ -34,6 +34,18 @@ describe('ids and parsing', () => {
   it('derives thumbnail paths', () => expect(thumbOf('x-1/2.jpg')).toBe('x-1/2.thumb.jpg'));
 });
 
+describe('makeScarf', () => {
+  it('keeps the game I was at as one match object, leaving out what I did not type', () => {
+    const s = makeScarf('rapid-1', 'Q1', { opponent: ' Dinamo ', competition: 'Liga I', score: '', date: '2024-05-12' }, []);
+    expect(s.match).toEqual({ opponent: 'Dinamo', competition: 'Liga I' });
+    expect(s.acquired).toEqual({ date: '2024-05-12' });
+  });
+
+  it('has no match key at all when no game was given', () => {
+    expect('match' in makeScarf('rapid-2', 'Q1', { place: 'Giulești', opponent: '  ' }, [])).toBe(false);
+  });
+});
+
 describe('savePhoto', () => {
   const dir = mkdtempSync(join(tmpdir(), 'scarves-'));
   afterAll(() => rmSync(dir, { recursive: true, force: true }));

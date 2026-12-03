@@ -57,6 +57,9 @@ export interface ScarfInput {
   type?: string;
   date?: string;
   place?: string;
+  opponent?: string;
+  competition?: string;
+  score?: string;
   price?: string;
   condition?: string;
   notes?: string;
@@ -76,12 +79,16 @@ export function checkScarfInput(input: ScarfInput): string | undefined {
 export function makeScarf(id: string, clubQid: string, input: ScarfInput, photos: string[]): Scarf {
   const t = (s?: string) => s?.trim() || undefined;
   const [date, place, price] = [t(input.date), t(input.place), t(input.price)];
+  const [opponent, competition, score] = [t(input.opponent), t(input.competition), t(input.score)];
   return {
     id,
     clubQid,
     status: (t(input.status) ?? 'owned') as Scarf['status'],
     ...(t(input.type) ? { type: t(input.type) as Scarf['type'] } : {}),
     ...(date || place ? { acquired: { ...(date ? { date } : {}), ...(place ? { place } : {}) } } : {}),
+    ...(opponent || competition || score
+      ? { match: { ...(opponent ? { opponent } : {}), ...(competition ? { competition } : {}), ...(score ? { score } : {}) } }
+      : {}),
     ...(price ? { price: parsePrice(price)! } : {}),
     ...(t(input.condition) ? { condition: t(input.condition)! } : {}),
     ...(t(input.notes) ? { notes: t(input.notes)! } : {}),

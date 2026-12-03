@@ -37,7 +37,7 @@ assets/photos/<scarfId>/<n>.jpg + thumbs
   fanshop{url,status:unchecked|candidate|confirmed|none|manual,checkedAt}, stadiumIds
 - stadium: qid, name, address, lat, lon, capacity
 - scarf: id, clubQid, status owned|wishlist, type match|vintage|supporter|other, acquired date/place,
-  price+currency, condition, notes, photos[]
+  match opponent/competition/score (the game I was at), price+currency, condition, notes, photos[]
 
 Merge rule at build time: generated, then overrides, then collection.
 The importer never writes to `manual/` or `collection/`. Empty values never erase existing ones.

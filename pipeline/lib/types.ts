@@ -80,7 +80,10 @@ export interface Scarf {
   clubQid: string;
   status: 'owned' | 'wishlist';
   type?: 'match' | 'vintage' | 'supporter' | 'other';
+  /** When and where I got it; the date is the match date when I bought it at a game. */
   acquired?: { date?: string; place?: string };
+  /** The game I was at when I got it, as I'd say it: opponent, competition, score. All free text. */
+  match?: { opponent?: string; competition?: string; score?: string };
   price?: { amount: number; currency: string };
   condition?: string;
   notes?: string;
