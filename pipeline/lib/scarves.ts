@@ -95,3 +95,73 @@ export function makeScarf(id: string, clubQid: string, input: ScarfInput, photos
     ...(photos.length ? { photos } : {}),
   };
 }
+
+/** "50 RON": how a stored price is typed into a form. */
+export const priceText = (p: Scarf['price']): string => (p ? `${p.amount} ${p.currency}` : '');
+
+/** A stored scarf as form input: the inverse of makeScarf, used to fill the edit form. */
+export function scarfInputOf(s: Scarf): ScarfInput {
+  return {
+    status: s.status,
+    type: s.type ?? '',
+    date: s.acquired?.date ?? '',
+    place: s.acquired?.place ?? '',
+    opponent: s.match?.opponent ?? '',
+    competition: s.match?.competition ?? '',
+    score: s.match?.score ?? '',
+    price: priceText(s.price),
+    condition: s.condition ?? '',
+    notes: s.notes ?? '',
+  };
+}
+
+/** The fields makeScarf writes; anything else on a stored scarf (added by hand) must survive an edit. */
+const KNOWN_KEYS = ['id', 'clubQid', 'status', 'type', 'acquired', 'match', 'price', 'condition', 'notes', 'photos'];
+
+/** JSON with sorted keys, so two scarves compare equal whatever order their keys were written in. */
+function canonical(value: unknown): string {
+  if (Array.isArray(value)) return `[${value.map(canonical).join(',')}]`;
+  if (value && typeof value === 'object') {
+    return `{${Object.entries(value)
+      .filter(([, v]) => v !== undefined)
+      .sort(([a], [b]) => a.localeCompare(b))
+      .map(([k, v]) => `${JSON.stringify(k)}:${canonical(v)}`)
+      .join(',')}}`;
+  }
+  return JSON.stringify(value);
+}
+
+export interface PhotoEdit {
+  /** Photo paths (as stored, "id/2.jpg") to take off the scarf and delete. Paths the scarf no longer has are ignored. */
+  remove: string[];
+  /** How many new photos are being added. */
+  add: number;
+}
+
+export interface ScarfEdit {
+  scarves: Scarf[];
+  scarf: Scarf;
+  /** Paths of the new photos, "id/4.jpg": numbered after the highest existing one, so a name is never reused. */
+  added: string[];
+  /** Photo paths actually taken off the scarf (the files, and their thumbnails, are deleted). */
+  removed: string[];
+  /** False when the form describes the scarf as it already is. */
+  changed: boolean;
+}
+
+/**
+ * Applies the edit form to one scarf in the list. The id, club and any fields I added by hand stay; every field the
+ * form knows is replaced by what was typed (an emptied field is removed, like when adding).
+ */
+export function editScarf(scarves: Scarf[], id: string, input: ScarfInput, photos: PhotoEdit): ScarfEdit {
+  const at = scarves.findIndex((s) => s.id === id);
+  if (at < 0) throw new Error(`The scarf ${id} is no longer in scarves.json`);
+  const before = scarves[at]!;
+  const current = before.photos ?? [];
+  const removed = photos.remove.filter((p) => current.includes(p));
+  const highest = Math.max(0, ...current.map((p) => Number(/(\d+)\.jpg$/.exec(p)?.[1] ?? 0)));
+  const added = Array.from({ length: photos.add }, (_, i) => `${id}/${highest + i + 1}.jpg`);
+  const extras = Object.fromEntries(Object.entries(before).filter(([k]) => !KNOWN_KEYS.includes(k)));
+  const scarf: Scarf = { ...makeScarf(id, before.clubQid, input, [...current.filter((p) => !removed.includes(p)), ...added]), ...extras };
+  return { scarves: scarves.map((s, i) => (i === at ? scarf : s)), scarf, added, removed, changed: canonical(scarf) !== canonical(before) };
+}
