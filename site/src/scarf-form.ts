@@ -28,6 +28,12 @@ export function scarfFormView(c: CatalogClub): Html {
         <label class="row">Condition <input type="text" name="condition" placeholder="good"></label>
         <label>Notes <textarea name="notes" rows="3"></textarea></label>
       </fieldset>
+      <fieldset>
+        <legend>The game <small class="muted">(optional, if you got it at a match; the date above is then the match date)</small></legend>
+        <label class="row">Opponent <input type="text" name="opponent" placeholder="Dinamo București"></label>
+        <label class="row">Competition <input type="text" name="competition" placeholder="Liga I"></label>
+        <label class="row">Score <input type="text" name="score" placeholder="2-1"></label>
+      </fieldset>
       <p>
         <button type="submit" class="primary">Add scarf</button>
         <span id="editor-status" role="status"></span>
@@ -40,7 +46,18 @@ export function readScarfForm(form: HTMLFormElement): { input: ScarfInput; files
   const data = new FormData(form);
   const text = (name: string) => String(data.get(name) ?? '');
   return {
-    input: { status: text('status'), type: text('type'), date: text('date'), place: text('place'), price: text('price'), condition: text('condition'), notes: text('notes') },
+    input: {
+      status: text('status'),
+      type: text('type'),
+      date: text('date'),
+      place: text('place'),
+      opponent: text('opponent'),
+      competition: text('competition'),
+      score: text('score'),
+      price: text('price'),
+      condition: text('condition'),
+      notes: text('notes'),
+    },
     files: data.getAll('photos').filter((f): f is File => f instanceof File && f.size > 0),
   };
 }
