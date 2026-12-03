@@ -7,7 +7,7 @@ import { buildSearch } from './search.ts';
 import { collectEdit, editorView, mountEditor } from './editor.ts';
 import { checkAccess, commitFiles, createBlob, DEFAULT_REPO, GitHubError, loadConfig, saveConfig, updateFile, type GitHubConfig } from './github.ts';
 import { checkScarfInput, editScarf, makeScarf, PHOTO_SIZE, THUMB_SIZE, thumbOf } from '../../pipeline/lib/scarves.ts';
-import { appendScarf, applyScarfEdit, photoPaths, PHOTOS_DIR, previewPhotos, readScarfForm, resizeToJpeg, scarfFormView, scarfIdFor, SCARVES_PATH } from './scarf-form.ts';
+import { addPendingPhotos, appendScarf, applyScarfDelete, applyScarfEdit, discardPendingPhoto, photoPaths, PHOTOS_DIR, readScarfForm, releasePreviews, resizeToJpeg, scarfFormView, scarfIdFor, SCARVES_PATH } from './scarf-form.ts';
 import { applyEdit, OVERRIDES_PATH, type Edit } from './overrides.ts';
 import { addPack, PACKS_PATH, setMembership, slugify } from './packs-edit.ts';
 import {
@@ -60,6 +60,7 @@ async function main() {
     const route = parseRoute(location.hash);
     disposeMap?.();
     disposeMap = undefined;
+    releasePreviews(app);
     if (route.view !== 'search') searchInput.value = '';
     app.innerHTML = (notice ? html`<p class="notice" role="status">${notice}</p>` : html``).value + view(store, route, search).value;
     const editor = app.querySelector<HTMLFormElement>('#editor');
@@ -117,13 +118,28 @@ async function main() {
     render();
     status('Token removed from this browser.');
   });
+  app.addEventListener('click', (e) => {
+    const drop = (e.target as HTMLElement).closest<HTMLButtonElement>('button[data-photo-drop]');
+    if (drop?.form) discardPendingPhoto(drop.form, Number(drop.dataset.photoDrop));
+    scarfEditClick(store, e.target as HTMLElement);
+  });
   // A message like "Nothing changed." is about the form as it was; clear it as soon as the form changes.
   app.addEventListener('input', (e) => {
-    if ((e.target as HTMLElement).closest('#scarf-edit-form')) status('');
+    const target = e.target as HTMLElement;
+    if (target.closest('#scarf-edit-form')) status('');
+    if (target.id === 'move-search') showClubResults(store, search, (target as HTMLInputElement).value);
+  });
+  // Enter in the club search must not submit the whole edit form.
+  app.addEventListener('keydown', (e) => {
+    if ((e.target as HTMLElement).id === 'move-search' && e.key === 'Enter') e.preventDefault();
   });
   app.addEventListener('change', (e) => {
     const target = e.target as HTMLInputElement;
-    if (target.name === 'photos' && (target.form?.id === 'scarf-form' || target.form?.id === 'scarf-edit-form')) previewPhotos(target, app.querySelector('#photo-preview')!);
+    if (target.dataset.photoSource !== undefined && target.form) {
+      // Collect what was picked or taken, then empty the input so the same file can be chosen again.
+      addPendingPhotos(target.form, [...(target.files ?? [])]);
+      target.value = '';
+    }
     if (target.id === 'wall-country' || target.id === 'wall-colour' || target.id === 'wall-pack') {
       if (target.id === 'wall-country') wall.country = target.value;
       else if (target.id === 'wall-pack') wall.pack = target.value;
@@ -371,13 +387,18 @@ async function saveScarfEdit(store: Store, form: HTMLFormElement): Promise<void>
   const found = findScarf(store, form.dataset.scarf!);
   if (!config || !found) return;
   const { club, scarf: before } = found;
-  const { input, files, removed } = readScarfForm(form);
+  const { input, files, removed, order, club: clubQid } = readScarfForm(form);
   const invalid = checkScarfInput(input);
   if (invalid) {
     status(invalid);
     return;
   }
-  if (!editScarf([before], before.id, input, { remove: removed, add: files.length }).changed) {
+  const target = store.club.get(clubQid || club.qid);
+  if (!target) {
+    status('That club is not in the catalogue.');
+    return;
+  }
+  if (!editScarf([before], before.id, input, { remove: removed, add: files.length, order }, target.qid).changed) {
     status('Nothing changed.');
     return;
   }
@@ -387,8 +408,9 @@ async function saveScarfEdit(store: Store, form: HTMLFormElement): Promise<void>
     const blobs = await uploadPhotos(config, files);
     status('Saving…');
     let saved: ReturnType<typeof applyScarfEdit> | undefined;
-    await commitFiles(config, `Edit scarf: ${club.name} (${before.id})`, async (read) => {
-      saved = applyScarfEdit(await read(SCARVES_PATH), before.id, input, { remove: removed, add: blobs.length });
+    const message = target === club ? `Edit scarf: ${club.name} (${before.id})` : `Move scarf ${before.id}: ${club.name} to ${target.name}`;
+    await commitFiles(config, message, async (read) => {
+      saved = applyScarfEdit(await read(SCARVES_PATH), before.id, input, { remove: removed, add: blobs.length, order }, target.qid);
       return [
         ...saved.added.flatMap((p, i) => [
           { path: `${PHOTOS_DIR}/${p}`, blobSha: blobs[i]!.full },
@@ -404,10 +426,16 @@ async function saveScarfEdit(store: Store, form: HTMLFormElement): Promise<void>
     // Shown right away; new photos are served only after the redeploy, so they are left out until then.
     if (saved) {
       const shown = (saved.scarf.photos ?? []).filter((p) => !saved!.added.includes(p));
-      club.scarves[club.scarves.findIndex((s) => s.id === before.id)] = { ...saved.scarf, photos: shown.length ? shown : undefined };
+      const now = { ...saved.scarf, photos: shown.length ? shown : undefined };
+      club.scarves = club.scarves.filter((s) => s.id !== before.id);
+      if (target === club) club.scarves.push(now);
+      else target.scarves.push(now);
     }
-    notice = `Saved. The site rebuilds in a couple of minutes${files.length ? '; reload then to see the new photos' : ''}.`;
-    location.hash = href.club(club.qid);
+    notice =
+      target === club
+        ? `Saved. The site rebuilds in a couple of minutes${files.length ? '; reload then to see the new photos' : ''}.`
+        : `Moved to ${target.name}. The site rebuilds in a couple of minutes.`;
+    location.hash = href.club(target.qid);
   } catch (e) {
     button.disabled = false;
     status(
@@ -416,6 +444,86 @@ async function saveScarfEdit(store: Store, form: HTMLFormElement): Promise<void>
         : `Not saved: ${e instanceof Error ? e.message : String(e)}`,
     );
   }
+}
+
+/** Deletes the scarf and its photo files in one commit, using the scarf as it is at the branch head. */
+async function deleteScarf(store: Store, form: HTMLFormElement, button: HTMLButtonElement): Promise<void> {
+  const config = loadConfig();
+  const found = findScarf(store, form.dataset.scarf!);
+  if (!config || !found) return;
+  const { club, scarf } = found;
+  button.disabled = true;
+  status('Deleting…');
+  try {
+    await commitFiles(config, `Delete scarf: ${club.name} (${scarf.id})`, async (read) => {
+      const gone = applyScarfDelete(await read(SCARVES_PATH), scarf.id);
+      return [
+        ...gone.photos.flatMap((p) => [
+          { path: `${PHOTOS_DIR}/${p}`, remove: true as const },
+          { path: `${PHOTOS_DIR}/${thumbOf(p)}`, remove: true as const },
+        ]),
+        { path: SCARVES_PATH, text: gone.text },
+      ];
+    });
+    club.scarves = club.scarves.filter((s) => s.id !== scarf.id);
+    notice = 'Scarf deleted. The site rebuilds in a couple of minutes.';
+    location.hash = href.club(club.qid);
+  } catch (e) {
+    button.disabled = false;
+    status(
+      e instanceof GitHubError && e.status === 401
+        ? 'GitHub rejected the token (expired or revoked). Set a new one in Settings.'
+        : `Not deleted: ${e instanceof Error ? e.message : String(e)}`,
+    );
+  }
+}
+
+/** The little interactions of the edit form: photo order, picking another club, and the delete button. */
+function scarfEditClick(store: Store, target: HTMLElement): void {
+  const form = target.closest<HTMLFormElement>('#scarf-edit-form');
+  const button = target.closest<HTMLButtonElement>('button');
+  if (!form || !button) return;
+  const move = button.dataset.photoMove;
+  if (move) {
+    const figure = button.closest('figure')!;
+    if (move === '-1') figure.previousElementSibling?.before(figure);
+    else figure.nextElementSibling?.after(figure);
+    status('');
+  } else if (button.dataset.moveTo) {
+    const picked = store.club.get(button.dataset.moveTo);
+    if (picked) setTargetClub(store, form, picked.qid, picked.name);
+  } else if (button.id === 'club-move-reset') {
+    const box = form.querySelector<HTMLElement>('#club-move')!;
+    setTargetClub(store, form, box.dataset.qid!, box.dataset.name!);
+  } else if (button.id === 'delete-scarf') {
+    void deleteScarf(store, form, button);
+  }
+}
+
+/** Remembers which club the scarf is to be at; the form sends it as the hidden "club" field. */
+function setTargetClub(store: Store, form: HTMLFormElement, qid: string, name: string): void {
+  const box = form.querySelector<HTMLElement>('#club-move')!;
+  const moved = qid !== box.dataset.qid;
+  form.querySelector<HTMLInputElement>('input[name=club]')!.value = qid;
+  const country = store.association.get(store.club.get(qid)?.association ?? '')?.name;
+  form.querySelector('#club-current')!.textContent = moved ? `${name}${country ? ` (${country})` : ''}, moved from ${box.dataset.name}` : name;
+  form.querySelector<HTMLElement>('#club-move-reset')!.hidden = !moved;
+  form.querySelector('#move-results')!.replaceChildren();
+  form.querySelector<HTMLInputElement>('#move-search')!.value = '';
+  status('');
+}
+
+/** Up to eight clubs matching what was typed in the "move to another club" box. */
+function showClubResults(store: Store, search: ReturnType<typeof buildSearch>, query: string): void {
+  const list = app.querySelector<HTMLElement>('#move-results');
+  if (!list) return;
+  list.innerHTML = search(query)
+    .slice(0, 8)
+    .map(
+      (c) => html`<li><button type="button" data-move-to="${c.qid}">${c.name}
+        <span class="muted">${store.league.get(c.league)?.name ?? ''} · ${store.association.get(c.association)?.name ?? ''}</span></button></li>`.value,
+    )
+    .join('');
 }
 
 /** Mirrors a saved edit in the loaded catalogue, so the page reflects it before the redeploy. */
