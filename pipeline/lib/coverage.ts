@@ -15,12 +15,13 @@ export interface CoverageInput {
 export function coverageMarkdown({ season, associations, leagues, clubs, stadiums, report, enrichment = noEnrichment }: CoverageInput): string {
   const stadiumById = new Map(stadiums.map((s) => [s.qid, s]));
   const current = clubs.filter((c) => c.leagues.some((m) => m.season === season));
-  const primary = (c: Club) => (c.stadiumIds[0] ? stadiumById.get(c.stadiumIds[0]) : undefined);
+  // Wikidata's venue first; the Wikipedia infobox ground only when Wikidata has none.
+  const primary = (c: Club): Stadium | undefined => (c.stadiumIds[0] ? stadiumById.get(c.stadiumIds[0]) : enrichment.grounds[c.qid]);
   const hasCoords = (c: Club) => primary(c)?.lat !== undefined;
   const pct = (n: number, total: number) => (total === 0 ? '-' : `${n} (${Math.round((100 * n) / total)}%)`);
 
   const out: string[] = [`# Coverage report, season ${season}`, ''];
-  out.push('Counts are clubs with a current tier 1/2 membership. "Missing" columns count clubs lacking the field.', '');
+  out.push('Counts are clubs with a current tier 1/2 membership. "Missing" columns count clubs lacking the field. Stadium: Wikidata venue, else the ground linked in the Wikipedia infobox.', '');
   out.push('| Association | Clubs | Expected | No stadium | No coordinates | No logo | No website |');
   out.push('|---|---:|---:|---:|---:|---:|---:|');
 
@@ -47,7 +48,7 @@ export function coverageMarkdown({ season, associations, leagues, clubs, stadium
     const count = (f: (c: Club) => boolean) => cs.filter(f).length;
     out.push(
       `| ${a.code} ${a.name} | ${cs.length} | ${count((c) => !!e.uefa[c.qid])} / ${count((c) => !!e.logos[c.qid])} | ${count((c) => !!e.colors[c.qid])} / ${count((c) => !e.colors[c.qid] && !!e.kits[c.qid])} | ` +
-        `${has((c) => !!e.blurbs[c.qid])} | ${has((c) => !!(c.stadiumIds[0] && e.addresses[c.stadiumIds[0]]))} | ` +
+        `${has((c) => !!e.blurbs[c.qid])} | ${has((c) => !!e.addresses[c.stadiumIds[0] ?? e.grounds[c.qid]?.qid ?? ''])} | ` +
         `${has((c) => e.fanshops[c.qid]?.status === 'candidate')} |`,
     );
   }
@@ -99,6 +100,7 @@ export function coverageMarkdown({ season, associations, leagues, clubs, stadium
       issues.push(`- ${c.association} ${c.name} (${c.qid}): several home venues (${names}); first one shown, set stadiumIds in overrides.json to choose`);
     }
     if (!primary(c)) issues.push(`- ${c.association} ${c.name} (${c.qid}): no home venue (P115)`);
+    else if (c.stadiumIds.length === 0) issues.push(`- ${c.association} ${c.name} (${c.qid}): no home venue (P115) on Wikidata; using ${primary(c)!.name} from the Wikipedia infobox`);
     else if (!hasCoords(c)) issues.push(`- ${c.association} ${c.name} (${c.qid}): stadium ${primary(c)!.name} has no coordinates`);
   }
   for (const a of imported) {

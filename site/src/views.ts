@@ -220,12 +220,13 @@ export function clubView(store: Store, qid: string, canEdit = false): Html {
       <h2>Stadium</h2>
       ${s
         ? html`<p><strong>${s.name}</strong>${s.capacity !== undefined && html` · ${s.capacity.toLocaleString('en')} seats`}</p>
+            ${s.source && html`<p class="muted">Not on Wikidata for this club: ground taken from its <a href="${s.source}" rel="noopener" target="_blank">Wikipedia</a> article.</p>`}
             ${s.address && html`<p>${s.address.text}${s.address.osmUrl && html` · <a href="${s.address.osmUrl}" rel="noopener" target="_blank">OpenStreetMap</a>`}</p>`}
             ${hasCoords
               ? html`<div id="club-map" class="map small"></div>
                   <p class="muted">${s.lat!.toFixed(4)}, ${s.lon!.toFixed(4)}</p>`
               : html`<p class="muted">No coordinates on Wikidata yet.</p>`}`
-        : html`<p class="muted">No home stadium on Wikidata yet.</p>`}
+        : html`<p class="muted">No home stadium on Wikidata or in the Wikipedia infobox yet.</p>`}
     </section>
 
     <section>

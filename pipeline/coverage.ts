@@ -19,6 +19,7 @@ const md = coverageMarkdown({
     colors: readJson(paths.enriched.colors, {}),
     palettes: readJson(paths.enriched.palettes, {}),
     kits: readJson(paths.enriched.kits, {}),
+    grounds: readJson(paths.enriched.grounds, {}),
     blurbs: readJson(paths.enriched.blurbs, {}),
     addresses: readJson(paths.enriched.addresses, {}),
     fanshops: readJson(paths.enriched.fanshops, {}),

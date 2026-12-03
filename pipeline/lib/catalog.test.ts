@@ -71,6 +71,7 @@ describe('buildCatalog', () => {
         colors: { Q10: { primary: '#800032', source: 'wikidata' } },
         palettes: { Q10: ['#FDFDFD', '#A4333A'] },
         kits: { Q10: { body: '#FFFFFF', source: 'https://en.wikipedia.org/wiki/Rapid' } },
+        grounds: {},
         blurbs: { Q10: { text: 'Draft.', source: 'https://en.wikipedia.org/wiki/Rapid', status: 'draft' } },
         addresses: { Q90: { text: 'Strada Giulești 18, București' } },
         fanshops: { Q10: { status: 'none', checkedAt: '2026-10-10' } },
@@ -100,6 +101,23 @@ describe('buildCatalog', () => {
       source: 'kit',
       sourceUrl: 'https://en.wikipedia.org/wiki/Rapid',
     });
+  });
+
+  it('fills a missing Wikidata venue from the infobox ground, but never replaces one', () => {
+    const ground = { qid: 'Q500', name: 'Arena', capacity: 5000, source: 'https://en.wikipedia.org/wiki/Club' };
+    const withGround = buildCatalog({
+      ...input,
+      clubs: input.clubs.map((c) => (c.qid === 'Q11' ? { ...c, stadiumIds: [] } : c)),
+      scarves: [...input.scarves, { id: 's3', clubQid: 'Q11', status: 'owned' }],
+      enrichment: { ...noEnrichment, grounds: { Q11: ground, Q10: { ...ground, qid: 'Q501' } } },
+    });
+    const q11 = withGround.clubs.find((c) => c.qid === 'Q11')!;
+    expect(q11.stadium).toEqual(ground); // source stays on it, for the credit line
+    expect(q11.venues).toEqual([ground]);
+    expect(withGround.clubs.find((c) => c.qid === 'Q10')!.stadium?.qid).toBe('Q90'); // Wikidata wins
+    // a manual override on the ground still applies
+    const edited = buildCatalog({ ...input, clubs: input.clubs.map((c) => (c.qid === 'Q11' ? { ...c, stadiumIds: [] } : c)), scarves: [{ id: 's3', clubQid: 'Q11', status: 'owned' }], enrichment: { ...noEnrichment, grounds: { Q11: ground } }, overrides: { Q500: { capacity: 6000 } } });
+    expect(edited.clubs.find((c) => c.qid === 'Q11')!.stadium?.capacity).toBe(6000);
   });
 
   it('marks clubs playing abroad and lists their home association even without own leagues', () => {

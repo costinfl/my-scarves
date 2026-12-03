@@ -140,6 +140,12 @@ export interface ColorInfo {
   sourceUrl?: string;
 }
 
+/** data/generated/grounds.json, keyed by club QID: the ground named in the English Wikipedia infobox, for clubs Wikidata lists no venue for. */
+export interface GroundInfo extends Stadium {
+  /** The club's Wikipedia article, for attribution. */
+  source: string;
+}
+
 /** data/generated/kits.json, keyed by club QID: home kit colours from the English Wikipedia infobox. */
 export interface KitInfo {
   body: string;
