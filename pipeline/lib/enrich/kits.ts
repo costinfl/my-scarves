@@ -29,15 +29,21 @@ export function kitColors(kit: KitInfo): ColorInfo {
   return { primary: kit.body, ...(secondary ? { secondary } : {}), source: 'kit', sourceUrl: kit.source };
 }
 
-/** Infobox of the club's English Wikipedia article (section 0 wikitext), cached like the blurbs. */
-export async function fetchKit(entity: Entity | undefined, opts: { refresh?: boolean } = {}): Promise<KitInfo | undefined> {
+/** Section 0 of the club's English Wikipedia article (the infobox), cached like the blurbs. Shared by the kits and grounds stages. */
+export async function fetchInfobox(entity: Entity | undefined, opts: { refresh?: boolean } = {}): Promise<{ title: string; wikitext: string; url: string } | undefined> {
   const title = entity?.sitelinks.enwiki?.title;
   if (!title) return undefined;
   const page = await getJson<{ parse?: { title: string; wikitext: string } }>(
     `https://en.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2&prop=wikitext&section=0&redirects=1&page=${encodeURIComponent(title)}`,
     { cache: true, maxAgeDays: 90, refresh: opts.refresh, minIntervalMs: 200 },
   );
-  const kit = page?.parse && parseKit(page.parse.wikitext);
-  if (!kit) return undefined;
-  return { ...kit, source: `https://en.wikipedia.org/wiki/${encodeURIComponent(page.parse!.title.replace(/ /g, '_'))}` };
+  if (!page?.parse) return undefined;
+  const { title: real, wikitext } = page.parse;
+  return { title: real, wikitext, url: `https://en.wikipedia.org/wiki/${encodeURIComponent(real.replace(/ /g, '_'))}` };
+}
+
+export async function fetchKit(entity: Entity | undefined, opts: { refresh?: boolean } = {}): Promise<KitInfo | undefined> {
+  const box = await fetchInfobox(entity, opts);
+  const kit = box && parseKit(box.wikitext);
+  return kit && box ? { ...kit, source: box.url } : undefined;
 }

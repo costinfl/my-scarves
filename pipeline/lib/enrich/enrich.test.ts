@@ -1,4 +1,5 @@
 import { kitColors, parseKit } from './kits.ts';
+import { parseGround } from './grounds.ts';
 import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -198,5 +199,21 @@ describe('kits', () => {
     const source = 'https://en.wikipedia.org/wiki/FC_Dinamo_Bucure%C8%99ti';
     expect(kitColors({ body: '#FF0000', shorts: '#FFFFFF', socks: '#FF0000', source })).toEqual({ primary: '#FF0000', secondary: '#FFFFFF', source: 'kit', sourceUrl: source });
     expect(kitColors({ body: '#800080', shorts: '#800080', source })).toEqual({ primary: '#800080', source: 'kit', sourceUrl: source });
+  });
+});
+
+describe('parseGround', () => {
+  it('reads the linked articles of the ground parameter, in order', () => {
+    expect(parseGround('{{Infobox football club\n| clubname = X\n| ground = [[Elbasan Arena]]\n| capacity = 12,500\n}}')).toEqual(['Elbasan Arena']);
+    expect(parseGround('| stadium = [[Union-Platz|Union Platz]]<br>[[Other Park]]\n| league = [[Primera Divisió]]')).toEqual(['Union-Platz', 'Other Park']);
+  });
+  it('ignores references, comments, images and section anchors', () => {
+    const box = '| ground = [[File:Pitch.jpg|thumb]] [[Jean Pădureanu Stadium#History|Jean Pădureanu]]<ref>[[Source]]</ref><!-- [[Old]] -->\n| owner = [[Someone]]';
+    expect(parseGround(box)).toEqual(['Jean Pădureanu Stadium']);
+  });
+  it('gives nothing for plain text, an empty field or no field, since matching by name would be a guess', () => {
+    expect(parseGround('| ground = Municipal Stadium, Town\n| league = [[Liga II]]')).toEqual([]);
+    expect(parseGround('| ground =\n| league = [[Liga II]]')).toEqual([]);
+    expect(parseGround('| clubname = X')).toEqual([]);
   });
 });
