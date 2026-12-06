@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q2427770 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q2427770 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T09:31:57.169Z",
+  "fetchedAt": "2026-12-06T23:52:50.100Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/1._deild_karla_(football)",

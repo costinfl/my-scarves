@@ -452,18 +452,15 @@
       "clubs": 18,
       "stadiums": 19,
       "excluded": [],
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga"
+      "source": "season"
     },
     {
       "league": "Q152665",
       "name": "2. Bundesliga",
-      "status": "ok",
-      "clubs": 18,
-      "stadiums": 18,
-      "excluded": [],
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_2._Bundesliga"
+      "status": "failed: The operation was aborted due to timeout",
+      "clubs": 0,
+      "stadiums": 0,
+      "excluded": []
     }
   ],
   "GIB": [
@@ -615,8 +612,8 @@
       "league": "Q326422",
       "name": "Kazakhstan Premier League",
       "status": "ok",
-      "clubs": 15,
-      "stadiums": 12,
+      "clubs": 16,
+      "stadiums": 13,
       "excluded": [],
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League"
@@ -659,7 +656,7 @@
       "name": "TOPLYGA",
       "status": "ok",
       "clubs": 10,
-      "stadiums": 5,
+      "stadiums": 6,
       "excluded": [],
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/2026_Toplyga"
@@ -733,8 +730,8 @@
       "league": "Q370184",
       "name": "Moldovan Liga 1",
       "status": "ok",
-      "clubs": 7,
-      "stadiums": 2,
+      "clubs": 10,
+      "stadiums": 3,
       "excluded": [],
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Moldovan_Liga_1"
@@ -791,7 +788,8 @@
       "clubs": 10,
       "stadiums": 9,
       "excluded": [],
-      "source": "memberships"
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Montenegrin_First_League"
     },
     {
       "league": "Q325597",

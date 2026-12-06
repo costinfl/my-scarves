@@ -1,82 +1,10 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q1824581 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q1824581 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T07:31:46.788Z",
+  "fetchedAt": "2026-12-06T23:53:01.137Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Liga_Leumit",
       "kind": "league"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1970%E2%80%9371_Liga_Leumit",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1971%E2%80%9372_Liga_Leumit",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1972%E2%80%9373_Liga_Leumit",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1973%E2%80%9374_Liga_Leumit",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1974%E2%80%9375_Liga_Leumit",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1975%E2%80%9376_Liga_Leumit",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1976%E2%80%9377_Liga_Leumit",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1977%E2%80%9378_Liga_Leumit",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1981%E2%80%9382_Liga_Leumit",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1982%E2%80%9383_Liga_Leumit",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1983%E2%80%9384_Liga_Leumit",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1986%E2%80%9387_Liga_Leumit",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1987%E2%80%9388_Liga_Leumit",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1989%E2%80%9390_Liga_Leumit",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1990%E2%80%9391_Liga_Leumit",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1992%E2%80%9393_Liga_Leumit",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1993%E2%80%9394_Liga_Leumit",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1996%E2%80%9397_Liga_Leumit",
-      "kind": "season"
     },
     {
       "article": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Liga_Leumit",
@@ -155,6 +83,78 @@
       "kind": "season"
     },
     {
+      "article": "https://en.wikipedia.org/wiki/1970%E2%80%9371_Liga_Leumit",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1971%E2%80%9372_Liga_Leumit",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1972%E2%80%9373_Liga_Leumit",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1973%E2%80%9374_Liga_Leumit",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1974%E2%80%9375_Liga_Leumit",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1975%E2%80%9376_Liga_Leumit",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1976%E2%80%9377_Liga_Leumit",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1977%E2%80%9378_Liga_Leumit",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1981%E2%80%9382_Liga_Leumit",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1982%E2%80%9383_Liga_Leumit",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1983%E2%80%9384_Liga_Leumit",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1986%E2%80%9387_Liga_Leumit",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1987%E2%80%9388_Liga_Leumit",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1989%E2%80%9390_Liga_Leumit",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1990%E2%80%9391_Liga_Leumit",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1992%E2%80%9393_Liga_Leumit",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1993%E2%80%9394_Liga_Leumit",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1996%E2%80%9397_Liga_Leumit",
+      "kind": "season"
+    },
+    {
       "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Liga_Leumit",
       "kind": "season"
     },
@@ -172,6 +172,10 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Liga_Leumit",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Liga_Leumit",
       "kind": "season"
     },
     {
@@ -284,10 +288,6 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Liga_Leumit",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Liga_Leumit",
       "kind": "season"
     }
   ]

@@ -1,0 +1,215 @@
+{
+  "query": "SELECT ?league ?label ?isFootballLeague ?participants WHERE {\n  VALUES ?league { wd:Q219007 wd:Q2270893 wd:Q82595 wd:Q152665 wd:Q1522963 wd:Q235114 wd:Q63980269 wd:Q276085 wd:Q732721 wd:Q210836 wd:Q2427770 wd:Q477309 wd:Q1824581 wd:Q15804 wd:Q194052 wd:Q326422 wd:Q1361963 wd:Q978160 wd:Q1549827 wd:Q308798 wd:Q163773 wd:Q275665 wd:Q209008 wd:Q245252 wd:Q1300490 wd:Q318480 wd:Q58305 wd:Q384531 wd:Q370184 wd:Q271271 wd:Q325597 wd:Q167541 wd:Q610823 }\n  # Some big items (Bundesliga, Serie A) only carry a language-neutral \"mul\" label, no \"en\" one.\n  OPTIONAL { ?league rdfs:label ?en . FILTER(LANG(?en) = \"en\") }\n  OPTIONAL { ?league rdfs:label ?mul . FILTER(LANG(?mul) = \"mul\") }\n  BIND(COALESCE(?en, ?mul) AS ?label)\n  # Either typed as an association football league, or as a sports league whose sport (P641) is football.\n  BIND(EXISTS { ?league wdt:P31/wdt:P279* wd:Q15991303 } || EXISTS { ?league wdt:P31/wdt:P279* wd:Q623109 ; wdt:P641 wd:Q2736 } AS ?isFootballLeague)\n  OPTIONAL { ?league wdt:P1132 ?participants }\n}",
+  "fetchedAt": "2026-12-06T23:50:24.163Z",
+  "rows": [
+    {
+      "league": "http://www.wikidata.org/entity/Q15804",
+      "label": "Serie A",
+      "isFootballLeague": "true",
+      "participants": "20"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q82595",
+      "label": "Bundesliga",
+      "isFootballLeague": "true",
+      "participants": "16"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q82595",
+      "label": "Bundesliga",
+      "isFootballLeague": "true",
+      "participants": "18"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q82595",
+      "label": "Bundesliga",
+      "isFootballLeague": "true",
+      "participants": "20"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q58305",
+      "label": "Maltese First Division",
+      "isFootballLeague": "true",
+      "participants": "14"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q152665",
+      "label": "2. Bundesliga",
+      "isFootballLeague": "true",
+      "participants": "18"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q163773",
+      "label": "Latvian First League",
+      "isFootballLeague": "true",
+      "participants": "10"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q167541",
+      "label": "Eredivisie",
+      "isFootballLeague": "true",
+      "participants": "18"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q194052",
+      "label": "Serie B",
+      "isFootballLeague": "true",
+      "participants": "20"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q209008",
+      "label": "First League",
+      "isFootballLeague": "true",
+      "participants": "15"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q210836",
+      "label": "Besta deild karla",
+      "isFootballLeague": "true",
+      "participants": "12"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q219007",
+      "label": "Erovnuli Liga",
+      "isFootballLeague": "true",
+      "participants": "10"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q235114",
+      "label": "Super League Greece",
+      "isFootballLeague": "true",
+      "participants": "14"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q245252",
+      "label": "Luxembourg National Division",
+      "isFootballLeague": "true",
+      "participants": "16"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q271271",
+      "label": "Montenegrin First League",
+      "isFootballLeague": "true",
+      "participants": "10"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q275665",
+      "label": "TOPLYGA",
+      "isFootballLeague": "true",
+      "participants": "6"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q276085",
+      "label": "Nemzeti Bajnokság I",
+      "isFootballLeague": "true",
+      "participants": "12"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q308798",
+      "label": "Latvian Higher League",
+      "isFootballLeague": "true",
+      "participants": "8"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q318480",
+      "label": "Maltese Premier League",
+      "isFootballLeague": "true",
+      "participants": "12"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q325597",
+      "label": "Montenegrin Second League",
+      "isFootballLeague": "true",
+      "participants": "12"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q326422",
+      "label": "Kazakhstan Premier League",
+      "isFootballLeague": "true",
+      "participants": "12"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q370184",
+      "label": "Moldovan Liga 1",
+      "isFootballLeague": "true"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q384531",
+      "label": "Moldovan National Division",
+      "isFootballLeague": "true",
+      "participants": "12"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q477309",
+      "label": "Israeli Premier League",
+      "isFootballLeague": "true",
+      "participants": "14"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q610823",
+      "label": "Eerste Divisie",
+      "isFootballLeague": "true",
+      "participants": "20"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q732721",
+      "label": "Nemzeti Bajnokság II",
+      "isFootballLeague": "true",
+      "participants": "32"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q978160",
+      "label": "Football Superleague of Kosovo",
+      "isFootballLeague": "true",
+      "participants": "12"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q1300490",
+      "label": "Luxembourg Division of Honour",
+      "isFootballLeague": "true",
+      "participants": "14"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q1361963",
+      "label": "Kazakhstan First League",
+      "isFootballLeague": "true",
+      "participants": "9"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q1522963",
+      "label": "Gibraltar National League",
+      "isFootballLeague": "true",
+      "participants": "12"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q1549827",
+      "label": "First Football League of Kosovo",
+      "isFootballLeague": "true",
+      "participants": "16"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q1824581",
+      "label": "Liga Leumit",
+      "isFootballLeague": "true",
+      "participants": "16"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q2270893",
+      "label": "Erovnuli Liga 2",
+      "isFootballLeague": "true",
+      "participants": "10"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q2427770",
+      "label": "1. deild karla",
+      "isFootballLeague": "true",
+      "participants": "12"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q63980269",
+      "label": "Super League Greece 2",
+      "isFootballLeague": "true",
+      "participants": "16"
+    }
+  ]
+}
