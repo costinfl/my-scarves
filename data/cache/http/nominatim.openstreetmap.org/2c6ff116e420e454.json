@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=59.350430&lon=24.616540&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":169138079,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":111354077,\"lat\":\"59.3505317\",\"lon\":\"24.6166065\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":7.582894636449253e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Redise, Laagri alevik, Saue vald, Harju maakond, 76401, Eesti\",\"address\":{\"road\":\"Redise\",\"village\":\"Laagri alevik\",\"municipality\":\"Saue vald\",\"ISO3166-2-lvl7\":\"EE-726\",\"county\":\"Harju maakond\",\"ISO3166-2-lvl6\":\"EE-37\",\"postcode\":\"76401\",\"country\":\"Eesti\",\"country_code\":\"ee\"},\"boundingbox\":[\"59.3496159\",\"59.3511569\",\"24.6155873\",\"24.6176308\"]}",
+  "fetchedAt": "2026-12-06T23:29:55.298Z"
+}

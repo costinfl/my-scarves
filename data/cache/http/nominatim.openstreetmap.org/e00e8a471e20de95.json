@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=41.115875&lon=20.091992&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":59104157,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":242499490,\"lat\":\"41.1158705\",\"lon\":\"20.0919599\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":0.4557747258879297,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Rruga Besim Qorri, Elbasan, Bashkia Elbasan, Qarku i Elbasanit, 3005, Shqipëria\",\"address\":{\"road\":\"Rruga Besim Qorri\",\"city\":\"Elbasan\",\"municipality\":\"Bashkia Elbasan\",\"county\":\"Qarku i Elbasanit\",\"ISO3166-2-lvl6\":\"AL-03\",\"postcode\":\"3005\",\"country\":\"Shqipëria\",\"country_code\":\"al\"},\"boundingbox\":[\"41.1152953\",\"41.1164457\",\"20.0913132\",\"20.0926065\"]}",
+  "fetchedAt": "2026-12-06T23:29:58.315Z"
+}

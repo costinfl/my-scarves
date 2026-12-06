@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=50.855000&lon=4.310556&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":106560255,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":184961599,\"lat\":\"50.8550575\",\"lon\":\"4.3106287\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.832074464022305e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Rue Charles Malis - Charles Malisstraat, Cité Nogent - Tuinwijk Nogent, Molenbeek-Saint-Jean - Sint-Jans-Molenbeek, Brussel-Hoofdstad - Bruxelles-Capitale, Région de Bruxelles-Capitale - Brussels Hoofdstedelijk Gewest, 1080, België / Belgique / Belgien\",\"address\":{\"road\":\"Rue Charles Malis - Charles Malisstraat\",\"neighbourhood\":\"Cité Nogent - Tuinwijk Nogent\",\"town\":\"Molenbeek-Saint-Jean - Sint-Jans-Molenbeek\",\"county\":\"Brussel-Hoofdstad - Bruxelles-Capitale\",\"region\":\"Région de Bruxelles-Capitale - Brussels Hoofdstedelijk Gewest\",\"ISO3166-2-lvl4\":\"BE-BRU\",\"postcode\":\"1080\",\"country\":\"België / Belgique / Belgien\",\"country_code\":\"be\"},\"boundingbox\":[\"50.8546105\",\"50.8555043\",\"4.3097651\",\"4.3114923\"]}",
+  "fetchedAt": "2026-12-06T23:29:51.801Z"
+}

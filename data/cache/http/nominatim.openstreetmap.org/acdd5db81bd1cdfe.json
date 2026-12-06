@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=42.860000&lon=25.319722&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":60179009,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":227704817,\"lat\":\"42.8601968\",\"lon\":\"25.3196964\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":6.255512321655632e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Баба Зара, кв. Радичевец, Габрово град, Габрово, 5300, България\",\"address\":{\"road\":\"Баба Зара\",\"neighbourhood\":\"Баба Зара\",\"suburb\":\"кв. Радичевец\",\"city_district\":\"Габрово град\",\"city\":\"Габрово\",\"state_district\":\"Габрово\",\"state\":\"Габрово\",\"ISO3166-2-lvl4\":\"BG-07\",\"postcode\":\"5300\",\"country\":\"България\",\"country_code\":\"bg\"},\"boundingbox\":[\"42.8596186\",\"42.8607705\",\"25.3189570\",\"25.3204429\"]}",
+  "fetchedAt": "2026-12-06T23:29:32.958Z"
+}

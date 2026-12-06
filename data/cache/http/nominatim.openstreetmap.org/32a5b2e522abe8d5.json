@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=48.115159&lon=14.877402&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":129623045,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":464110905,\"lat\":\"48.1152134\",\"lon\":\"14.8774101\",\"category\":\"leisure\",\"type\":\"stadium\",\"place_rank\":30,\"importance\":5.598458838783883e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Stadthallestraße, Greimpersdorf, Katastralgemeinde Amstetten, Allersdorf, Amstetten, Bezirk Amstetten, Niederösterreich, 3300, Österreich\",\"address\":{\"road\":\"Stadthallestraße\",\"suburb\":\"Greimpersdorf\",\"village\":\"Allersdorf\",\"town\":\"Amstetten\",\"county\":\"Bezirk Amstetten\",\"state\":\"Niederösterreich\",\"ISO3166-2-lvl4\":\"AT-3\",\"postcode\":\"3300\",\"country\":\"Österreich\",\"country_code\":\"at\"},\"boundingbox\":[\"48.1146249\",\"48.1157161\",\"14.8768475\",\"14.8779881\"]}",
+  "fetchedAt": "2026-12-06T23:29:48.356Z"
+}
