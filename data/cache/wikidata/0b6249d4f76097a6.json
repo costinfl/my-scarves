@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q19510 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q19510 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-14T19:04:41.409Z",
+  "fetchedAt": "2026-12-06T23:25:39.596Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/EFL_Championship",
@@ -39,23 +39,19 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Championship",
+      "article": "https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Championship",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Championship",
+      "article": "https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Championship",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Championship",
+      "article": "https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Championship",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Championship",
+      "article": "https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Championship",
       "kind": "season"
     },
     {
@@ -83,19 +79,23 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Championship",
+      "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Championship",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Championship",
+      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Championship",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Championship",
+      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Championship",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Championship",
+      "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Championship",
       "kind": "season"
     }
   ]

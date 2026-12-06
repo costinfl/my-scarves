@@ -46,7 +46,7 @@
       "league": "Q237181",
       "name": "Armenian Premier League",
       "status": "ok",
-      "clubs": 11,
+      "clubs": 12,
       "stadiums": 7,
       "excluded": [],
       "source": "wikipedia",
@@ -120,10 +120,11 @@
       "league": "Q23925620",
       "name": "Challenger Pro League",
       "status": "ok",
-      "clubs": 11,
-      "stadiums": 8,
+      "clubs": 14,
+      "stadiums": 7,
       "excluded": [],
-      "source": "memberships"
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Challenger_Pro_League"
     }
   ],
   "BIH": [
@@ -145,7 +146,7 @@
       "stadiums": 8,
       "excluded": [],
       "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/First_League_of_the_Federation_of_Bosnia_and_Herzegovina"
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_First_League_of_the_Federation_of_Bosnia_and_Herzegovina"
     },
     {
       "league": "Q1361974",
@@ -195,12 +196,11 @@
       "league": "Q797414",
       "name": "Bulgarian B Professional Football Group",
       "status": "ok",
-      "clubs": 36,
-      "stadiums": 23,
-      "excluded": [
-        "Q24185173 (no label)"
-      ],
-      "source": "memberships"
+      "clubs": 17,
+      "stadiums": 16,
+      "excluded": [],
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Second_Professional_Football_League_(Bulgaria)"
     }
   ],
   "CRO": [
@@ -352,7 +352,7 @@
       "name": "Esiliiga",
       "status": "ok",
       "clubs": 10,
-      "stadiums": 5,
+      "stadiums": 6,
       "excluded": [],
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/2026_Esiliiga"

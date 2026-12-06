@@ -1,81 +1,41 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q12837728 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q12837728 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T07:31:04.134Z",
+  "fetchedAt": "2026-12-06T23:24:04.165Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/First_Professional_Football_League_(Bulgaria)",
       "kind": "league"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2007%E2%80%9308_A_Group",
+      "article": "https://en.wikipedia.org/wiki/2009%E2%80%9310_A_Group",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2012%E2%80%9313_A_Group",
+      "article": "https://en.wikipedia.org/wiki/1975%E2%80%9376_A_Group",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2008%E2%80%9309_A_Group",
+      "article": "https://en.wikipedia.org/wiki/1958_A_Group",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1984%E2%80%9385_A_Group",
+      "article": "https://en.wikipedia.org/wiki/1956_A_Group",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1991%E2%80%9392_A_Group",
+      "article": "https://en.wikipedia.org/wiki/1997%E2%80%9398_A_Group",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1998%E2%80%9399_A_Group",
+      "article": "https://en.wikipedia.org/wiki/1953_A_Group",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2010%E2%80%9311_A_Group",
+      "article": "https://en.wikipedia.org/wiki/1961%E2%80%9362_A_Group",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2005%E2%80%9306_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2011%E2%80%9312_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1960%E2%80%9361_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1969%E2%80%9370_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1970%E2%80%9371_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1968%E2%80%9369_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1971%E2%80%9372_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1972%E2%80%9373_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1973%E2%80%9374_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1980%E2%80%9381_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1981%E2%80%9382_A_Group",
+      "article": "https://en.wikipedia.org/wiki/1964%E2%80%9365_A_Group",
       "kind": "season"
     },
     {
@@ -115,42 +75,6 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1948%E2%80%9349_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1952_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1957_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1958%E2%80%9359_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1962%E2%80%9363_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1963%E2%80%9364_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1966%E2%80%9367_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1967%E2%80%9368_A_Group",
-      "kind": "season"
-    },
-    {
       "article": "https://en.wikipedia.org/wiki/1993%E2%80%9394_A_Group",
       "kind": "season"
     },
@@ -187,6 +111,118 @@
       "kind": "season"
     },
     {
+      "article": "https://en.wikipedia.org/wiki/1960%E2%80%9361_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1969%E2%80%9370_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1970%E2%80%9371_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1968%E2%80%9369_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1971%E2%80%9372_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1972%E2%80%9373_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1973%E2%80%9374_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1980%E2%80%9381_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1981%E2%80%9382_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2007%E2%80%9308_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2012%E2%80%9313_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2008%E2%80%9309_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1984%E2%80%9385_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1991%E2%80%9392_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1998%E2%80%9399_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2010%E2%80%9311_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2005%E2%80%9306_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2011%E2%80%9312_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2026%E2%80%9327_First_Professional_Football_League_(Bulgaria)",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1948%E2%80%9349_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1952_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1957_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1958%E2%80%9359_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1962%E2%80%9363_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1963%E2%80%9364_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1966%E2%80%9367_A_Group",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1967%E2%80%9368_A_Group",
+      "kind": "season"
+    },
+    {
       "article": "https://en.wikipedia.org/wiki/1979%E2%80%9380_A_Group",
       "kind": "season"
     },
@@ -220,42 +256,6 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2001%E2%80%9302_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2026%E2%80%9327_First_Professional_Football_League_(Bulgaria)",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2009%E2%80%9310_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1975%E2%80%9376_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1958_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1956_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1997%E2%80%9398_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1953_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1961%E2%80%9362_A_Group",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1964%E2%80%9365_A_Group",
       "kind": "season"
     },
     {

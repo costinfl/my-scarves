@@ -1,11 +1,7 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q204752 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q204752 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-14T19:06:06.983Z",
+  "fetchedAt": "2026-12-06T23:24:59.449Z",
   "rows": [
-    {
-      "article": "https://en.wikipedia.org/wiki/Danish_Superliga",
-      "kind": "league"
-    },
     {
       "article": "https://en.wikipedia.org/wiki/1993%E2%80%9394_Danish_Superliga",
       "kind": "season"
@@ -32,30 +28,6 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Danish_Superliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Danish_Superliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Danish_Superliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2002%E2%80%9303_Danish_Superliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1991_Danish_Superliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1992%E2%80%9393_Danish_Superliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1994%E2%80%9395_Danish_Superliga",
       "kind": "season"
     },
     {
@@ -87,22 +59,6 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Danish_Superliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Danish_Superliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Danish_Superliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Danish_Superliga",
-      "kind": "season"
-    },
-    {
       "article": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Danish_Superliga",
       "kind": "season"
     },
@@ -125,6 +81,10 @@
     {
       "article": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Danish_Superliga",
       "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/Danish_Superliga",
+      "kind": "league"
     },
     {
       "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Danish_Superliga",
@@ -152,6 +112,46 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Danish_Superliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Danish_Superliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Danish_Superliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Danish_Superliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Danish_Superliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Danish_Superliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Danish_Superliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2002%E2%80%9303_Danish_Superliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1991_Danish_Superliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1992%E2%80%9393_Danish_Superliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1994%E2%80%9395_Danish_Superliga",
       "kind": "season"
     }
   ]
