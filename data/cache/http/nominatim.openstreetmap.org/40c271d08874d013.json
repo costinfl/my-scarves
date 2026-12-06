@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=42.778222&lon=20.493861&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":57928967,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":241614554,\"lat\":\"42.7782148\",\"lon\":\"20.4938085\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":0.11734328469919902,\"addresstype\":\"leisure\",\"name\":\"Stadiumi Demush Mavraj\",\"display_name\":\"Stadiumi Demush Mavraj, Lidhja e Prizrenit, Blakaj, Istog, Komuna e Istogut / Opština Istok, Rajoni i Pejës / Pećki okrug, 31000, Kosova / Kosovo\",\"address\":{\"leisure\":\"Stadiumi Demush Mavraj\",\"road\":\"Lidhja e Prizrenit\",\"suburb\":\"Blakaj\",\"town\":\"Istog\",\"municipality\":\"Komuna e Istogut / Opština Istok\",\"district\":\"Rajoni i Pejës / Pećki okrug\",\"postcode\":\"31000\",\"country\":\"Kosova / Kosovo\",\"country_code\":\"xk\"},\"boundingbox\":[\"42.7776288\",\"42.7787901\",\"20.4931309\",\"20.4944924\"]}",
+  "fetchedAt": "2026-12-06T23:55:34.504Z"
+}

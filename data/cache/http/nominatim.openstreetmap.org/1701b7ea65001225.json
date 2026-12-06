@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=47.184722&lon=19.792778&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":66844310,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":237116962,\"lat\":\"47.1849189\",\"lon\":\"19.7928373\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.913099870293763e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Nyíri Ferenc utca, Felszeg, Cegléd, Ceglédi járás, Pest megye, 2700, Magyarország\",\"address\":{\"road\":\"Nyíri Ferenc utca\",\"suburb\":\"Felszeg\",\"town\":\"Cegléd\",\"municipality\":\"Ceglédi járás\",\"county\":\"Pest megye\",\"ISO3166-2-lvl6\":\"HU-PE\",\"postcode\":\"2700\",\"country\":\"Magyarország\",\"country_code\":\"hu\"},\"boundingbox\":[\"47.1843715\",\"47.1854662\",\"19.7921816\",\"19.7934931\"]}",
+  "fetchedAt": "2026-12-06T23:55:32.921Z"
+}

@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=55.936700&lon=23.295600&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":172319535,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"relation\",\"osm_id\":6363478,\"lat\":\"55.9368302\",\"lon\":\"23.2953746\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":6.512474250395999e-05,\"addresstype\":\"leisure\",\"name\":\"Futbolo aikštelė\",\"display_name\":\"Futbolo aikštelė, Vytauto g., Užkirkis, Žaliūkės, Šiauliai, Šiaulių miesto savivaldybė, Šiaulių apskritis, 77178, Lietuva\",\"address\":{\"leisure\":\"Futbolo aikštelė\",\"road\":\"Vytauto g.\",\"suburb\":\"Užkirkis\",\"village\":\"Žaliūkės\",\"city\":\"Šiauliai\",\"state_district\":\"Šiaulių miesto savivaldybė\",\"ISO3166-2-lvl5\":\"LT-43\",\"state\":\"Šiaulių apskritis\",\"ISO3166-2-lvl4\":\"LT-SA\",\"postcode\":\"77178\",\"country\":\"Lietuva\",\"country_code\":\"lt\"},\"boundingbox\":[\"55.9362927\",\"55.9373591\",\"23.2943576\",\"23.2964226\"]}",
+  "fetchedAt": "2026-12-06T23:55:40.714Z"
+}

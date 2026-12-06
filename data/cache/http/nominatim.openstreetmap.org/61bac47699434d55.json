@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=64.102500&lon=-21.819444&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":272965519,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":711549273,\"lat\":\"64.1024871\",\"lon\":\"-21.8191739\",\"category\":\"leisure\",\"type\":\"stadium\",\"place_rank\":30,\"importance\":7.186160067135145e-05,\"addresstype\":\"leisure\",\"name\":\"Leiknisvöllur\",\"display_name\":\"Leiknisvöllur, Norðurfell, Berg, Breiðholt, Reykjavíkurborg, Höfuðborgarsvæðið, 111, Ísland\",\"address\":{\"leisure\":\"Leiknisvöllur\",\"road\":\"Norðurfell\",\"neighbourhood\":\"Berg\",\"suburb\":\"Breiðholt\",\"city\":\"Reykjavíkurborg\",\"ISO3166-2-lvl6\":\"IS-RKV\",\"state_district\":\"Höfuðborgarsvæðið\",\"ISO3166-2-lvl5\":\"IS-1\",\"postcode\":\"111\",\"country\":\"Ísland\",\"country_code\":\"is\"},\"boundingbox\":[\"64.1018104\",\"64.1029524\",\"-21.8211570\",\"-21.8171993\"]}",
+  "fetchedAt": "2026-12-06T23:55:35.419Z"
+}

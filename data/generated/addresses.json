@@ -2303,6 +2303,10 @@
     "text": "Võistluse, 10132 Tallinn",
     "osmUrl": "https://www.openstreetmap.org/way/8036424"
   },
+  "Q1728656": {
+    "text": "Bæjarhraun, 220 Hafnarfjarðarkaupstaður",
+    "osmUrl": "https://www.openstreetmap.org/way/477754510"
+  },
   "Q1749400": {
     "text": "Sportovní, 101 00 Praha",
     "osmUrl": "https://www.openstreetmap.org/way/45830293"
@@ -3207,6 +3211,10 @@
     "text": "улица Бзугу, 354002 Сочи",
     "osmUrl": "https://www.openstreetmap.org/relation/1576566"
   },
+  "Q3649379": {
+    "text": "გიორგი ლეონიძის ქუჩა, 2200 თელავი",
+    "osmUrl": "https://www.openstreetmap.org/way/304526723"
+  },
   "Q3650758": {
     "text": "ნოდარ ბოხუას ქუჩა, 0159 თბილისი",
     "osmUrl": "https://www.openstreetmap.org/way/787520716"
@@ -3250,6 +3258,10 @@
   "Q3967882": {
     "text": "Via degli Stadi, 87100 Cosenza",
     "osmUrl": "https://www.openstreetmap.org/way/181765027"
+  },
+  "Q3967924": {
+    "text": "Via Piave, 54033 Carrara",
+    "osmUrl": "https://www.openstreetmap.org/way/268352706"
   },
   "Q4001819": {
     "text": "Greenfield Park, Dundrum",
@@ -3346,6 +3358,10 @@
   "Q4412504": {
     "text": "Poromiehentie, 96200 Rovaniemi",
     "osmUrl": "https://www.openstreetmap.org/way/24428440"
+  },
+  "Q4423910": {
+    "text": "Tirzas iela, LV-2016 Jūrmala",
+    "osmUrl": "https://www.openstreetmap.org/way/1389044404"
   },
   "Q4430719": {
     "text": "3-я Гражданская улица, 107258 Москва",
@@ -3751,6 +3767,10 @@
     "text": "Tawioun, 2612 Luxembourg",
     "osmUrl": "https://www.openstreetmap.org/way/9667897"
   },
+  "Q6744485": {
+    "text": "Nyíri Ferenc utca, 2700 Cegléd",
+    "osmUrl": "https://www.openstreetmap.org/way/237116962"
+  },
   "Q6773214": {
     "text": "Pjazza Madonna ta' Pompei, MXK 1412 Marsaxlokk",
     "osmUrl": "https://www.openstreetmap.org/way/129290479"
@@ -3874,6 +3894,10 @@
   "Q7415985": {
     "text": "Никола Вапцаров, 2800 Сандански",
     "osmUrl": "https://www.openstreetmap.org/way/216613769"
+  },
+  "Q7428369": {
+    "text": "Vytauto g., 77178 Žaliūkės",
+    "osmUrl": "https://www.openstreetmap.org/relation/6363478"
   },
   "Q7442251": {
     "text": "Shore Road, BT15 3PG Belfast City District",
@@ -4003,6 +4027,10 @@
     "text": "Lípová, 746 01 Opava",
     "osmUrl": "https://www.openstreetmap.org/way/52563894"
   },
+  "Q7596358": {
+    "text": "Ojāra Vācieša iela, LV-1048 Rīga",
+    "osmUrl": "https://www.openstreetmap.org/way/395293944"
+  },
   "Q7596362": {
     "text": "Șoseaua de Centură, 920093 Slobozia",
     "osmUrl": "https://www.openstreetmap.org/way/527439560"
@@ -4091,6 +4119,10 @@
     "text": "A2, BT34 2TR Newry",
     "osmUrl": "https://www.openstreetmap.org/way/795809049"
   },
+  "Q7825697": {
+    "text": "Skutli, 400 Ísafjörður",
+    "osmUrl": "https://www.openstreetmap.org/way/176174744"
+  },
   "Q7875112": {
     "text": "Avenida Lusíada, 1500-065 São Domingos de Benfica",
     "osmUrl": "https://www.openstreetmap.org/way/54756292"
@@ -4099,9 +4131,17 @@
     "text": "Rue du Camping, 6580 Rosport",
     "osmUrl": "https://www.openstreetmap.org/way/93508672"
   },
+  "Q7938224": {
+    "text": "თაყაიშვილის ქუჩა, 4300 ტყიბული",
+    "osmUrl": "https://www.openstreetmap.org/way/243896362"
+  },
   "Q7942542": {
     "text": "Заплањска, 11040 Градска општина Вождовац",
     "osmUrl": "https://www.openstreetmap.org/node/13666521301"
+  },
+  "Q7944193": {
+    "text": "Szent Borbála út, 2800 Tatabánya",
+    "osmUrl": "https://www.openstreetmap.org/way/103331183"
   },
   "Q7971000": {
     "text": "Stadionowa, 61-555 Poznań",
@@ -4306,6 +4346,10 @@
   "Q14322671": {
     "text": "Strada Traian Lalescu, 300223 Timișoara",
     "osmUrl": "https://www.openstreetmap.org/way/154295262"
+  },
+  "Q14857353": {
+    "text": "Skarðshlíð, 603 Akureyrarbær",
+    "osmUrl": "https://www.openstreetmap.org/way/38144359"
   },
   "Q14914703": {
     "text": "Dolmabahçe Caddesi 1, 34357 Beşiktaş",
@@ -4627,6 +4671,10 @@
     "text": "حيفا, 4809284 كفر برا",
     "osmUrl": "https://www.openstreetmap.org/way/889300121"
   },
+  "Q24912801": {
+    "text": "Lidhja e Prizrenit, 31000 Istog",
+    "osmUrl": "https://www.openstreetmap.org/way/241614554"
+  },
   "Q24915950": {
     "text": "SH7, 2503 Rrogozhinë",
     "osmUrl": "https://www.openstreetmap.org/way/338024660"
@@ -4735,6 +4783,10 @@
     "text": "Triq Sant' Andrija, SWQ 2030 Pembroke",
     "osmUrl": "https://www.openstreetmap.org/way/24361195"
   },
+  "Q48768960": {
+    "text": "Triq San Ġakbu, MST 9094 Ħ'Attard",
+    "osmUrl": "https://www.openstreetmap.org/way/247277112"
+  },
   "Q48771429": {
     "text": "בר כוכבא, 1427943 טבריה",
     "osmUrl": "https://www.openstreetmap.org/way/1548205387"
@@ -4763,6 +4815,10 @@
     "text": "Малый Олений переулок, 107014 Москва",
     "osmUrl": "https://www.openstreetmap.org/way/167162160"
   },
+  "Q61386509": {
+    "text": "Birutės g., 87119 Telšiai",
+    "osmUrl": "https://www.openstreetmap.org/way/702531603"
+  },
   "Q63975205": {
     "text": "Chemin de Bernadou, 64320 Bizanos",
     "osmUrl": "https://www.openstreetmap.org/way/694338579"
@@ -4786,6 +4842,14 @@
   "Q86668870": {
     "text": "Ułanów, 32-005 Niepołomice",
     "osmUrl": "https://www.openstreetmap.org/way/765128733"
+  },
+  "Q86752109": {
+    "text": "Norðurfell, 111 Reykjavíkurborg",
+    "osmUrl": "https://www.openstreetmap.org/way/711549273"
+  },
+  "Q86752123": {
+    "text": "Afreksbraut, 230 Keflavík",
+    "osmUrl": "https://www.openstreetmap.org/way/196590440"
   },
   "Q96398285": {
     "text": "Ulica Specijalne policije „Orao“, 31106 Osijek",
@@ -4863,6 +4927,10 @@
     "text": "Nowa Bukowa 1, 40-803 Katowice",
     "osmUrl": "https://www.openstreetmap.org/node/13031765832"
   },
+  "Q123663199": {
+    "text": "Strada Marii Adunări Naționale 8, MD-6401 Nisporeni",
+    "osmUrl": "https://www.openstreetmap.org/way/40425713"
+  },
   "Q123885906": {
     "text": "M-18, 71340 Olovo",
     "osmUrl": "https://www.openstreetmap.org/way/295491275"
@@ -4902,6 +4970,10 @@
   "Q137918892": {
     "text": "Calle de Luis Bermejo 3, 50009 Zaragoza",
     "osmUrl": "https://www.openstreetmap.org/node/2353789092"
+  },
+  "Q139007600": {
+    "text": "Galinės g., 14301 Galinė",
+    "osmUrl": "https://www.openstreetmap.org/way/1381993782"
   },
   "Q140038602": {
     "text": "Via Trevano, 6948 Lugano",

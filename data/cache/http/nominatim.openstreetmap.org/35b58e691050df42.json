@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=47.076370&lon=28.180050&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":61942112,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":40425713,\"lat\":\"47.0763758\",\"lon\":\"28.1792989\",\"category\":\"leisure\",\"type\":\"stadium\",\"place_rank\":30,\"importance\":5.1843289845075416e-05,\"addresstype\":\"leisure\",\"name\":\"Stadionul Raional Nisporeni\",\"display_name\":\"Stadionul Raional Nisporeni, 8, Strada Marii Adunări Naționale, Nisporeni, Raionul Nisporeni, MD-6401, Moldova\",\"address\":{\"leisure\":\"Stadionul Raional Nisporeni\",\"house_number\":\"8\",\"road\":\"Strada Marii Adunări Naționale\",\"town\":\"Nisporeni\",\"city\":\"Nisporeni\",\"county\":\"Raionul Nisporeni\",\"ISO3166-2-lvl4\":\"MD-NI\",\"postcode\":\"MD-6401\",\"country\":\"Moldova\",\"country_code\":\"md\"},\"boundingbox\":[\"47.0758108\",\"47.0768950\",\"28.1780359\",\"28.1805786\"]}",
+  "fetchedAt": "2026-12-06T23:55:37.657Z"
+}

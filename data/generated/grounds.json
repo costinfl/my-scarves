@@ -1,0 +1,197 @@
+{
+  "Q393281": {
+    "qid": "Q48768960",
+    "name": "Centenary Stadium",
+    "lon": 14.415416944,
+    "lat": 35.896611111,
+    "source": "https://en.wikipedia.org/wiki/Bir%C5%BCebbu%C4%A1a_St._Peter's_F.C."
+  },
+  "Q650365": {
+    "qid": "Q3967924",
+    "name": "Stadio dei Marmi",
+    "lon": 10.076805,
+    "lat": 44.065328,
+    "capacity": 3520,
+    "source": "https://en.wikipedia.org/wiki/Carrarese_Calcio_1908"
+  },
+  "Q785203": {
+    "qid": "Q7944193",
+    "name": "Városi Stadion",
+    "lon": 18.41797222,
+    "lat": 47.5565,
+    "source": "https://en.wikipedia.org/wiki/Tatab%C3%A1nyai_SC"
+  },
+  "Q1052685": {
+    "qid": "Q6744485",
+    "name": "Malomtó széli stadion",
+    "lon": 19.792778,
+    "lat": 47.184722,
+    "capacity": 4000,
+    "source": "https://en.wikipedia.org/wiki/Cegl%C3%A9di_VSE"
+  },
+  "Q1388798": {
+    "qid": "Q1474452",
+    "name": "Skonto Stadium",
+    "lon": 24.116408,
+    "lat": 56.961372,
+    "capacity": 8087,
+    "source": "https://en.wikipedia.org/wiki/FK_Auda"
+  },
+  "Q1718612": {
+    "qid": "Q24912801",
+    "name": "Stadiumi \"Demush Mavraj\"",
+    "lon": 20.493861,
+    "lat": 42.778222,
+    "source": "https://en.wikipedia.org/wiki/KF_Istogu"
+  },
+  "Q2647768": {
+    "qid": "Q86752109",
+    "name": "Leiknisvöllur",
+    "lon": -21.819444444,
+    "lat": 64.1025,
+    "source": "https://en.wikipedia.org/wiki/Leiknir_Reykjav%C3%ADk"
+  },
+  "Q3737204": {
+    "qid": "Q4423910",
+    "name": "Sloka",
+    "lon": 23.6101985,
+    "lat": 56.9495911,
+    "capacity": 2800,
+    "source": "https://en.wikipedia.org/wiki/FK_Kauguri_J%C5%ABrmala"
+  },
+  "Q5424880": {
+    "qid": "Q123663199",
+    "name": "Nisporeni Stadium",
+    "lon": 28.18005,
+    "lat": 47.07637,
+    "source": "https://en.wikipedia.org/wiki/FC_Dacia_Buiucani"
+  },
+  "Q5425058": {
+    "qid": "Q7938224",
+    "name": "Vladimer Bochorishvili Stadium",
+    "lon": 42.993888888,
+    "lat": 42.354444444,
+    "capacity": 14700,
+    "source": "https://en.wikipedia.org/wiki/FC_Meshakhte_Tkibuli"
+  },
+  "Q12175012": {
+    "qid": "Q239295",
+    "name": "Zimbru Stadium",
+    "lon": 28.866944,
+    "lat": 46.980278,
+    "capacity": 10400,
+    "source": "https://en.wikipedia.org/wiki/FC_Zimbru-2_Chi%C8%99in%C4%83u"
+  },
+  "Q12654311": {
+    "qid": "Q61386509",
+    "name": "Telšiai city stadium",
+    "lon": 22.2424,
+    "lat": 55.9848,
+    "capacity": 2250,
+    "source": "https://en.wikipedia.org/wiki/FC_D%C5%BEiugas_Tel%C5%A1iai"
+  },
+  "Q16478096": {
+    "qid": "Q7428369",
+    "name": "Šiauliai City Stadium",
+    "lon": 23.2956,
+    "lat": 55.9367,
+    "capacity": 3000,
+    "source": "https://en.wikipedia.org/wiki/FA_%C5%A0iauliai"
+  },
+  "Q20439445": {
+    "qid": "Q60785621",
+    "name": "Wittmann Antal park",
+    "source": "https://en.wikipedia.org/wiki/Mosonmagyar%C3%B3v%C3%A1ri_TE"
+  },
+  "Q21659260": {
+    "qid": "Q1008046",
+    "name": "Gany Muratbayev Stadium",
+    "lon": 65.503439,
+    "lat": 44.826029,
+    "capacity": 7300,
+    "source": "https://en.wikipedia.org/wiki/FC_Baikonur"
+  },
+  "Q23057839": {
+    "qid": "Q4126424",
+    "name": "Vostok Stadium",
+    "lon": 82.586921,
+    "lat": 49.969924,
+    "capacity": 8500,
+    "source": "https://en.wikipedia.org/wiki/FC_Altai"
+  },
+  "Q31199501": {
+    "qid": "Q190786",
+    "name": "Jonava City Stadium",
+    "lon": 24.2717,
+    "lat": 55.078,
+    "capacity": 2580,
+    "source": "https://en.wikipedia.org/wiki/FK_Be1"
+  },
+  "Q56833019": {
+    "qid": "Q86752123",
+    "name": "Njarðtaksvöllurinn",
+    "lon": -22.5631,
+    "lat": 63.9906,
+    "source": "https://en.wikipedia.org/wiki/Njar%C3%B0v%C3%ADk_(men's_football)"
+  },
+  "Q57652441": {
+    "qid": "Q7596358",
+    "name": "Jānis Skredelis' stadium",
+    "lon": 24.0883,
+    "lat": 56.9332,
+    "source": "https://en.wikipedia.org/wiki/SK_Super_Nova"
+  },
+  "Q60658427": {
+    "qid": "Q3649379",
+    "name": "Municipal Stadium",
+    "lon": 45.480824,
+    "lat": 41.91165,
+    "capacity": 12000,
+    "source": "https://en.wikipedia.org/wiki/FC_Telavi"
+  },
+  "Q74116224": {
+    "qid": "Q14857353",
+    "name": "Þórsvöllur",
+    "lon": -18.117777777,
+    "lat": 65.691388888,
+    "source": "https://en.wikipedia.org/wiki/%C3%9E%C3%B3r_Akureyri_(men's_football)"
+  },
+  "Q96397011": {
+    "qid": "Q30635032",
+    "name": "Stari Ribnjak Stadium",
+    "lon": 19.217361111,
+    "lat": 42.41175,
+    "source": "https://en.wikipedia.org/wiki/OFK_Mladost_Donja_Gorica"
+  },
+  "Q97516218": {
+    "qid": "Q1728656",
+    "name": "Kaplakriki",
+    "lon": -21.938611,
+    "lat": 64.075833,
+    "capacity": 6000,
+    "source": "https://en.wikipedia.org/wiki/FH_(men's_football)"
+  },
+  "Q106750915": {
+    "qid": "Q127871",
+    "name": "Barel Stadium",
+    "lon": 35.311325,
+    "lat": 32.6898,
+    "capacity": 5200,
+    "source": "https://en.wikipedia.org/wiki/Maccabi_Bnei_Reineh_F.C."
+  },
+  "Q113407279": {
+    "qid": "Q7825697",
+    "name": "Q7825697",
+    "lon": -23.136141,
+    "lat": 66.072956,
+    "capacity": 2000,
+    "source": "https://en.wikipedia.org/wiki/Vestri_(men's_football)"
+  },
+  "Q141167520": {
+    "qid": "Q123663199",
+    "name": "Nisporeni Stadium",
+    "lon": 28.18005,
+    "lat": 47.07637,
+    "source": "https://en.wikipedia.org/wiki/FC_Real_Sire%C8%9Bi"
+  }
+}

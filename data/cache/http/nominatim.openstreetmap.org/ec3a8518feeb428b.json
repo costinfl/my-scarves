@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=65.691389&lon=-18.117778&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":271790872,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":38144359,\"lat\":\"65.6919664\",\"lon\":\"-18.1174179\",\"category\":\"leisure\",\"type\":\"stadium\",\"place_rank\":30,\"importance\":0.23648094285300414,\"addresstype\":\"leisure\",\"name\":\"Boginn\",\"display_name\":\"Boginn, Skarðshlíð, Hlíðarhverfi, Akureyrarbær, Norðurland eystra, 603, Ísland\",\"address\":{\"leisure\":\"Boginn\",\"road\":\"Skarðshlíð\",\"suburb\":\"Hlíðarhverfi\",\"city\":\"Akureyrarbær\",\"ISO3166-2-lvl6\":\"IS-AKU\",\"state_district\":\"Norðurland eystra\",\"ISO3166-2-lvl5\":\"IS-6\",\"postcode\":\"603\",\"country\":\"Ísland\",\"country_code\":\"is\"},\"boundingbox\":[\"65.6913968\",\"65.6922969\",\"-18.1188636\",\"-18.1160776\"]}",
+  "fetchedAt": "2026-12-06T23:55:45.291Z"
+}

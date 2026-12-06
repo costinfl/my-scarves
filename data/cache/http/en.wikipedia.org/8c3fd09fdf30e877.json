@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://en.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2&prop=wikitext&section=0&redirects=1&page=FC%20St%C4%83uceni",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"parse\":{\"title\":\"FC Stăuceni\",\"pageid\":84832373,\"redirects\":[],\"wikitext\":\"{{short description|Moldovan football club}}\\n{{Infobox football club\\n| name        = FC Stăuceni\\n| image       = FC_Stăuceni.png\\n| full_name   = \\n| nickname    = \\n| founded     = {{Start date and years ago|df=yes|2020|9|30}} \\n| ground      = Stadionul Olimp Stăuceni\\n| capacity    = 750<ref name=\\\"FMF Infrastructura\\\">{{cite web |title=FMF Infrastructura |url=https://www.fmf.md/home/fmf/infrastrcutura/stadioane?page=2 |publisher=Moldovan Football Federation |access-date=18 November 2026 |language=Romanian}}</ref>\\n| chairman    = \\n| owner       = Vladimir Rebeja\\n| manager     = Alexandru Glinca\\n| league      = [[Moldovan Liga 1|Liga 1]]\\n| season      = [[2025–26 Moldovan Liga 1|2025–26]]\\n| position    = 1st, Group A\\n| current     = 2026–27 Moldovan Liga 1\\n| website     = \\n}}\\n\\n'''FC Stăuceni''' is a [[Moldova]]n [[association football]] club based in [[Stăuceni, Chișinău|Stăuceni]]. The club currently competes in the [[Moldovan Liga 1|Liga 1]], the second tier of [[football in Moldova]].\"}}",
+  "fetchedAt": "2026-12-06T23:55:16.335Z"
+}

@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=66.072956&lon=-23.136141&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":271923632,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":176174744,\"lat\":\"66.0728630\",\"lon\":\"-23.1360142\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":0.205345191009919,\"addresstype\":\"leisure\",\"name\":\"Torfnesvöllur\",\"display_name\":\"Torfnesvöllur, Skutli, Ísafjörður, Ísafjarðarbær, Vestfirðir, 400, Ísland\",\"address\":{\"leisure\":\"Torfnesvöllur\",\"road\":\"Skutli\",\"town\":\"Ísafjörður\",\"county\":\"Ísafjarðarbær\",\"ISO3166-2-lvl6\":\"IS-ISA\",\"state_district\":\"Vestfirðir\",\"ISO3166-2-lvl5\":\"IS-4\",\"postcode\":\"400\",\"country\":\"Ísland\",\"country_code\":\"is\"},\"boundingbox\":[\"66.0722990\",\"66.0734270\",\"-23.1374943\",\"-23.1345342\"]}",
+  "fetchedAt": "2026-12-06T23:55:47.466Z"
+}

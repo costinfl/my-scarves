@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=54.806600&lon=25.165000&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":172619421,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":1381993782,\"lat\":\"54.8065109\",\"lon\":\"25.1651274\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":4.5001144426596745e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Galinės g., Galinė, Avižienių seniūnija, Vilniaus rajono savivaldybė, Vilniaus apskritis, 14301, Lietuva\",\"address\":{\"road\":\"Galinės g.\",\"village\":\"Galinė\",\"county\":\"Avižienių seniūnija\",\"state_district\":\"Vilniaus rajono savivaldybė\",\"ISO3166-2-lvl5\":\"LT-58\",\"state\":\"Vilniaus apskritis\",\"ISO3166-2-lvl4\":\"LT-VL\",\"postcode\":\"14301\",\"country\":\"Lietuva\",\"country_code\":\"lt\"},\"boundingbox\":[\"54.8059106\",\"54.8071111\",\"25.1642162\",\"25.1660385\"]}",
+  "fetchedAt": "2026-12-06T23:55:28.885Z"
+}
