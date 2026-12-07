@@ -132,7 +132,7 @@
   },
   "Q6703": {
     "status": "unchecked",
-    "checkedAt": "2026-10-14",
+    "checkedAt": "2026-12-06",
     "note": "fetch failed"
   },
   "Q6748": {
@@ -169,7 +169,7 @@
   },
   "Q8623": {
     "status": "unchecked",
-    "checkedAt": "2026-10-14",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 503"
   },
   "Q8639": {
@@ -832,7 +832,7 @@
   },
   "Q51976": {
     "status": "unchecked",
-    "checkedAt": "2026-10-14",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 429"
   },
   "Q52942": {
@@ -843,7 +843,7 @@
   },
   "Q58247": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q60495": {
@@ -917,7 +917,7 @@
   },
   "Q104761": {
     "status": "unchecked",
-    "checkedAt": "2026-10-14",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 403"
   },
   "Q104770": {
@@ -1016,7 +1016,7 @@
   },
   "Q134241": {
     "status": "unchecked",
-    "checkedAt": "2026-10-14",
+    "checkedAt": "2026-12-07",
     "note": "homepage answered 403"
   },
   "Q134255": {
@@ -1070,7 +1070,7 @@
   },
   "Q142570": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "homepage answered 404"
   },
   "Q142581": {
@@ -1393,7 +1393,7 @@
   },
   "Q194170": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q194393": {
@@ -1430,7 +1430,7 @@
   },
   "Q201584": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 403"
   },
   "Q201969": {
@@ -1468,7 +1468,7 @@
   },
   "Q204888": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 403"
   },
   "Q205685": {
@@ -1494,7 +1494,7 @@
   },
   "Q206585": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 403"
   },
   "Q206692": {
@@ -2117,7 +2117,7 @@
   },
   "Q275626": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 403"
   },
   "Q276346": {
@@ -2183,7 +2183,7 @@
   },
   "Q288932": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q289286": {
@@ -2217,7 +2217,7 @@
   },
   "Q289613": {
     "status": "unchecked",
-    "checkedAt": "2026-10-14",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 403"
   },
   "Q289707": {
@@ -2433,7 +2433,7 @@
   },
   "Q331589": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q332642": {
@@ -2595,8 +2595,8 @@
   },
   "Q382418": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
-    "note": "The operation was aborted due to timeout"
+    "checkedAt": "2026-12-07",
+    "note": "homepage answered 523"
   },
   "Q385518": {
     "url": "https://eshop.sigmafotbal.cz",
@@ -2654,7 +2654,7 @@
   },
   "Q393281": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q393286": {
@@ -2664,7 +2664,7 @@
   },
   "Q393302": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "homepage answered 404"
   },
   "Q394452": {
@@ -2710,7 +2710,7 @@
   },
   "Q420594": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q421665": {
@@ -2727,7 +2727,7 @@
   },
   "Q423115": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q425599": {
@@ -2804,7 +2804,7 @@
   },
   "Q455991": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 403"
   },
   "Q457460": {
@@ -2886,8 +2886,8 @@
   },
   "Q484990": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
-    "note": "homepage answered 202"
+    "checkedAt": "2026-12-07",
+    "note": "homepage answered 404"
   },
   "Q495299": {
     "status": "none",
@@ -3043,7 +3043,7 @@
   },
   "Q546557": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "homepage answered 403"
   },
   "Q549650": {
@@ -3127,7 +3127,7 @@
   },
   "Q592241": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 403"
   },
   "Q594092": {
@@ -3165,7 +3165,7 @@
   },
   "Q605383": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "fetch failed"
   },
   "Q605756": {
@@ -3283,7 +3283,7 @@
   },
   "Q630939": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "homepage answered 403"
   },
   "Q633521": {
@@ -3721,7 +3721,7 @@
   },
   "Q728557": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q729512": {
@@ -3747,9 +3747,10 @@
     "checkedAt": "2026-10-12"
   },
   "Q733451": {
-    "status": "unchecked",
-    "checkedAt": "2026-10-15",
-    "note": "homepage answered 503"
+    "status": "none",
+    "checkedAt": "2026-12-07",
+    "terms": 2,
+    "note": "no shop link on the homepage (or it is built by JavaScript)"
   },
   "Q734785": {
     "url": "https://sklep.lechia.pl",
@@ -3758,7 +3759,7 @@
   },
   "Q736986": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "homepage answered 526"
   },
   "Q737714": {
@@ -3947,7 +3948,7 @@
   },
   "Q757754": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 403"
   },
   "Q759482": {
@@ -3969,7 +3970,7 @@
   },
   "Q767400": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 403"
   },
   "Q769793": {
@@ -4108,7 +4109,7 @@
   },
   "Q824450": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 403"
   },
   "Q824850": {
@@ -4217,7 +4218,7 @@
   },
   "Q845043": {
     "status": "unchecked",
-    "checkedAt": "2026-10-14",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 403"
   },
   "Q845137": {
@@ -4249,7 +4250,7 @@
   },
   "Q846368": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 403"
   },
   "Q847326": {
@@ -4363,7 +4364,7 @@
   },
   "Q875114": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 403"
   },
   "Q875120": {
@@ -4393,7 +4394,7 @@
   },
   "Q891262": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q891679": {
@@ -4457,7 +4458,7 @@
   },
   "Q920281": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q921158": {
@@ -4527,12 +4528,12 @@
   },
   "Q933068": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "homepage answered 403"
   },
   "Q936187": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q937213": {
@@ -4602,7 +4603,7 @@
   },
   "Q991727": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q994811": {
@@ -4772,7 +4773,7 @@
   },
   "Q1071313": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "fetch failed"
   },
   "Q1071713": {
@@ -4788,7 +4789,7 @@
   },
   "Q1093688": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q1104682": {
@@ -4868,7 +4869,7 @@
   },
   "Q1130570": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "fetch failed"
   },
   "Q1130849": {
@@ -4893,9 +4894,9 @@
     "checkedAt": "2026-10-10"
   },
   "Q1136016": {
-    "status": "unchecked",
-    "checkedAt": "2026-10-14",
-    "note": "fetch failed"
+    "url": "https://lineaoroteam.it/1792-prodotti-merchandising-ufficiale-del-cosenza-calcio",
+    "status": "candidate",
+    "checkedAt": "2026-12-06"
   },
   "Q1136977": {
     "status": "none",
@@ -5002,7 +5003,7 @@
   },
   "Q1176524": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 403"
   },
   "Q1192755": {
@@ -5103,7 +5104,7 @@
   },
   "Q1290348": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 404"
   },
   "Q1302027": {
@@ -5180,7 +5181,7 @@
   },
   "Q1354304": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q1356582": {
@@ -5404,7 +5405,7 @@
   },
   "Q1418838": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q1423118": {
@@ -5648,17 +5649,17 @@
   },
   "Q1718617": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "homepage answered 404"
   },
   "Q1718622": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q1719034": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 403"
   },
   "Q1735177": {
@@ -5802,7 +5803,7 @@
   },
   "Q2012138": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "fetch failed"
   },
   "Q2027156": {
@@ -5958,7 +5959,7 @@
   },
   "Q2276413": {
     "status": "unchecked",
-    "checkedAt": "2026-10-14",
+    "checkedAt": "2026-12-07",
     "note": "homepage answered 403"
   },
   "Q2299795": {
@@ -6225,7 +6226,7 @@
   },
   "Q3063100": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "homepage answered 403"
   },
   "Q3063273": {
@@ -6320,7 +6321,7 @@
   },
   "Q3544330": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "homepage answered 404"
   },
   "Q3625019": {
@@ -6331,12 +6332,12 @@
   },
   "Q3648810": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "fetch failed"
   },
   "Q3755086": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q3845557": {
@@ -6346,7 +6347,7 @@
   },
   "Q4103535": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q4122219": {
@@ -6402,7 +6403,7 @@
   },
   "Q4502972": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q4586760": {
@@ -6450,7 +6451,7 @@
   },
   "Q4984057": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "fetch failed"
   },
   "Q5113698": {
@@ -6529,7 +6530,7 @@
   },
   "Q5426036": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q5426320": {
@@ -6566,7 +6567,7 @@
   },
   "Q5649871": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "homepage answered 403"
   },
   "Q5765870": {
@@ -6866,7 +6867,7 @@
   },
   "Q12654411": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "homepage answered 403"
   },
   "Q12723169": {
@@ -6909,7 +6910,7 @@
   },
   "Q13534332": {
     "status": "unchecked",
-    "checkedAt": "2026-10-14",
+    "checkedAt": "2026-12-07",
     "note": "homepage answered 403"
   },
   "Q14428120": {
@@ -7130,7 +7131,7 @@
   },
   "Q19365065": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q19577056": {
@@ -7158,7 +7159,7 @@
   },
   "Q19963391": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "homepage answered 403"
   },
   "Q20054860": {
@@ -7195,7 +7196,7 @@
   },
   "Q20949669": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "homepage answered 403"
   },
   "Q20979061": {
@@ -7220,9 +7221,10 @@
     "checkedAt": "2026-10-14"
   },
   "Q23057839": {
-    "status": "unchecked",
-    "checkedAt": "2026-10-15",
-    "note": "homepage answered 403"
+    "status": "none",
+    "checkedAt": "2026-12-07",
+    "terms": 2,
+    "note": "no shop link on the homepage (or it is built by JavaScript)"
   },
   "Q23777444": {
     "status": "none",
@@ -7281,7 +7283,7 @@
   },
   "Q25497952": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-07",
     "note": "fetch failed"
   },
   "Q26223027": {
@@ -7556,7 +7558,7 @@
   },
   "Q109236652": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "The operation was aborted due to timeout"
   },
   "Q113318729": {
@@ -7577,7 +7579,7 @@
   },
   "Q115821135": {
     "status": "unchecked",
-    "checkedAt": "2026-10-15",
+    "checkedAt": "2026-12-06",
     "note": "fetch failed"
   },
   "Q117206645": {
@@ -7644,9 +7646,10 @@
     "note": "no shop link on the homepage (or it is built by JavaScript)"
   },
   "Q134883767": {
-    "status": "unchecked",
-    "checkedAt": "2026-10-15",
-    "note": "homepage answered 503"
+    "status": "none",
+    "checkedAt": "2026-12-07",
+    "terms": 2,
+    "note": "no shop link on the homepage (or it is built by JavaScript)"
   },
   "Q135213959": {
     "url": "https://starstore.gr",
