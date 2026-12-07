@@ -1,22 +1,33 @@
 name: Import clubs
 
-# Four jobs that hand data to each other through one branch (import/run-<id>), so each job's
-# results are pushed as soon as it ends and a slow or failed later job never loses earlier work.
+# Season refresh and manual imports. Jobs hand data to each other through ONE branch (import/run-<id>),
+# so each job's results are pushed as soon as it ends and a slow or failed later job never loses earlier work.
 # Like a Maven multi-module build: each job is a module with its own timeout, run in order.
-#   import    clubs and stadiums from Wikidata (about a minute)
+#   plan      splits the associations into batches (a job is limited to 30 minutes of importing)
+#   import    clubs and stadiums from Wikidata, one batch after the other
 #   enrich    logos, UEFA ids, colours, palettes, Wikipedia home kits, infobox grounds, blurbs, addresses, cross-border homes
 #   fanshops  visits each club's website; the slowest stage, so it gets its own time budget and
 #             commits whatever it finished even if it runs out of time (the rest is retried next run)
-#   pr        coverage report and the pull request, even if enrich or fanshops failed
+#   pr        coverage report and ONE pull request for the whole run, even if enrich or fanshops failed
+# The batches of a job run one at a time (max-parallel: 1), so they never push to the branch at the same time.
+# If one import batch fails, no PR is opened; the data of the other batches stays on the branch and the
+# failed batch can be run again by hand with the codes shown in its job name.
+#
+# Scheduled: the new season's lists appear on Wikidata/Wikipedia some weeks after it starts, so the refresh
+# runs on 15 Aug, 15 Sep and 15 Oct. A run that finds nothing new opens no PR. Clubs I own a scarf of that
+# are no longer in tier 1/2 are listed under "Kept outside tier 1/2" in the report; they stay on the site.
 
 on:
+  schedule:
+    - cron: '23 5 15 8,9,10 *'
   workflow_dispatch:
     inputs:
       associations:
-        description: 'UEFA association codes, space-separated (e.g. ROU ENG ESP)'
+        description: 'UEFA association codes, space-separated (e.g. ROU ENG ESP), or ALL'
         required: true
+        default: 'ALL'
       refresh:
-        description: 'Ignore the Wikidata cache'
+        description: 'Ignore the caches (Wikidata, logos, kits, ...); the scheduled refresh only ignores the Wikidata cache'
         type: boolean
         default: false
 
@@ -29,40 +40,78 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  CODES: ${{ inputs.associations }}
   REFRESH: ${{ inputs.refresh && '--refresh' || '' }}
+  # The scheduled refresh must see the new season, so the import never reads its cache; enrich keeps its own.
+  IMPORT_REFRESH: ${{ (inputs.refresh || github.event_name == 'schedule') && '--refresh' || '' }}
   BRANCH: import/run-${{ github.run_id }}
 
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      batches: ${{ steps.plan.outputs.batches }}
+      codes: ${{ steps.plan.outputs.codes }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - id: plan
+        env:
+          INPUT: ${{ inputs.associations }}
+        run: node pipeline/plan-batches.ts
+
   import:
+    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        codes: ${{ fromJSON(needs.plan.outputs.batches) }}
+    name: import ${{ matrix.codes }}
+    env:
+      CODES: ${{ matrix.codes }}
     steps:
-      - name: Validate input
-        run: |
-          if ! [[ "$CODES" =~ ^[A-Za-z]{3}( +[A-Za-z]{3})*$ ]]; then
-            echo "::error::associations must be 3-letter codes separated by spaces"; exit 1
-          fi
       - uses: actions/checkout@v7
+      - name: Continue on the import branch (the first batch creates it)
+        run: |
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+            git fetch --depth=1 origin "$BRANCH"
+            git checkout -B "$BRANCH" FETCH_HEAD
+          else
+            git switch -c "$BRANCH"
+          fi
       - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-      - run: npm run import -- $CODES $REFRESH
+      - run: npm run import -- $CODES $IMPORT_REFRESH
       - name: Push to the import branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c "$BRANCH"
           git add -A data
           git diff --cached --quiet || git commit -m "Import $CODES from Wikidata"
           git push origin "HEAD:$BRANCH"
 
   enrich:
-    needs: import
+    needs: [plan, import]
+    # Runs after every import batch, also when one failed: the others still have data worth enriching.
+    if: ${{ !cancelled() && needs.import.result != 'skipped' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        codes: ${{ fromJSON(needs.plan.outputs.batches) }}
+    name: enrich ${{ matrix.codes }}
+    env:
+      CODES: ${{ matrix.codes }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -84,10 +133,18 @@ jobs:
           git push origin "HEAD:$BRANCH"
 
   fanshops:
-    needs: enrich
+    needs: [plan, enrich]
     if: ${{ !cancelled() && needs.enrich.result != 'skipped' }}
     runs-on: ubuntu-latest
     timeout-minutes: 140
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        codes: ${{ fromJSON(needs.plan.outputs.batches) }}
+    name: fanshops ${{ matrix.codes }}
+    env:
+      CODES: ${{ matrix.codes }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -112,10 +169,12 @@ jobs:
           git push origin "HEAD:$BRANCH"
 
   pr:
-    needs: [import, enrich, fanshops]
+    needs: [plan, import, enrich, fanshops]
     if: ${{ always() && needs.import.result == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      CODES: ${{ needs.plan.outputs.codes }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -134,16 +193,20 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           ENRICH: ${{ needs.enrich.result }}
           FANSHOPS: ${{ needs.fanshops.result }}
+          EVENT: ${{ github.event_name }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A data
-          git diff --cached --quiet || git commit -m "Coverage report for $CODES"
+          git diff --cached --quiet || git commit -m "Coverage report"
           git push origin "HEAD:$BRANCH"
           git fetch --depth=1 origin main
           if git diff --quiet origin/main -- data/ assets/; then
             echo "No data changes."; exit 0
           fi
+          COUNT=$(wc -w <<< "$CODES")
+          if [ "$COUNT" -gt 8 ]; then WHAT="$COUNT associations"; else WHAT="$CODES"; fi
+          if [ "$EVENT" = schedule ]; then TITLE="Season refresh: $WHAT"; else TITLE="Import $WHAT"; fi
           {
             echo "Automated import for: $CODES"
             echo
@@ -160,4 +223,4 @@ jobs:
               cat data/generated/coverage.md
             fi
           } > "$RUNNER_TEMP/body.md"
-          gh pr create --title "Import $CODES" --body-file "$RUNNER_TEMP/body.md" --base main --head "$BRANCH"
+          gh pr create --title "$TITLE" --body-file "$RUNNER_TEMP/body.md" --base main --head "$BRANCH"

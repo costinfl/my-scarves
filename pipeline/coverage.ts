@@ -13,6 +13,8 @@ const md = coverageMarkdown({
   clubs: readJson(paths.clubs, []),
   stadiums: readJson(paths.stadiums, []),
   report: readJson(paths.importReport, {}),
+  scarves: readJson(paths.scarves, []),
+  packs: readJson(paths.packs, []),
   enrichment: {
     logos: readJson(paths.enriched.logos, {}),
     uefa: readJson(paths.enriched.uefa, {}),
