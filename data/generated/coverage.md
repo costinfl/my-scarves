@@ -1,6 +1,6 @@
 # Coverage report, season 2026-27
 
-Counts are clubs with a current tier 1/2 membership. "Missing" columns count clubs lacking the field.
+Counts are clubs with a current tier 1/2 membership. "Missing" columns count clubs lacking the field. Stadium: Wikidata venue, else the ground linked in the Wikipedia infobox.
 
 | Association | Clubs | Expected | No stadium | No coordinates | No logo | No website |
 |---|---:|---:|---:|---:|---:|---:|
@@ -40,25 +40,25 @@ Counts are clubs with a current tier 1/2 membership. "Missing" columns count clu
 | MDA Moldova | 15 | 12 | 7 (47%) | 7 (47%) | 14 (93%) | 9 (60%) |
 | MNE Montenegro | 25 | 22 | 3 (12%) | 3 (12%) | 25 (100%) | 17 (68%) |
 | NED Netherlands | 37 | 38 | 0 (0%) | 0 (0%) | 24 (65%) | 0 (0%) |
-| MKD North Macedonia | 22 | 20 | 6 (27%) | 6 (27%) | 19 (86%) | 10 (45%) |
-| NIR Northern Ireland | 28 | 41 | 12 (43%) | 12 (43%) | 28 (100%) | 3 (11%) |
-| NOR Norway | 29 | 32 | 2 (7%) | 2 (7%) | 20 (69%) | 0 (0%) |
+| MKD North Macedonia | 22 | 20 | 5 (23%) | 5 (23%) | 19 (86%) | 10 (45%) |
+| NIR Northern Ireland | 28 | 41 | 11 (39%) | 11 (39%) | 28 (100%) | 3 (11%) |
+| NOR Norway | 29 | 32 | 0 (0%) | 0 (0%) | 20 (69%) | 0 (0%) |
 | POL Poland | 36 | 36 | 1 (3%) | 1 (3%) | 28 (78%) | 2 (6%) |
-| POR Portugal | 33 | 36 | 4 (12%) | 4 (12%) | 28 (85%) | 0 (0%) |
-| IRL Republic of Ireland | 20 | 20 | 1 (5%) | 3 (15%) | 19 (95%) | 0 (0%) |
-| ROU Romania | 32 | 37 | 6 (19%) | 6 (19%) | 28 (88%) | 1 (3%) |
+| POR Portugal | 33 | 36 | 3 (9%) | 3 (9%) | 28 (85%) | 0 (0%) |
+| IRL Republic of Ireland | 20 | 20 | 0 (0%) | 2 (10%) | 19 (95%) | 0 (0%) |
+| ROU Romania | 32 | 37 | 2 (6%) | 3 (9%) | 28 (88%) | 1 (3%) |
 | RUS Russia | 39 | 38 | 3 (8%) | 3 (8%) | 32 (82%) | 0 (0%) |
 | SMR San Marino | 15 | 15 | 0 (0%) | 3 (20%) | 14 (93%) | 4 (27%) |
 | SCO Scotland | 19 | 22 | 0 (0%) | 0 (0%) | 18 (95%) | 0 (0%) |
-| SRB Serbia | 29 | 34 | 10 (34%) | 10 (34%) | 25 (86%) | 3 (10%) |
-| SVK Slovakia | 26 | 24 | 7 (27%) | 7 (27%) | 25 (96%) | 4 (15%) |
-| SVN Slovenia | 28 | 26 | 8 (29%) | 8 (29%) | 26 (93%) | 2 (7%) |
+| SRB Serbia | 29 | 34 | 5 (17%) | 5 (17%) | 25 (86%) | 3 (10%) |
+| SVK Slovakia | 26 | 24 | 4 (15%) | 4 (15%) | 25 (96%) | 4 (15%) |
+| SVN Slovenia | 28 | 26 | 7 (25%) | 7 (25%) | 25 (89%) | 2 (7%) |
 | ESP Spain | 41 | 42 | 0 (0%) | 0 (0%) | 35 (85%) | 0 (0%) |
-| SWE Sweden | 32 | 32 | 1 (3%) | 1 (3%) | 27 (84%) | 7 (22%) |
-| SUI Switzerland | 22 | 22 | 2 (9%) | 2 (9%) | 9 (41%) | 0 (0%) |
-| TUR Türkiye | 38 | 37 | 14 (37%) | 14 (37%) | 28 (74%) | 5 (13%) |
-| UKR Ukraine | 47 | 34 | 17 (36%) | 17 (36%) | 34 (72%) | 13 (28%) |
-| WAL Wales | 21 | 29 | 9 (43%) | 9 (43%) | 21 (100%) | 0 (0%) |
+| SWE Sweden | 32 | 32 | 0 (0%) | 0 (0%) | 27 (84%) | 7 (22%) |
+| SUI Switzerland | 22 | 22 | 1 (5%) | 1 (5%) | 9 (41%) | 0 (0%) |
+| TUR Türkiye | 38 | 37 | 6 (16%) | 6 (16%) | 28 (74%) | 5 (13%) |
+| UKR Ukraine | 47 | 34 | 6 (13%) | 6 (13%) | 34 (72%) | 13 (28%) |
+| WAL Wales | 21 | 29 | 7 (33%) | 7 (33%) | 21 (100%) | 0 (0%) |
 
 Not imported yet: 0 of 55 associations.
 
@@ -104,25 +104,25 @@ Counts of clubs that have the field. Logo: UEFA badge / Commons file. Colours: W
 | MDA Moldova | 15 | 5 / 1 | 1 / 10 | 14 (93%) | 8 (53%) | 0 (0%) |
 | MNE Montenegro | 25 | 12 / 0 | 0 / 20 | 25 (100%) | 22 (88%) | 0 (0%) |
 | NED Netherlands | 37 | 22 / 13 | 3 / 27 | 37 (100%) | 37 (100%) | 31 (84%) |
-| MKD North Macedonia | 22 | 12 / 3 | 0 / 18 | 22 (100%) | 16 (73%) | 2 (9%) |
-| NIR Northern Ireland | 28 | 11 / 0 | 9 / 17 | 28 (100%) | 16 (57%) | 12 (43%) |
-| NOR Norway | 29 | 19 / 8 | 16 / 11 | 29 (100%) | 27 (93%) | 8 (28%) |
-| POL Poland | 36 | 20 / 8 | 21 / 11 | 36 (100%) | 35 (97%) | 4 (11%) |
-| POR Portugal | 33 | 23 / 4 | 9 / 18 | 33 (100%) | 29 (88%) | 21 (64%) |
-| IRL Republic of Ireland | 20 | 12 / 1 | 1 / 16 | 20 (100%) | 17 (85%) | 16 (80%) |
-| ROU Romania | 32 | 14 / 4 | 1 / 17 | 32 (100%) | 26 (81%) | 16 (50%) |
-| RUS Russia | 39 | 15 / 7 | 2 / 29 | 39 (100%) | 36 (92%) | 13 (33%) |
+| MKD North Macedonia | 22 | 12 / 3 | 0 / 18 | 22 (100%) | 17 (77%) | 2 (9%) |
+| NIR Northern Ireland | 28 | 11 / 0 | 9 / 17 | 28 (100%) | 17 (61%) | 12 (43%) |
+| NOR Norway | 29 | 19 / 8 | 16 / 11 | 29 (100%) | 29 (100%) | 8 (28%) |
+| POL Poland | 36 | 21 / 8 | 21 / 11 | 36 (100%) | 35 (97%) | 4 (11%) |
+| POR Portugal | 33 | 23 / 4 | 9 / 18 | 33 (100%) | 30 (91%) | 22 (67%) |
+| IRL Republic of Ireland | 20 | 12 / 1 | 1 / 16 | 20 (100%) | 18 (90%) | 16 (80%) |
+| ROU Romania | 32 | 14 / 4 | 1 / 17 | 32 (100%) | 29 (91%) | 16 (50%) |
+| RUS Russia | 39 | 15 / 7 | 2 / 29 | 39 (100%) | 36 (92%) | 14 (36%) |
 | SMR San Marino | 15 | 13 / 1 | 12 / 3 | 15 (100%) | 12 (80%) | 3 (20%) |
 | SCO Scotland | 19 | 16 / 1 | 1 / 13 | 19 (100%) | 19 (100%) | 14 (74%) |
-| SRB Serbia | 29 | 15 / 4 | 0 / 22 | 29 (100%) | 19 (66%) | 3 (10%) |
-| SVK Slovakia | 26 | 11 / 1 | 1 / 19 | 26 (100%) | 19 (73%) | 9 (35%) |
-| SVN Slovenia | 28 | 10 / 2 | 1 / 19 | 28 (100%) | 20 (71%) | 8 (29%) |
+| SRB Serbia | 29 | 15 / 4 | 0 / 22 | 29 (100%) | 24 (83%) | 3 (10%) |
+| SVK Slovakia | 26 | 11 / 1 | 1 / 19 | 26 (100%) | 22 (85%) | 9 (35%) |
+| SVN Slovenia | 28 | 10 / 3 | 1 / 19 | 28 (100%) | 21 (75%) | 8 (29%) |
 | ESP Spain | 41 | 28 / 6 | 19 / 13 | 41 (100%) | 41 (100%) | 25 (61%) |
-| SWE Sweden | 32 | 10 / 5 | 1 / 24 | 26 (81%) | 31 (97%) | 13 (41%) |
-| SUI Switzerland | 22 | 16 / 13 | 6 / 9 | 22 (100%) | 20 (91%) | 14 (64%) |
-| TUR Türkiye | 38 | 22 / 10 | 8 / 16 | 38 (100%) | 24 (63%) | 6 (16%) |
-| UKR Ukraine | 47 | 10 / 13 | 1 / 25 | 47 (100%) | 30 (64%) | 10 (21%) |
-| WAL Wales | 21 | 13 / 0 | 3 / 17 | 21 (100%) | 12 (57%) | 7 (33%) |
+| SWE Sweden | 32 | 10 / 5 | 1 / 24 | 26 (81%) | 32 (100%) | 13 (41%) |
+| SUI Switzerland | 22 | 16 / 13 | 6 / 9 | 22 (100%) | 21 (95%) | 14 (64%) |
+| TUR Türkiye | 38 | 22 / 10 | 8 / 16 | 38 (100%) | 32 (84%) | 7 (18%) |
+| UKR Ukraine | 47 | 10 / 13 | 1 / 25 | 47 (100%) | 41 (87%) | 10 (21%) |
+| WAL Wales | 21 | 13 / 0 | 3 / 17 | 21 (100%) | 14 (67%) | 7 (33%) |
 
 ## Leagues
 
@@ -789,7 +789,7 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - HUN Várda SE (Q1461967): no home venue (P115)
 - IRL Athlone Town F.C. (Q755656): stadium Athlone Town Stadium has no coordinates
 - IRL Cobh Ramblers F.C. (Q1104682): stadium St Colman's Park has no coordinates
-- IRL Treaty United F.C. (Q105628356): no home venue (P115)
+- IRL Treaty United F.C. (Q105628356): no home venue (P115) on Wikidata; using Markets Field from the Wikipedia infobox
 - ISL FH men's football (Q97516218): no home venue (P115)
 - ISL HK Kópavogur (Q139504898): several home venues (Kópavogsvöllur, Kórinn fjölnota knatthús); first one shown, set stadiumIds in overrides.json to choose
 - ISL Haukar (Q1151908): no home venue (P115)
@@ -887,7 +887,7 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - MDA FCM Ungheni (Q2870109): no home venue (P115)
 - MDA Real Sireti (Q141167520): no home venue (P115)
 - MDA Victoria Bardar (Q7926577): no home venue (P115)
-- MKD FK Arsimi (Q17070649): no home venue (P115)
+- MKD FK Arsimi (Q17070649): no home venue (P115) on Wikidata; using Gradski stadion Gostivar from the Wikipedia infobox
 - MKD FK Gorno Lisiče (Q5426144): several home venues (Cementarnica Stadium, Gorno Lisiče Stadium); first one shown, set stadiumIds in overrides.json to choose
 - MKD FK Kamjan (Q17070682): no home venue (P115)
 - MKD FK Kožuf (Q2507730): no home venue (P115)
@@ -908,7 +908,7 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - NIR Annagh United F.C. (Q2212732): no home venue (P115)
 - NIR Armagh City F.C. (Q2448170): no home venue (P115)
 - NIR Bangor F.C. (Q806549): no home venue (P115)
-- NIR Carrick Rangers F.C. (Q2541808): no home venue (P115)
+- NIR Carrick Rangers F.C. (Q2541808): no home venue (P115) on Wikidata; using Taylors Avenue from the Wikipedia infobox
 - NIR Dundela F.C. (Q771539): no home venue (P115)
 - NIR Harland & Wolff Welders F.C. (Q4496023): no home venue (P115)
 - NIR Limavady United F.C. (Q1929359): no home venue (P115)
@@ -917,10 +917,10 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - NIR Rathfriland Rangers F.C. (Q7295636): no home venue (P115)
 - NIR Strabane Athletic F.C. (Q16850885): no home venue (P115)
 - NIR Warrenpoint Town F.C. (Q2252351): no home venue (P115)
-- NOR Kristiansund BK (Q496190): no home venue (P115)
-- NOR Åsane Fotball (Q217607): no home venue (P115)
+- NOR Kristiansund BK (Q496190): no home venue (P115) on Wikidata; using Kristiansund Stadion from the Wikipedia infobox
+- NOR Åsane Fotball (Q217607): no home venue (P115) on Wikidata; using Åsane Arena from the Wikipedia infobox
 - POL Chrobry Głogów (Q5113698): no home venue (P115)
-- POR AVS Futebol SAD (Q120775987): no home venue (P115)
+- POR AVS Futebol SAD (Q120775987): no home venue (P115) on Wikidata; using Estádio do CD das Aves from the Wikipedia infobox
 - POR Casa Pia A.C. (Q1046440): no home venue (P115)
 - POR F.C. Alverca (Q1386850): no home venue (P115)
 - POR Liga Portugal 2: excluded FC Porto B (Q5423714)
@@ -929,12 +929,12 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - POR Lusitânia F.C. (Q6705180): no home venue (P115)
 - ROU CSC 1599 Șelimbăr (Q66424141): no home venue (P115)
 - ROU CSC Dumbrăvița (Q55618976): no home venue (P115)
-- ROU CSL Ștefăneștii de Jos (Q18539440): no home venue (P115)
-- ROU FC Bihor Oradea (Q113541238): no home venue (P115)
+- ROU CSL Ștefăneștii de Jos (Q18539440): no home venue (P115) on Wikidata; using Stadionul Dumitru Mătărău from the Wikipedia infobox
+- ROU FC Bihor Oradea (Q113541238): no home venue (P115) on Wikidata; using Stadionul Iuliu Bodola from the Wikipedia infobox
 - ROU FC Dinamo Bucharest (Q204237): several home venues (Stadionul Dinamo, National Arena); first one shown, set stadiumIds in overrides.json to choose
 - ROU FC Rapid București (Q245162): several home venues (Stadionul Regie, Stadionul Rapid-Giulești); first one shown, set stadiumIds in overrides.json to choose
-- ROU Gloria Bistrița (Q56677281): no home venue (P115)
-- ROU SC Popești-Leordeni (Q55593565): no home venue (P115)
+- ROU Gloria Bistrița (Q56677281): no home venue (P115) on Wikidata; using Stadionul Gloria from the Wikipedia infobox
+- ROU SC Popești-Leordeni (Q55593565): no home venue (P115) on Wikidata; using Stadionul Inter Gaz from the Wikipedia infobox
 - ROU Știința Poli Timișoara (Q4654417): several home venues (Stadionul Dan Păltinișanu, Stadionul Știința); first one shown, set stadiumIds in overrides.json to choose
 - RUS FC Chayka Peschanokopskoye (Q25396688): no home venue (P115)
 - RUS FC Dynamo Makhachkala (Q2494171): several home venues (Dynamo Stadium, Anji Arena); first one shown, set stadiumIds in overrides.json to choose
@@ -954,22 +954,22 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - SMR Tre Fiori Football Club (Q506224): stadium Stadio di Fiorentino has no coordinates
 - SRB FK Bor (Q2123289): no home venue (P115)
 - SRB FK Jedinstvo Ub (Q1388917): no home venue (P115)
-- SRB FK Loznica (Q4863629): no home venue (P115)
+- SRB FK Loznica (Q4863629): no home venue (P115) on Wikidata; using Lagator Stadium from the Wikipedia infobox
 - SRB FK Mačva Šabac (Q2614598): no home venue (P115)
-- SRB FK Proleter 023 (Q140302346): no home venue (P115)
-- SRB FK TSC (Q828297): no home venue (P115)
+- SRB FK Proleter 023 (Q140302346): no home venue (P115) on Wikidata; using Stadion Karađorđev park from the Wikipedia infobox
+- SRB FK TSC (Q828297): no home venue (P115) on Wikidata; using TSC Arena from the Wikipedia infobox
 - SRB FK Železničar Pančevo (Q12760457): no home venue (P115)
-- SRB GFK Dubočica (Q5426131): no home venue (P115)
+- SRB GFK Dubočica (Q5426131): no home venue (P115) on Wikidata; using Dubočica Stadium from the Wikipedia infobox
 - SRB OFK Vršac (Q61130291): no home venue (P115)
-- SRB RFK Grafičar Beograd (Q3063273): no home venue (P115)
+- SRB RFK Grafičar Beograd (Q3063273): no home venue (P115) on Wikidata; using Rajko Mitić Stadium from the Wikipedia infobox
 - SUI FC Rapperswil-Jona (Q681483): no home venue (P115)
-- SUI FC Stade Lausanne-Ouchy (Q869907): no home venue (P115)
+- SUI FC Stade Lausanne-Ouchy (Q869907): no home venue (P115) on Wikidata; using Stade Olympique de la Pontaise from the Wikipedia infobox
 - SUI FC Vaduz (Q216773): plays abroad, home association LIE
 - SVK FC Slovan Galanta (Q994813): no home venue (P115)
 - SVK FO Bytča (Q5426970): no home venue (P115)
-- SVK KFC Komárno (Q921158): no home venue (P115)
-- SVK MFK Dukla Banská Bystrica (Q33501180): no home venue (P115)
-- SVK MFK Lokomotíva Zvolen (Q6715606): no home venue (P115)
+- SVK KFC Komárno (Q921158): no home venue (P115) on Wikidata; using Štadión FC ViOn from the Wikipedia infobox
+- SVK MFK Dukla Banská Bystrica (Q33501180): no home venue (P115) on Wikidata; using SNP Stadium from the Wikipedia infobox
+- SVK MFK Lokomotíva Zvolen (Q6715606): no home venue (P115) on Wikidata; using TJ Baník Stadium from the Wikipedia infobox
 - SVK MŠK Žilina (Q209640): current member of both tiers
 - SVK OFK Baník Lehota pod Vtáčnikom (Q127425115): no home venue (P115)
 - SVK OFK Malženice (Q56277421): no home venue (P115)
@@ -977,48 +977,48 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - SVN ND Bilje (Q16250481): no home venue (P115)
 - SVN ND Dravinja (Q6953364): no home venue (P115)
 - SVN ND Lendava 1903 (Q16843233): current member of both tiers
-- SVN NK Bravo (Q64363556): no home venue (P115)
+- SVN NK Bravo (Q64363556): no home venue (P115) on Wikidata; using Stožice Stadium from the Wikipedia infobox
 - SVN NK Brda (Q16736174): no home venue (P115)
 - SVN NK Brežice (Q12797183): no home venue (P115)
 - SVN NK Brinje-Grosuplje (Q16828238): current member of both tiers
 - SVN NK Brinje-Grosuplje (Q16828238): no home venue (P115)
 - SVN NK Slavija Vevče (Q6954593): no home venue (P115)
 - SVN NK Šenčur (Q6954621): no home venue (P115)
-- SWE Nordic United FC (Q116950171): no home venue (P115)
-- TUR Amed S.F.K. (Q1231804): no home venue (P115)
-- TUR Ankara Keçiörengücü S.K. (Q1536956): no home venue (P115)
-- TUR Bandırmaspor (Q806415): no home venue (P115)
+- SWE Nordic United FC (Q116950171): no home venue (P115) on Wikidata; using Södertälje fotbollsarena from the Wikipedia infobox
+- TUR Amed S.F.K. (Q1231804): no home venue (P115) on Wikidata; using Diyarbakır Stadium from the Wikipedia infobox
+- TUR Ankara Keçiörengücü S.K. (Q1536956): no home venue (P115) on Wikidata; using Ankara Aktepe Stadium from the Wikipedia infobox
+- TUR Bandırmaspor (Q806415): no home venue (P115) on Wikidata; using 17 Eylül Stadium from the Wikipedia infobox
 - TUR Batman Petrolspor (Q4869413): no home venue (P115)
 - TUR Bodrum FK (Q20472948): no home venue (P115)
-- TUR Boluspor (Q891679): no home venue (P115)
-- TUR Esenler Erokspor (Q31192116): no home venue (P115)
-- TUR Eyüpspor (Q118919): no home venue (P115)
+- TUR Boluspor (Q891679): no home venue (P115) on Wikidata; using Bolu Atatürk Stadium from the Wikipedia infobox
+- TUR Esenler Erokspor (Q31192116): no home venue (P115) on Wikidata; using Esenler Stadium from the Wikipedia infobox
+- TUR Eyüpspor (Q118919): no home venue (P115) on Wikidata; using Esenyurt Necmi Kadıoğlu Stadium from the Wikipedia infobox
 - TUR Fatih Karagümrük S.K. (Q1398111): several home venues (Atatürk Olympic Stadium, Vefa Stadium); first one shown, set stadiumIds in overrides.json to choose
 - TUR Iğdır FK (Q108368442): no home venue (P115)
-- TUR Manisa FK (Q18411460): no home venue (P115)
+- TUR Manisa FK (Q18411460): no home venue (P115) on Wikidata; using Manisa 19 Mayıs Stadium from the Wikipedia infobox
 - TUR Mardin 1969 S.K. (Q97205551): no home venue (P115)
 - TUR Muğlaspor (Q989553): no home venue (P115)
-- TUR Pendikspor (Q1347349): no home venue (P115)
+- TUR Pendikspor (Q1347349): no home venue (P115) on Wikidata; using Pendik Stadium from the Wikipedia infobox
 - TUR Van Büyükşehir Belediyespor (Q815349): no home venue (P115)
 - TUR İstanbul Başakşehir F.K. (Q857938): several home venues (Atatürk Olympic Stadium, Başakşehir Fatih Terim Stadium); first one shown, set stadiumIds in overrides.json to choose
-- UKR FC Ahrobiznes Volochysk (Q12106319): no home venue (P115)
-- UKR FC Alians Lypova Dolyna (Q61373501): no home venue (P115)
+- UKR FC Ahrobiznes Volochysk (Q12106319): no home venue (P115) on Wikidata; using Yunist Stadium, Volochysk from the Wikipedia infobox
+- UKR FC Alians Lypova Dolyna (Q61373501): no home venue (P115) on Wikidata; using Yuvileiny Stadium from the Wikipedia infobox
 - UKR FC Enerhetyk Burshtyn (Q2223870): no home venue (P115)
 - UKR FC Knyazha Shchaslyve (Q2032886): no home venue (P115)
 - UKR FC Komunalnyk Luhansk (Q2032872): no home venue (P115)
-- UKR FC Kryvbas Kryvyi Rih (Q104841018): no home venue (P115)
-- UKR FC Kudrivka (Q120458868): no home venue (P115)
-- UKR FC LNZ Cherkasy (Q55189861): no home venue (P115)
-- UKR FC Livyi Bereh Kyiv (Q107466898): no home venue (P115)
+- UKR FC Kryvbas Kryvyi Rih (Q104841018): no home venue (P115) on Wikidata; using Hirnyk Stadium, Kryvyi Rih from the Wikipedia infobox
+- UKR FC Kudrivka (Q120458868): no home venue (P115) on Wikidata; using Kudrivka Arena from the Wikipedia infobox
+- UKR FC LNZ Cherkasy (Q55189861): no home venue (P115) on Wikidata; using Cherkasy Arena from the Wikipedia infobox
+- UKR FC Livyi Bereh Kyiv (Q107466898): no home venue (P115) on Wikidata; using Arena Livyi Bereh from the Wikipedia infobox
 - UKR FC Lviv (Q4271000): no home venue (P115)
-- UKR FC Metal Kharkiv (Q98656510): no home venue (P115)
-- UKR FC Minaj (Q54877936): no home venue (P115)
+- UKR FC Metal Kharkiv (Q98656510): no home venue (P115) on Wikidata; using Metalist Stadium from the Wikipedia infobox
+- UKR FC Minaj (Q54877936): no home venue (P115) on Wikidata; using Avanhard Stadium, Uzhhorod from the Wikipedia infobox
 - UKR FC Nyva Bershad (Q2042771): no home venue (P115)
 - UKR FC Sirius Zhovti Vody (Q4055342): no home venue (P115)
-- UKR FC Uzhhorod (Q30962897): no home venue (P115)
-- UKR FC VPK-Ahro Shevchenkivka (Q25436464): no home venue (P115)
+- UKR FC Uzhhorod (Q30962897): no home venue (P115) on Wikidata; using Avanhard Stadium, Uzhhorod from the Wikipedia infobox
+- UKR FC VPK-Ahro Shevchenkivka (Q25436464): no home venue (P115) on Wikidata; using Stadium Meteor from the Wikipedia infobox
 - UKR Premier League: excluded FC Karpaty Lviv (Q108197622), duplicate item of Q223360
-- UKR SC Poltava (Q107653964): no home venue (P115)
+- UKR SC Poltava (Q107653964): no home venue (P115) on Wikidata; using Molodizhnyi Stadium from the Wikipedia infobox
 - UKR Ukrainian First League: excluded Q12160468 (no label)
 - UKR Ukrainian First League: excluded Q97379842 (no label)
 - WAL Airbus UK Broughton F.C. (Q553732): current member of both tiers
@@ -1026,8 +1026,8 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - WAL Briton Ferry Llansawel A.F.C. (Q4971508): no home venue (P115)
 - WAL Cambrian United F.C. (Q2934688): no home venue (P115)
 - WAL Cardiff Metropolitan University F.C. (Q2096167): no home venue (P115)
-- WAL Colwyn Bay F.C. (Q2479641): no home venue (P115)
-- WAL Flint Town United F.C. (Q3073748): no home venue (P115)
+- WAL Colwyn Bay F.C. (Q2479641): no home venue (P115) on Wikidata; using Llanelian Road from the Wikipedia infobox
+- WAL Flint Town United F.C. (Q3073748): no home venue (P115) on Wikidata; using Cae-y-Castell from the Wikipedia infobox
 - WAL Holywell Town F.C. (Q5887222): no home venue (P115)
 - WAL Pen-y-Bont FC (Q16847437): no home venue (P115)
 - WAL Trefelin BGC (Q24183338): no home venue (P115)
