@@ -43,6 +43,7 @@ No backend, no database. Data is JSON in `data/`.
 - `npm test` runs the tests
 - `npm run import -- ROU ENG ESP` imports clubs and stadiums
 - `npm run add-scarf` adds a scarf with its photo
+- `npm run add-club -- "Fleetwood Town" ENG` adds a club outside tier 1/2 to my other-clubs list; `npm run other-clubs` fetches their details
 
 ## Done means
 Tests pass, the build passes, and the Pages deploy works. Small commits per phase.

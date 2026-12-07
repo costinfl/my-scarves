@@ -92,26 +92,20 @@ progress stats ("37 of N"), responsive, offline-capable.
 ## 9. Backlog (not built yet)
 Roughly in the order I would build them. Ask before starting one.
 
-### "Other clubs": clubs outside tier 1/2 that I still want in the catalogue
-Scenario: a club is not in the leagues the import covers, but I own a scarf of it or want it listed.
-It fell out of the leagues (relegated, bankrupt, split, merged, no longer exists), or was never in them:
-- Gloria Buzău: a 2007-08 scarf (the Bunica season, the arranged match against Steaua).
-- FC United of Manchester and Fleetwood Town (EFL League Two): I support them, but those leagues are not imported.
-- Brescia, the club Hagi played for, which no longer exists as it was.
-
-Idea:
-- A third kind of league, "Other clubs", per association (working name; "Outside tier 1/2" or "Elsewhere" are alternatives).
-  Clubs in it are not touched by the season import, so the refresh can never drop them.
-- `data/manual/other-clubs.json` is my list: club name + association (+ optional Wikidata QID when the name is ambiguous).
-  The pipeline never writes there.
-- `npm run add-club -- "Fleetwood Town" ENG` finds the club on Wikidata/Wikipedia (the Wikidata QID stays the key), checks that
-  it is a football club, and writes its details (name, stadium, logo, colours, blurb as `draft`) to `data/generated/`,
-  through the same enrich stages as the other clubs. Only Wikidata/Wikipedia data, nothing invented.
-- Runs on demand when I add a name to the list (workflow, opens a data PR like the import), and the season refresh calls it
-  for the clubs listed under "Kept outside tier 1/2" in its report.
-- Until it has run, the club shows on the page as "pending update" with the name only; the scarf and photos are never lost.
-- Open questions: how to show a defunct club (years active, successor), whether a club can be in both an imported league
-  and "Other clubs" (no: the imported league wins), and what happens to a scarf when the QID of a merged club changes.
+### "Other clubs" (built)
+Clubs outside the imported tier 1/2 leagues that I still want in the catalogue (relegated, folded, in a league the import
+does not cover): Gloria Buzău (2007-08 scarf), FC United of Manchester, Fleetwood Town, Brescia.
+- My list is `data/manual/other-clubs.json` (`qid`, `name`, `association`, optional `note`). The pipeline only reads it.
+- `npm run add-club -- "Fleetwood Town" ENG [--qid Q...]` looks the name up on Wikidata (football club checked by class label,
+  narrowed by the association's country) and never guesses: when more than one club fits it prints them and writes nothing.
+  The same lookup runs in the browser: country page, "Add a club to ...'s other clubs" (needs the GitHub token).
+- `npm run other-clubs [-- ENG]` fetches the listed clubs' details into `data/generated/` (dissolved clubs kept, no league
+  membership). It runs in the season refresh (per batch) and, on demand, in `other-clubs.yml`, which starts when the list
+  changes on main and opens a data PR (details, logos, colours, blurb, address).
+- On the site a listed club is under its country's "Other clubs". Until its details are merged it shows as "pending", with
+  its scarves. An imported league of the current season wins over the list.
+- The coverage report has an "Other clubs" section and tells me how to move a club that fell out of the leagues.
+- Open: how to show a defunct club (years active, successor), and what happens to a scarf when a merged club's QID changes.
 
 ### Other ideas
 - Collection backup/export (the rest of P6): one download with `scarves.json` and the photos.

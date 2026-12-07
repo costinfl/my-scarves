@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { addOtherClub, checkOtherClubs, pickCandidate, type Candidate } from './other-clubs.ts';
+import { addOtherClub, checkOtherClubs, pickCandidate, type Candidate } from './other-clubs-core.ts';
 
 const cand = (qid: string, label: string, countries: string[] = []): Candidate => ({ qid, label, countries, countryNames: countries });
 const assoc = [{ code: 'ENG', name: 'England', notes: null }];

@@ -2,6 +2,7 @@ import type { Scarf } from '../../pipeline/lib/types.ts';
 import type { CatalogClub, Filter, Store } from './data.ts';
 import { applyFilter, associationClubs, currentClubs, FILTERS, owned, packClubs, wallItems, wished, type Pack, type WallFilter } from './data.ts';
 import { FAMILIES, familiesOf } from './colours.ts';
+import { addClubView } from './other-clubs-edit.ts';
 import { newPackForm, packMembershipForm } from './packs-edit.ts';
 import { formatDate, scarfCaption, scarfFacts } from './scarf-facts.ts';
 import { html, type Html } from './html.ts';
@@ -128,7 +129,7 @@ export function homeView(store: Store): Html {
   `;
 }
 
-export function associationView(store: Store, code: string, filter: Filter): Html {
+export function associationView(store: Store, code: string, filter: Filter, canEdit = false): Html {
   const a = store.association.get(code);
   if (!a) return notFoundView();
   const leagues = store.catalog.leagues.filter((l) => l.association === code).sort((x, y) => x.tier - y.tier);
@@ -152,10 +153,11 @@ export function associationView(store: Store, code: string, filter: Filter): Htm
       ${clubList(abroad, store, filter, true)}
     </section>`}
     ${leagues.length === 0 && abroad.length === 0 && html`<p class="muted">No tier 1 or 2 league.</p>`}
-    ${former.length > 0 &&
+    ${(former.length > 0 || canEdit) &&
     html`<section>
       <h2>Other clubs <small class="muted">not in tier 1 or 2 this season</small></h2>
       ${clubList(former, store, filter)}
+      ${canEdit && html`<p><a href="${href.addClub(a.code)}">Add a club to ${a.name}'s other clubs</a></p>`}
     </section>`}
   `;
 }
@@ -486,6 +488,16 @@ export function editView(store: Store, qid: string, editor: (c: CatalogClub) => 
     ${crumbs([a.name, href.association(a.code)], [c.name, href.club(c.qid)], [title])}
     <h1>${title}: ${c.name}</h1>
     ${canEdit ? editor(c) : html`<p>Editing needs a GitHub token. <a href="${href.settings()}">Set it up in Settings</a>.</p>`}
+  `;
+}
+
+export function addClubPageView(store: Store, code: string, canEdit: boolean): Html {
+  const a = store.association.get(code);
+  if (!a) return notFoundView();
+  return html`
+    ${crumbs([a.name, href.association(a.code)], ['Add a club'])}
+    <h1>Add a club: ${a.name}</h1>
+    ${canEdit ? addClubView(a) : html`<p>Editing needs a GitHub token. <a href="${href.settings()}">Set it up in Settings</a>.</p>`}
   `;
 }
 
