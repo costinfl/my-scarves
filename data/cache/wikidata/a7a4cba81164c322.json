@@ -1,0 +1,5 @@
+{
+  "query": "SELECT ?s ?sLabel ?coord ?cap WHERE {\n  VALUES ?s { wd:Q1017678 wd:Q1017683 wd:Q1017952 wd:Q1018636 wd:Q131127 wd:Q1563106 wd:Q175459 wd:Q180333 wd:Q1863 wd:Q1897942 wd:Q193229 wd:Q1953 wd:Q225 wd:Q2280 wd:Q231517 wd:Q239266 wd:Q239989 wd:Q241116 wd:Q25247414 wd:Q257282 wd:Q261024 wd:Q2678 wd:Q3035854 wd:Q329633 wd:Q388224 wd:Q391033 wd:Q391159 wd:Q3992 wd:Q406222 wd:Q48836893 wd:Q48836970 wd:Q48837444 wd:Q504058 wd:Q58780 wd:Q61358370 wd:Q65043065 wd:Q660453 wd:Q735815 wd:Q929605 wd:Q963038 wd:Q994179 wd:Q994203 wd:Q994287 }\n  FILTER EXISTS { ?s wdt:P31/wdt:P279* ?c . ?c rdfs:label ?cl . FILTER(STR(?cl) = \"sports venue\") }\n  OPTIONAL { ?s wdt:P625 ?coord }\n  OPTIONAL { ?s wdt:P1083 ?cap }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". }\n}",
+  "fetchedAt": "2026-12-07T14:45:12.382Z",
+  "rows": []
+}
