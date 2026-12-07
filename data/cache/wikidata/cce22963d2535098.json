@@ -1,0 +1,5 @@
+{
+  "query": "SELECT ?s ?sLabel ?coord ?cap WHERE {\n  VALUES ?s { wd:Q994287 }\n  FILTER EXISTS { ?s wdt:P31/wdt:P279* ?c . ?c rdfs:label ?cl . FILTER(STR(?cl) = \"sports venue\") }\n  OPTIONAL { ?s wdt:P625 ?coord }\n  OPTIONAL { ?s wdt:P1083 ?cap }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". }\n}",
+  "fetchedAt": "2026-12-06T23:29:26.793Z",
+  "rows": []
+}

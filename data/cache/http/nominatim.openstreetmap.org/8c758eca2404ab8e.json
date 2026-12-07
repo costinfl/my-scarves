@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=59.479722&lon=25.022778&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":169889863,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":158017457,\"lat\":\"59.4800949\",\"lon\":\"25.0233223\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.4753185320775424e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Ringi, Maardu linn, Harju maakond, 74116, Eesti\",\"address\":{\"road\":\"Ringi\",\"town\":\"Maardu linn\",\"municipality\":\"Maardu linn\",\"ISO3166-2-lvl7\":\"EE-446\",\"county\":\"Harju maakond\",\"ISO3166-2-lvl6\":\"EE-37\",\"postcode\":\"74116\",\"country\":\"Eesti\",\"country_code\":\"ee\"},\"boundingbox\":[\"59.4794392\",\"59.4808331\",\"25.0226049\",\"25.0240425\"]}",
+  "fetchedAt": "2026-12-06T23:29:36.609Z"
+}

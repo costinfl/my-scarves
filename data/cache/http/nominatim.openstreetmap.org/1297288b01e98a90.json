@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=63.844167&lon=23.132222&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":427288900,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":1460334548,\"lat\":\"63.8440836\",\"lon\":\"23.1323141\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":6.126420996409578e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Vapaudentie, Pohjois-Hakalahti, Hakalahti, Kokkola, Kokkolan seutukunta, Keski-Pohjanmaa, Manner-Suomi, 67100, Suomi / Finland\",\"address\":{\"road\":\"Vapaudentie\",\"suburb\":\"Pohjois-Hakalahti\",\"city_district\":\"Hakalahti\",\"city\":\"Kokkola\",\"municipality\":\"Kokkolan seutukunta\",\"state\":\"Keski-Pohjanmaa\",\"ISO3166-2-lvl4\":\"FI-07\",\"region\":\"Manner-Suomi\",\"postcode\":\"67100\",\"country\":\"Suomi / Finland\",\"country_code\":\"fi\"},\"boundingbox\":[\"63.8435727\",\"63.8445942\",\"23.1313659\",\"23.1332625\"]}",
+  "fetchedAt": "2026-12-06T23:29:41.750Z"
+}

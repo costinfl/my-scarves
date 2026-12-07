@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=56.178700&lon=10.211000&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":164887433,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":98499047,\"lat\":\"56.1787550\",\"lon\":\"10.2110658\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":6.953307392991559e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Bethesdavej, Risskov Brynet, Risvang, Vejlby, Aarhus, Aarhus Kommune, Region Midtjylland, 8200, Danmark\",\"address\":{\"road\":\"Bethesdavej\",\"neighbourhood\":\"Risskov Brynet\",\"quarter\":\"Risvang\",\"suburb\":\"Vejlby\",\"city\":\"Aarhus\",\"municipality\":\"Aarhus Kommune\",\"state\":\"Region Midtjylland\",\"ISO3166-2-lvl4\":\"DK-82\",\"postcode\":\"8200\",\"country\":\"Danmark\",\"country_code\":\"dk\"},\"boundingbox\":[\"56.1782388\",\"56.1792712\",\"10.2103812\",\"10.2117504\"]}",
+  "fetchedAt": "2026-12-06T23:29:38.902Z"
+}

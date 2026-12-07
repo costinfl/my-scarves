@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=55.718100&lon=12.493400&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":147699899,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":26285968,\"lat\":\"55.7181285\",\"lon\":\"12.4934293\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":8.19920653085682e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Ruten, Tingbjerg, Brønshøj, København, Københavns Kommune, Region Hovedstaden, 2700, Danmark\",\"address\":{\"road\":\"Ruten\",\"quarter\":\"Tingbjerg\",\"suburb\":\"Brønshøj\",\"city\":\"København\",\"municipality\":\"Københavns Kommune\",\"state\":\"Region Hovedstaden\",\"ISO3166-2-lvl4\":\"DK-84\",\"postcode\":\"2700\",\"country\":\"Danmark\",\"country_code\":\"dk\"},\"boundingbox\":[\"55.7175834\",\"55.7186717\",\"12.4926318\",\"12.4942257\"]}",
+  "fetchedAt": "2026-12-06T23:29:39.610Z"
+}

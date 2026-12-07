@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q210183 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q210183 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T07:33:35.575Z",
+  "fetchedAt": "2026-12-06T23:21:06.569Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Kategoria_Superiore",
@@ -32,74 +32,6 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1953_Albanian_National_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Albanian_National_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1947_Albanian_National_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1985%E2%80%9386_Albanian_National_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1968_Albanian_National_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1987%E2%80%9388_Albanian_National_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1959_Albanian_National_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1980%E2%80%9381_Albanian_National_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1931_Albanian_National_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1930_Albanian_National_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1993%E2%80%9394_Albanian_National_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1972%E2%80%9373_Albanian_National_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1966%E2%80%9367_Albanian_National_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1974%E2%80%9375_Albanian_National_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1961_Albanian_National_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1949_Albanian_National_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1988%E2%80%9389_Albanian_National_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1964%E2%80%9365_Albanian_National_Championship",
       "kind": "season"
     },
     {
@@ -139,6 +71,94 @@
       "kind": "season"
     },
     {
+      "article": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Albanian_National_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1947_Albanian_National_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1985%E2%80%9386_Albanian_National_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1968_Albanian_National_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1987%E2%80%9388_Albanian_National_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1959_Albanian_National_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1980%E2%80%9381_Albanian_National_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1931_Albanian_National_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Kategoria_Superiore",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Kategoria_Superiore",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Kategoria_Superiore",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Kategoria_Superiore",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Kategoria_Superiore",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1930_Albanian_National_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1993%E2%80%9394_Albanian_National_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1972%E2%80%9373_Albanian_National_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1966%E2%80%9367_Albanian_National_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1974%E2%80%9375_Albanian_National_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1961_Albanian_National_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1949_Albanian_National_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1988%E2%80%9389_Albanian_National_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1964%E2%80%9365_Albanian_National_Championship",
+      "kind": "season"
+    },
+    {
       "article": "https://en.wikipedia.org/wiki/2005%E2%80%9306_Kategoria_Superiore",
       "kind": "season"
     },
@@ -168,26 +188,6 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Kategoria_Superiore",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Kategoria_Superiore",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Kategoria_Superiore",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Kategoria_Superiore",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Kategoria_Superiore",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Kategoria_Superiore",
       "kind": "season"
     },
     {

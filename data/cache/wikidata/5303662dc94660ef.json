@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q797414 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q797414 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T07:31:08.525Z",
+  "fetchedAt": "2026-12-06T23:24:08.452Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Second_Professional_Football_League_(Bulgaria)",
@@ -28,6 +28,10 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Second_Professional_Football_League_(Bulgaria)",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Second_Professional_Football_League_(Bulgaria)",
       "kind": "season"
     },
     {

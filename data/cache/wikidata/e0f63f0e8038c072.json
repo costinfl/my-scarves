@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?club ?clubLabel ?website ?logo ?stadium ?stadiumLabel ?rank ?coord ?capacity ?parent ?enwiki WHERE {\n  VALUES ?club { wd:Q192071 wd:Q208228 wd:Q209509 wd:Q221525 wd:Q288419 wd:Q292231 wd:Q309400 wd:Q459148 wd:Q503317 wd:Q522283 wd:Q760736 wd:Q870182 wd:Q1140695 wd:Q1815297 wd:Q19512 wd:Q19513 wd:Q19523 wd:Q19521 }\n  ?club wdt:P31/wdt:P279* wd:Q476028 .\n  OPTIONAL { ?club wdt:P831 ?parent }\n  OPTIONAL { ?enwiki schema:about ?club ; schema:isPartOf <https://en.wikipedia.org/> }\n  FILTER NOT EXISTS { ?club wdt:P576 ?dissolved }\n  OPTIONAL { ?club wdt:P856 ?website }\n  OPTIONAL { ?club wdt:P154 ?logo }\n  OPTIONAL {\n    ?club p:P115 ?venue .\n    ?venue ps:P115 ?stadium ; wikibase:rank ?rank .\n    FILTER(?rank != wikibase:DeprecatedRank)\n    FILTER NOT EXISTS { ?venue pq:P582 ?venueEnd }\n    OPTIONAL { ?stadium wdt:P625 ?coord }\n    OPTIONAL { ?stadium wdt:P1083 ?capacity }\n  }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en,mul,ro,es,fr,de,it,pt\". }\n}",
-  "fetchedAt": "2026-10-12T17:53:53.678Z",
+  "fetchedAt": "2026-12-06T23:28:47.381Z",
   "rows": [
     {
       "club": "http://www.wikidata.org/entity/Q192071",
@@ -192,9 +192,9 @@
       "stadium": "http://www.wikidata.org/entity/Q2325881",
       "rank": "http://wikiba.se/ontology#NormalRank",
       "coord": "Point(2.39027778 51.03555556)",
-      "capacity": "4200",
+      "capacity": "4933",
       "enwiki": "https://en.wikipedia.org/wiki/USL_Dunkerque",
-      "website": "http://www.usldunkerque.com",
+      "website": "https://www.usldunkerque.com/",
       "clubLabel": "USL Dunkerque",
       "stadiumLabel": "Stade Marcel Tribut"
     },

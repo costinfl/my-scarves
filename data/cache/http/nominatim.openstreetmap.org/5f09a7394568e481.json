@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=40.164700&lon=44.045300&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":423816456,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":1541083928,\"lat\":\"40.1647536\",\"lon\":\"44.0452815\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.505683985651969e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Հանրապետության փողոց, Արմավիր, Արմավիր համայնք, Արմավիրի մարզ, 0905, Հայաստան\",\"address\":{\"road\":\"Հանրապետության փողոց\",\"town\":\"Արմավիր\",\"state_district\":\"Արմավիր համայնք\",\"state\":\"Արմավիրի մարզ\",\"ISO3166-2-lvl4\":\"AM-AV\",\"postcode\":\"0905\",\"country\":\"Հայաստան\",\"country_code\":\"am\"},\"boundingbox\":[\"40.1641590\",\"40.1653482\",\"44.0446570\",\"44.0459060\"]}",
+  "fetchedAt": "2026-12-06T23:29:59.298Z"
+}

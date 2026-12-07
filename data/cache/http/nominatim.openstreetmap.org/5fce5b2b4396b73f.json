@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=49.562500&lon=5.530590&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":119578789,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":443775601,\"lat\":\"49.5623770\",\"lon\":\"5.5309725\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.581673914697517e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Faubourg d'Arival, Saint-Mard, Virton, Luxembourg, Wallonie, 6762, België / Belgique / Belgien\",\"address\":{\"road\":\"Faubourg d'Arival\",\"city_district\":\"Saint-Mard\",\"town\":\"Virton\",\"county\":\"Virton\",\"state\":\"Luxembourg\",\"ISO3166-2-lvl6\":\"BE-WLX\",\"ISO3166-2-lvl4\":\"BE-WAL\",\"postcode\":\"6762\",\"country\":\"België / Belgique / Belgien\",\"country_code\":\"be\"},\"boundingbox\":[\"49.5619069\",\"49.5628425\",\"5.5301379\",\"5.5318085\"]}",
+  "fetchedAt": "2026-12-06T23:29:30.749Z"
+}

@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=45.545000&lon=18.695833&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":64825345,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":209507722,\"lat\":\"45.5449357\",\"lon\":\"18.6955792\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":6.736324101620535e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Ulica Woodrowa Wilsona, Vatrogasno naselje, Gradska četvrt Novi grad, Osijek, Grad Osijek, Osječko-baranjska županija, 31112, Hrvatska\",\"address\":{\"road\":\"Ulica Woodrowa Wilsona\",\"quarter\":\"Vatrogasno naselje\",\"suburb\":\"Gradska četvrt Novi grad\",\"city\":\"Osijek\",\"municipality\":\"Grad Osijek\",\"county\":\"Osječko-baranjska županija\",\"ISO3166-2-lvl4\":\"HR-14\",\"postcode\":\"31112\",\"country\":\"Hrvatska\",\"country_code\":\"hr\"},\"boundingbox\":[\"45.5444135\",\"45.5454775\",\"18.6950349\",\"18.6961235\"]}",
+  "fetchedAt": "2026-12-06T23:29:54.257Z"
+}

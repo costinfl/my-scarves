@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=40.408611&lon=44.645556&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":208192219,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":1081174306,\"lat\":\"40.4088425\",\"lon\":\"44.6460495\",\"category\":\"leisure\",\"type\":\"track\",\"place_rank\":30,\"importance\":5.1695277332677465e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Երիտասարդության փողոց, 3-րդ թաղամաս, Չարենցավան, Չարենցավան համայնք, Կոտայքի մարզ, 2501, Հայաստան\",\"address\":{\"road\":\"Երիտասարդության փողոց\",\"neighbourhood\":\"3-րդ թաղամաս\",\"town\":\"Չարենցավան\",\"state_district\":\"Չարենցավան համայնք\",\"state\":\"Կոտայքի մարզ\",\"ISO3166-2-lvl4\":\"AM-KT\",\"postcode\":\"2501\",\"country\":\"Հայաստան\",\"country_code\":\"am\"},\"boundingbox\":[\"40.4080810\",\"40.4096102\",\"44.6455277\",\"44.6465669\"]}",
+  "fetchedAt": "2026-12-06T23:29:56.350Z"
+}

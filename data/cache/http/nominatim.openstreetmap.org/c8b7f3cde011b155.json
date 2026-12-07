@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=50.600400&lon=5.503720&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":104436714,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":242450189,\"lat\":\"50.6006218\",\"lon\":\"5.5037534\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.993514915689353e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Rue de la Boverie, La Boverie, Seraing, Liège, Wallonie, 4100, België / Belgique / Belgien\",\"address\":{\"road\":\"Rue de la Boverie\",\"quarter\":\"La Boverie\",\"city_district\":\"Seraing\",\"town\":\"Seraing\",\"county\":\"Liège\",\"state\":\"Liège\",\"ISO3166-2-lvl6\":\"BE-WLG\",\"ISO3166-2-lvl4\":\"BE-WAL\",\"postcode\":\"4100\",\"country\":\"België / Belgique / Belgien\",\"country_code\":\"be\"},\"boundingbox\":[\"50.6001034\",\"50.6011403\",\"5.5031611\",\"5.5043457\"]}",
+  "fetchedAt": "2026-12-06T23:29:44.338Z"
+}

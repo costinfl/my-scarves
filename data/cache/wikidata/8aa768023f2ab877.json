@@ -1,14 +1,14 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q391006 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q391006 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T07:32:29.145Z",
+  "fetchedAt": "2026-12-06T23:23:40.279Z",
   "rows": [
-    {
-      "article": "https://en.wikipedia.org/wiki/Premier_League_of_Bosnia_and_Herzegovina",
-      "kind": "league"
-    },
     {
       "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Premier_League_of_Bosnia_and_Herzegovina",
       "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/Premier_League_of_Bosnia_and_Herzegovina",
+      "kind": "league"
     },
     {
       "article": "https://en.wikipedia.org/wiki/2013%E2%80%9314_Premier_League_of_Bosnia_and_Herzegovina",

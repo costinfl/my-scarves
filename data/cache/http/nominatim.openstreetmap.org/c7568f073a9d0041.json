@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=42.275556&lon=23.135556&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":58944462,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":216105150,\"lat\":\"42.2753381\",\"lon\":\"23.1356394\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.937666895547444e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"6204, Самораново, Дупница, Кюстендил, 2620, България\",\"address\":{\"road\":\"6204\",\"village\":\"Самораново\",\"state_district\":\"Дупница\",\"state\":\"Кюстендил\",\"ISO3166-2-lvl4\":\"BG-10\",\"postcode\":\"2620\",\"country\":\"България\",\"country_code\":\"bg\"},\"boundingbox\":[\"42.2748450\",\"42.2758314\",\"23.1351581\",\"23.1361208\"]}",
+  "fetchedAt": "2026-12-06T23:29:34.392Z"
+}

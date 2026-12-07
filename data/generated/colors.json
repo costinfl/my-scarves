@@ -1765,6 +1765,15 @@
     ],
     "source": "wikidata"
   },
+  "Q287851": {
+    "primary": "#FFFFFF",
+    "secondary": "#00FF00",
+    "names": [
+      "white",
+      "green"
+    ],
+    "source": "wikidata"
+  },
   "Q289343": {
     "primary": "#800032",
     "secondary": "#FFFFFF",
@@ -2369,6 +2378,15 @@
     "names": [
       "yellow",
       "black"
+    ],
+    "source": "wikidata"
+  },
+  "Q650917": {
+    "primary": "#00FF00",
+    "secondary": "#FFFFFF",
+    "names": [
+      "green",
+      "white"
     ],
     "source": "wikidata"
   },
@@ -3115,6 +3133,16 @@
     ],
     "source": "wikidata"
   },
+  "Q1520817": {
+    "primary": "#0000FF",
+    "secondary": "#FF0000",
+    "names": [
+      "blue",
+      "red",
+      "white"
+    ],
+    "source": "wikidata"
+  },
   "Q1547133": {
     "primary": "#0000FF",
     "secondary": "#FFFFFF",
@@ -3293,6 +3321,15 @@
     "names": [
       "yellow",
       "red"
+    ],
+    "source": "wikidata"
+  },
+  "Q2965871": {
+    "primary": "#00FF00",
+    "secondary": "#FFFFFF",
+    "names": [
+      "green",
+      "white"
     ],
     "source": "wikidata"
   },
