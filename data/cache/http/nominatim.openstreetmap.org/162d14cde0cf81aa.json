@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=63.125000&lon=7.719222&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":160138753,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"node\",\"osm_id\":4134871473,\"lat\":\"63.1249870\",\"lon\":\"7.7192290\",\"category\":\"place\",\"type\":\"house\",\"place_rank\":30,\"importance\":6.117875944147428e-05,\"addresstype\":\"place\",\"name\":\"\",\"display_name\":\"1, Magnar Isaksens vei, Dalabukta, Kirklandet, Kristiansund, Møre og Romsdal, 6514, Norge\",\"address\":{\"house_number\":\"1\",\"road\":\"Magnar Isaksens vei\",\"quarter\":\"Dalabukta\",\"suburb\":\"Kirklandet\",\"town\":\"Kristiansund\",\"municipality\":\"Kristiansund\",\"county\":\"Møre og Romsdal\",\"ISO3166-2-lvl4\":\"NO-15\",\"postcode\":\"6514\",\"country\":\"Norge\",\"country_code\":\"no\"},\"boundingbox\":[\"63.1249370\",\"63.1250370\",\"7.7191790\",\"7.7192790\"]}",
+  "fetchedAt": "2026-12-07T00:10:46.527Z"
+}

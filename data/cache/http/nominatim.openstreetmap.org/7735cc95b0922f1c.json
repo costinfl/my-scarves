@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=42.990170&lon=21.959828&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":57376730,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":1201608829,\"lat\":\"42.9901419\",\"lon\":\"21.9598362\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":6.114976729987057e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Краља Петра првог, Радничко насеље, Лесковац, Град Лесковац, Јабланички управни округ, Централна Србија, 16000, Србија\",\"address\":{\"road\":\"Краља Петра првог\",\"quarter\":\"Радничко насеље\",\"city\":\"Лесковац\",\"municipality\":\"Град Лесковац\",\"county\":\"Јабланички управни округ\",\"ISO3166-2-lvl6\":\"RS-23\",\"province\":\"Централна Србија\",\"postcode\":\"16000\",\"country\":\"Србија\",\"country_code\":\"rs\"},\"boundingbox\":[\"42.9895886\",\"42.9906950\",\"21.9593045\",\"21.9603678\"]}",
+  "fetchedAt": "2026-12-07T00:11:00.381Z"
+}

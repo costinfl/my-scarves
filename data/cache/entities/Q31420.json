@@ -1,9 +1,20 @@
 {
-  "fetchedAt": "2026-10-15T07:34:35.689Z",
+  "fetchedAt": "2026-12-07T00:10:18.897Z",
   "version": 2,
   "entity": {
     "id": "Q31420",
-    "claims": {},
+    "claims": {
+      "P154": [
+        {
+          "rank": "normal",
+          "mainsnak": {
+            "datavalue": {
+              "value": "NK Aluminij – Official Club Crest.png"
+            }
+          }
+        }
+      ]
+    },
     "sitelinks": {
       "enwiki": {
         "title": "NK Aluminij"

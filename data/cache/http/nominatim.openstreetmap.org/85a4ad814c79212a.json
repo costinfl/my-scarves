@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=53.249167&lon=-3.125778&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":277335151,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":59109888,\"lat\":\"53.2491642\",\"lon\":\"-3.1257927\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":4.98336766612805e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Marsh Lane, Flint, Flintshire, Cymru / Wales, CH6 5PJ, United Kingdom\",\"address\":{\"road\":\"Marsh Lane\",\"suburb\":\"Flint\",\"town\":\"Flint\",\"county\":\"Flintshire\",\"ISO3166-2-lvl6\":\"GB-FLN\",\"state\":\"Cymru / Wales\",\"ISO3166-2-lvl4\":\"GB-WLS\",\"postcode\":\"CH6 5PJ\",\"country\":\"United Kingdom\",\"country_code\":\"gb\"},\"boundingbox\":[\"53.2485999\",\"53.2497284\",\"-3.1267085\",\"-3.1248768\"]}",
+  "fetchedAt": "2026-12-07T00:10:57.841Z"
+}

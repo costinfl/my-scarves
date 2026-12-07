@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=48.623611&lon=22.276389&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":190364967,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":227141155,\"lat\":\"48.6236297\",\"lon\":\"22.2763098\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":6.513084611271866e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"вулиця Фріца Гленца, Великий Ґалаґов, Ужгород, Ужгородська міська громада, Ужгородський район, Закарпатська область, 88017, Україна\",\"address\":{\"road\":\"вулиця Фріца Гленца\",\"suburb\":\"Великий Ґалаґов\",\"city\":\"Ужгород\",\"municipality\":\"Ужгородська міська громада\",\"district\":\"Ужгородський район\",\"state\":\"Закарпатська область\",\"ISO3166-2-lvl4\":\"UA-21\",\"postcode\":\"88017\",\"country\":\"Україна\",\"country_code\":\"ua\"},\"boundingbox\":[\"48.6230837\",\"48.6241757\",\"22.2756864\",\"22.2769332\"]}",
+  "fetchedAt": "2026-12-07T00:11:07.642Z"
+}

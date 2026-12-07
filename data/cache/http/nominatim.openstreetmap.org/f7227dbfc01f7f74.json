@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=40.887958&lon=29.227665&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":59561782,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":547282935,\"lat\":\"40.8876360\",\"lon\":\"29.2276524\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":0.33478681080244976,\"addresstype\":\"leisure\",\"name\":\"Siltaş Yapı Pendikspor Stadı\",\"display_name\":\"Siltaş Yapı Pendikspor Stadı, Poyraz Sokak, Yeni Mahallesi, Pendik, İstanbul, Marmara Bölgesi, 34893, Türkiye\",\"address\":{\"leisure\":\"Siltaş Yapı Pendikspor Stadı\",\"road\":\"Poyraz Sokak\",\"suburb\":\"Yeni Mahallesi\",\"town\":\"Pendik\",\"province\":\"İstanbul\",\"ISO3166-2-lvl4\":\"TR-34\",\"region\":\"Marmara Bölgesi\",\"postcode\":\"34893\",\"country\":\"Türkiye\",\"country_code\":\"tr\"},\"boundingbox\":[\"40.8871399\",\"40.8881321\",\"29.2272010\",\"29.2281037\"]}",
+  "fetchedAt": "2026-12-07T00:10:52.232Z"
+}

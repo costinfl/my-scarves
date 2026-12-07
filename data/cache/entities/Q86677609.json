@@ -1,9 +1,20 @@
 {
-  "fetchedAt": "2026-10-14T07:46:35.401Z",
+  "fetchedAt": "2026-12-07T00:10:23.969Z",
   "version": 2,
   "entity": {
     "id": "Q86677609",
-    "claims": {},
+    "claims": {
+      "P7361": [
+        {
+          "rank": "normal",
+          "mainsnak": {
+            "datavalue": {
+              "value": "2612124"
+            }
+          }
+        }
+      ]
+    },
     "sitelinks": {
       "enwiki": {
         "title": "Wieczysta Kraków"

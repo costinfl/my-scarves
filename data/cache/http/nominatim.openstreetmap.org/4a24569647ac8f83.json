@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=47.130833&lon=24.502778&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":63052732,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":344412642,\"lat\":\"47.1307106\",\"lon\":\"24.5027784\",\"category\":\"leisure\",\"type\":\"stadium\",\"place_rank\":30,\"importance\":0.3913944132881851,\"addresstype\":\"leisure\",\"name\":\"Stadionul Jean Pădureanu\",\"display_name\":\"Stadionul Jean Pădureanu, Strada Parcului, Centrul Istoric, Bistrița, Bistrița-Năsăud, 420035, România\",\"address\":{\"leisure\":\"Stadionul Jean Pădureanu\",\"road\":\"Strada Parcului\",\"suburb\":\"Centrul Istoric\",\"city\":\"Bistrița\",\"county\":\"Bistrița-Năsăud\",\"ISO3166-2-lvl4\":\"RO-BN\",\"postcode\":\"420035\",\"country\":\"România\",\"country_code\":\"ro\"},\"boundingbox\":[\"47.1299705\",\"47.1315142\",\"24.5016310\",\"24.5039269\"]}",
+  "fetchedAt": "2026-12-07T00:11:12.248Z"
+}

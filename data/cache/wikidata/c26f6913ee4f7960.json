@@ -1,0 +1,330 @@
+{
+  "query": "SELECT DISTINCT ?club ?country WHERE {\n  VALUES ?club { wd:Q202093 wd:Q192597 wd:Q309059 wd:Q210961 wd:Q867921 wd:Q216523 wd:Q822722 wd:Q19597 wd:Q180420 wd:Q268776 wd:Q319136 wd:Q430931 wd:Q289343 wd:Q917145 wd:Q913906 wd:Q387224 wd:Q542103 wd:Q775924 wd:Q918146 wd:Q926582 wd:Q690787 wd:Q525573 wd:Q746206 wd:Q1077477 wd:Q704857 wd:Q506224 wd:Q2407113 wd:Q953621 wd:Q5426069 wd:Q2123289 wd:Q754310 wd:Q173009 wd:Q213161 wd:Q591746 wd:Q218724 wd:Q1388917 wd:Q5426189 wd:Q2662732 wd:Q4863629 wd:Q2614598 wd:Q687178 wd:Q1945740 wd:Q5426249 wd:Q843210 wd:Q995069 wd:Q188656 wd:Q140302346 wd:Q757098 wd:Q421665 wd:Q1137993 wd:Q5426363 wd:Q5426356 wd:Q2335020 wd:Q9257379 wd:Q421940 wd:Q94605 wd:Q2505672 wd:Q9257386 wd:Q2184917 wd:Q3544941 wd:Q828297 wd:Q207501 wd:Q1389125 wd:Q12760457 wd:Q1323373 wd:Q5426474 wd:Q5426131 wd:Q284077 wd:Q209619 wd:Q749049 wd:Q61130291 wd:Q3063273 wd:Q2523663 wd:Q190526 wd:Q166496 wd:Q603271 wd:Q189671 wd:Q674799 wd:Q668573 wd:Q690074 }\n  VALUES ?country { wd:Q222 wd:Q228 wd:Q399 wd:Q40 wd:Q227 wd:Q184 wd:Q31 wd:Q225 wd:Q219 wd:Q224 wd:Q229 wd:Q213 wd:Q35 wd:Q21 wd:Q191 wd:Q4628 wd:Q33 wd:Q142 wd:Q230 wd:Q183 wd:Q1410 wd:Q41 wd:Q28 wd:Q189 wd:Q801 wd:Q38 wd:Q232 wd:Q1246 wd:Q211 wd:Q347 wd:Q37 wd:Q32 wd:Q233 wd:Q217 wd:Q236 wd:Q55 wd:Q221 wd:Q26 wd:Q20 wd:Q36 wd:Q45 wd:Q27 wd:Q218 wd:Q159 wd:Q238 wd:Q22 wd:Q403 wd:Q214 wd:Q215 wd:Q29 wd:Q34 wd:Q39 wd:Q43 wd:Q212 wd:Q25 }\n  { ?club wdt:P17 ?country } UNION { ?club (wdt:P131|wdt:P159)/wdt:P131* ?country }\n}",
+  "fetchedAt": "2026-12-07T00:11:28.004Z",
+  "rows": [
+    {
+      "club": "http://www.wikidata.org/entity/Q94605",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q166496",
+      "country": "http://www.wikidata.org/entity/Q39"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q173009",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q188656",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q189671",
+      "country": "http://www.wikidata.org/entity/Q39"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q190526",
+      "country": "http://www.wikidata.org/entity/Q39"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q207501",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q209619",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q213161",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q218724",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q284077",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q289343",
+      "country": "http://www.wikidata.org/entity/Q238"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q387224",
+      "country": "http://www.wikidata.org/entity/Q238"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q421665",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q421940",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q430931",
+      "country": "http://www.wikidata.org/entity/Q38"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q430931",
+      "country": "http://www.wikidata.org/entity/Q238"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q506224",
+      "country": "http://www.wikidata.org/entity/Q238"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q525573",
+      "country": "http://www.wikidata.org/entity/Q238"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q542103",
+      "country": "http://www.wikidata.org/entity/Q238"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q591746",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q603271",
+      "country": "http://www.wikidata.org/entity/Q39"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q668573",
+      "country": "http://www.wikidata.org/entity/Q39"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q674799",
+      "country": "http://www.wikidata.org/entity/Q39"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q687178",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q690074",
+      "country": "http://www.wikidata.org/entity/Q39"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q690787",
+      "country": "http://www.wikidata.org/entity/Q238"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q704857",
+      "country": "http://www.wikidata.org/entity/Q238"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q746206",
+      "country": "http://www.wikidata.org/entity/Q238"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q749049",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q754310",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q757098",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q775924",
+      "country": "http://www.wikidata.org/entity/Q238"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q828297",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q843210",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q913906",
+      "country": "http://www.wikidata.org/entity/Q238"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q917145",
+      "country": "http://www.wikidata.org/entity/Q238"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q918146",
+      "country": "http://www.wikidata.org/entity/Q238"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q926582",
+      "country": "http://www.wikidata.org/entity/Q238"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q953621",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q995069",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q1077477",
+      "country": "http://www.wikidata.org/entity/Q38"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q1077477",
+      "country": "http://www.wikidata.org/entity/Q238"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q1137993",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q1323373",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q1388917",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q1389125",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q1945740",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q2123289",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q2184917",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q2335020",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q2407113",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q2505672",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q2523663",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q2614598",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q2662732",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q3063273",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q3544941",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q4863629",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q5426069",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q5426131",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q5426189",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q5426249",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q5426356",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q5426363",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q5426474",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q9257379",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q9257386",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q12760457",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q61130291",
+      "country": "http://www.wikidata.org/entity/Q403"
+    },
+    {
+      "country": "http://www.wikidata.org/entity/Q22",
+      "club": "http://www.wikidata.org/entity/Q309059"
+    },
+    {
+      "country": "http://www.wikidata.org/entity/Q22",
+      "club": "http://www.wikidata.org/entity/Q180420"
+    },
+    {
+      "country": "http://www.wikidata.org/entity/Q22",
+      "club": "http://www.wikidata.org/entity/Q210961"
+    },
+    {
+      "country": "http://www.wikidata.org/entity/Q22",
+      "club": "http://www.wikidata.org/entity/Q216523"
+    },
+    {
+      "country": "http://www.wikidata.org/entity/Q22",
+      "club": "http://www.wikidata.org/entity/Q319136"
+    },
+    {
+      "country": "http://www.wikidata.org/entity/Q22",
+      "club": "http://www.wikidata.org/entity/Q867921"
+    },
+    {
+      "country": "http://www.wikidata.org/entity/Q22",
+      "club": "http://www.wikidata.org/entity/Q192597"
+    },
+    {
+      "country": "http://www.wikidata.org/entity/Q22",
+      "club": "http://www.wikidata.org/entity/Q202093"
+    },
+    {
+      "country": "http://www.wikidata.org/entity/Q22",
+      "club": "http://www.wikidata.org/entity/Q822722"
+    },
+    {
+      "country": "http://www.wikidata.org/entity/Q22",
+      "club": "http://www.wikidata.org/entity/Q19597"
+    },
+    {
+      "country": "http://www.wikidata.org/entity/Q22",
+      "club": "http://www.wikidata.org/entity/Q268776"
+    }
+  ]
+}

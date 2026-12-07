@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=41.366932&lon=-8.411789&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":286970560,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":828183932,\"lat\":\"41.3668369\",\"lon\":\"-8.4117036\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.516365300979656e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Rua Professor Egas Moniz, Bom Nome, Aves, Santo Tirso, Porto, 4795-080, Portugal\",\"address\":{\"road\":\"Rua Professor Egas Moniz\",\"hamlet\":\"Bom Nome\",\"town\":\"Aves\",\"city\":\"Santo Tirso\",\"county\":\"Porto\",\"ISO3166-2-lvl6\":\"PT-13\",\"postcode\":\"4795-080\",\"country\":\"Portugal\",\"country_code\":\"pt\"},\"boundingbox\":[\"41.3663344\",\"41.3673367\",\"-8.4121411\",\"-8.4112696\"]}",
+  "fetchedAt": "2026-12-07T00:11:19.723Z"
+}

@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=53.282200&lon=-3.699700&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":277588359,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":87718347,\"lat\":\"53.2822158\",\"lon\":\"-3.6996648\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.1638818951659684e-05,\"addresstype\":\"leisure\",\"name\":\"Colwyn Bay Football Club\",\"display_name\":\"Colwyn Bay Football Club, Ffordd Llaneilian, Colwyn Bay, Old Colwyn, Conwy, Cymru / Wales, LL29 8UN, United Kingdom\",\"address\":{\"leisure\":\"Colwyn Bay Football Club\",\"road\":\"Ffordd Llaneilian\",\"suburb\":\"Colwyn Bay\",\"village\":\"Old Colwyn\",\"county\":\"Conwy\",\"ISO3166-2-lvl6\":\"GB-CWY\",\"state\":\"Cymru / Wales\",\"ISO3166-2-lvl4\":\"GB-WLS\",\"postcode\":\"LL29 8UN\",\"country\":\"United Kingdom\",\"country_code\":\"gb\"},\"boundingbox\":[\"53.2817338\",\"53.2828023\",\"-3.7003733\",\"-3.6989954\"]}",
+  "fetchedAt": "2026-12-07T00:10:54.846Z"
+}

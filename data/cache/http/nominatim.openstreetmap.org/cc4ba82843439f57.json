@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=37.942000&lon=40.120000&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":208185574,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":674429982,\"lat\":\"37.9430838\",\"lon\":\"40.1205233\",\"category\":\"leisure\",\"type\":\"stadium\",\"place_rank\":30,\"importance\":0.37244305375643855,\"addresstype\":\"leisure\",\"name\":\"Diyarbakır Stadyumu\",\"display_name\":\"Diyarbakır Stadyumu, Prof. Dr. Necmettin Erbakan Bulvarı, Barış Mahallesi, Kayapınar, Diyarbakır, Güneydoğu Anadolu Bölgesi, 21050, Türkiye\",\"address\":{\"leisure\":\"Diyarbakır Stadyumu\",\"road\":\"Prof. Dr. Necmettin Erbakan Bulvarı\",\"suburb\":\"Barış Mahallesi\",\"town\":\"Kayapınar\",\"province\":\"Diyarbakır\",\"ISO3166-2-lvl4\":\"TR-21\",\"region\":\"Güneydoğu Anadolu Bölgesi\",\"postcode\":\"21050\",\"country\":\"Türkiye\",\"country_code\":\"tr\"},\"boundingbox\":[\"37.9398588\",\"37.9463050\",\"40.1165048\",\"40.1240956\"]}",
+  "fetchedAt": "2026-12-07T00:10:51.066Z"
+}

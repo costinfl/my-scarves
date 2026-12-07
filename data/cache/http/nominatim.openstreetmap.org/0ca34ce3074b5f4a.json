@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=59.187559&lon=17.570436&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":166912415,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":110379390,\"lat\":\"59.1875562\",\"lon\":\"17.5704293\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":6.181048294799752e-05,\"addresstype\":\"leisure\",\"name\":\"Södertälje Fotbollsarena\",\"display_name\":\"Södertälje Fotbollsarena, Genetaleden, Vasa, Geneta, Södertälje, Södertälje kommun, Stockholms län, 151 65, Sverige\",\"address\":{\"leisure\":\"Södertälje Fotbollsarena\",\"road\":\"Genetaleden\",\"neighbourhood\":\"Vasa\",\"suburb\":\"Geneta\",\"city\":\"Södertälje\",\"municipality\":\"Södertälje kommun\",\"county\":\"Stockholms län\",\"ISO3166-2-lvl4\":\"SE-AB\",\"postcode\":\"151 65\",\"country\":\"Sverige\",\"country_code\":\"se\"},\"boundingbox\":[\"59.1870651\",\"59.1880472\",\"17.5697625\",\"17.5710960\"]}",
+  "fetchedAt": "2026-12-07T00:11:17.843Z"
+}

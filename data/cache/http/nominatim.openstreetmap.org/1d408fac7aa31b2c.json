@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=52.660300&lon=-8.614500&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":285067285,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":1433645085,\"lat\":\"52.6604252\",\"lon\":\"-8.6149259\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":6.589532310974315e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Garryowen Road, Market, The Metropolitan District of Limerick City, Limerick, County Limerick, Munster, Éire / Ireland\",\"address\":{\"road\":\"Garryowen Road\",\"suburb\":\"Market\",\"city_district\":\"The Metropolitan District of Limerick City\",\"city\":\"Limerick\",\"county\":\"County Limerick\",\"ISO3166-2-lvl6\":\"IE-LK\",\"region\":\"Munster\",\"ISO3166-2-lvl5\":\"IE-M\",\"country\":\"Éire / Ireland\",\"country_code\":\"ie\"},\"boundingbox\":[\"52.6597878\",\"52.6610625\",\"-8.6160171\",\"-8.6138348\"]}",
+  "fetchedAt": "2026-12-07T00:11:14.654Z"
+}

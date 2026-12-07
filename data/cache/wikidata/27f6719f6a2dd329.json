@@ -1,0 +1,239 @@
+{
+  "query": "SELECT ?s ?sLabel ?coord ?cap WHERE {\n  VALUES ?s { wd:Q1002115 wd:Q100741620 wd:Q1011449 wd:Q101793222 wd:Q1020354 wd:Q104869472 wd:Q106633421 wd:Q10686 wd:Q1070300 wd:Q1072019 wd:Q108414747 wd:Q109256863 wd:Q109652716 wd:Q1137973 wd:Q11874 wd:Q12157157 wd:Q121891235 wd:Q122418128 wd:Q124683250 wd:Q126003232 wd:Q131850818 wd:Q135410 wd:Q140168027 wd:Q1428848 wd:Q1507977 wd:Q15221997 wd:Q1532041 wd:Q156747 wd:Q156752 wd:Q1568614 wd:Q1638077 wd:Q170036 wd:Q1751766 wd:Q17778488 wd:Q1810670 wd:Q1858117 wd:Q188022 wd:Q190684 wd:Q192208 wd:Q192761 wd:Q193452 wd:Q200951 wd:Q201442 wd:Q20713389 wd:Q2074256 wd:Q20988336 wd:Q214651 wd:Q216912 wd:Q219762 wd:Q2224481 wd:Q2244751 wd:Q2472406 wd:Q24915801 wd:Q2499385 wd:Q2507017 wd:Q2507146 wd:Q26 wd:Q26793 wd:Q27907 wd:Q28230311 wd:Q287372 wd:Q29022141 wd:Q2993138 wd:Q3050619 wd:Q3400833 wd:Q3460719 wd:Q3585 wd:Q39074367 wd:Q392306 wd:Q392309 wd:Q406 wd:Q4075676 wd:Q431690 wd:Q460767 wd:Q478000 wd:Q48256 wd:Q483331 wd:Q5125755 wd:Q51316938 wd:Q543404 wd:Q58090 wd:Q5883160 wd:Q59473 wd:Q597 wd:Q6039076 wd:Q6047639 wd:Q6427922 wd:Q6497774 wd:Q65220595 wd:Q668606 wd:Q67019009 wd:Q675410 wd:Q6770953 wd:Q6815292 wd:Q688539 wd:Q714284 wd:Q714606 wd:Q72284933 wd:Q748078 wd:Q7596313 }\n  FILTER EXISTS { ?s wdt:P31/wdt:P279* ?c . ?c rdfs:label ?cl . FILTER(STR(?cl) = \"sports venue\") }\n  OPTIONAL { ?s wdt:P625 ?coord }\n  OPTIONAL { ?s wdt:P1083 ?cap }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". }\n}",
+  "fetchedAt": "2026-12-07T00:10:43.432Z",
+  "rows": [
+    {
+      "s": "http://www.wikidata.org/entity/Q3585",
+      "coord": "Point(36.261703 49.980858)",
+      "cap": "40003",
+      "sLabel": "Metalist Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q392306",
+      "coord": "Point(19.131503 48.731947)",
+      "cap": "10000",
+      "sLabel": "SNP Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q392309",
+      "coord": "Point(18.403889 48.399167)",
+      "cap": "4000",
+      "sLabel": "Štadión FC ViOn"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q478000",
+      "coord": "Point(20.464722222 44.783333333)",
+      "cap": "55538",
+      "sLabel": "Rajko Mitić Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q543404",
+      "coord": "Point(14.521389 46.081111)",
+      "cap": "16038",
+      "sLabel": "Stožice Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q668606",
+      "coord": "Point(6.625 46.534)",
+      "cap": "50000",
+      "sLabel": "Stade Olympique de la Pontaise"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q675410",
+      "coord": "Point(33.392462 47.895118)",
+      "cap": "29734",
+      "sLabel": "Metalurh Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q1507977",
+      "coord": "Point(27.4396 38.6233)",
+      "cap": "16597",
+      "sLabel": "Manisa 19 Mayıs Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q1532041",
+      "coord": "Point(24.502778 47.130833)",
+      "cap": "7800",
+      "sLabel": "Stadionul Gloria"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q1568614",
+      "coord": "Point(17.570436431 59.187558701)",
+      "cap": "5785",
+      "sLabel": "Södertälje fotbollsarena"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q1568614",
+      "coord": "Point(17.570436431 59.187558701)",
+      "cap": "9500",
+      "sLabel": "Södertälje fotbollsarena"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q1638077",
+      "coord": "Point(20.398686 45.386769)",
+      "cap": "13500",
+      "sLabel": "Stadion Karađorđev park"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q2074256",
+      "coord": "Point(31.6069 40.736)",
+      "cap": "9000",
+      "sLabel": "Bolu Atatürk Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q2499385",
+      "coord": "Point(22.276389 48.623611)",
+      "cap": "12000",
+      "sLabel": "Avanhard Stadium, Uzhhorod"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q2507017",
+      "coord": "Point(32.0547 49.4361)",
+      "cap": "10321",
+      "sLabel": "Cherkasy Arena"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q2507146",
+      "coord": "Point(34.799722 50.902222)",
+      "cap": "30000",
+      "sLabel": "Yuvileiny Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q2993138",
+      "coord": "Point(35.005556 48.435556)",
+      "cap": "24381",
+      "sLabel": "Stadium Meteor"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q6039076",
+      "coord": "Point(29.22766455 40.887957601)",
+      "sLabel": "Pendik Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q6047639",
+      "coord": "Point(27.9848 40.3381)",
+      "sLabel": "17 Eylül Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q6427922",
+      "coord": "Point(20.266086111 44.383863888)",
+      "cap": "2000",
+      "sLabel": "Kolubara Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q6770953",
+      "coord": "Point(-8.6145 52.6603)",
+      "sLabel": "Markets Field"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q7596313",
+      "coord": "Point(19.852582 43.849482)",
+      "cap": "1500",
+      "sLabel": "Stadion Krčagovo"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q12157157",
+      "coord": "Point(33.435833333 47.993611111)",
+      "cap": "2500",
+      "sLabel": "Hirnyk Stadium, Kryvyi Rih"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q15221997",
+      "coord": "Point(20.901447483 41.791345629)",
+      "cap": "1000",
+      "sLabel": "Gradski stadion Gostivar"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q17778488",
+      "coord": "Point(7.719222222 63.125)",
+      "cap": "4444",
+      "sLabel": "Kristiansund Stadion"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q20713389",
+      "coord": "Point(-3.6997 53.2822)",
+      "sLabel": "Llanelian Road"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q20988336",
+      "coord": "Point(40.12 37.942)",
+      "sLabel": "Diyarbakır Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q28230311",
+      "sLabel": "Stadionul Dumitru Mătărău"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q51316938",
+      "coord": "Point(26.209893 49.53987)",
+      "sLabel": "Yunist Stadium, Volochysk"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q65220595",
+      "coord": "Point(32.88073889 39.99915833)",
+      "sLabel": "Ankara Aktepe Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q67019009",
+      "coord": "Point(22.2581 48.59)",
+      "sLabel": "Mynai-Arena"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q72284933",
+      "coord": "Point(28.880007021 41.053887873)",
+      "sLabel": "Esenler Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q100741620",
+      "coord": "Point(31.303055555 51.500555555)",
+      "sLabel": "Yunist Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q101793222",
+      "coord": "Point(30.210735422 50.553947201)",
+      "sLabel": "Yuvileiny Stadium, Bucha"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q106633421",
+      "coord": "Point(-3.125777777 53.249166666)",
+      "sLabel": "Cae-y-Castell"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q108414747",
+      "coord": "Point(19.627244 45.815822)",
+      "sLabel": "TSC Arena"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q109256863",
+      "coord": "Point(28.697777777 41.024166666)",
+      "sLabel": "Esenyurt Necmi Kadıoğlu Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q109652716",
+      "coord": "Point(19.230742111 44.539212305)",
+      "cap": "8030",
+      "sLabel": "Lagator Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q121891235",
+      "coord": "Point(30.649855 50.324499)",
+      "cap": "4700",
+      "sLabel": "Arena Livyi Bereh"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q122418128",
+      "coord": "Point(21.959828 42.99017)",
+      "sLabel": "Dubočica Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q124683250",
+      "coord": "Point(34.533027777 49.624611111)",
+      "sLabel": "Molodizhnyi Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q126003232",
+      "coord": "Point(32.628945837 51.646460888)",
+      "sLabel": "Kudrivka Arena"
+    }
+  ]
+}

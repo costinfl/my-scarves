@@ -1,0 +1,45 @@
+{
+  "query": "SELECT ?s ?sLabel ?coord ?cap WHERE {\n  VALUES ?s { wd:Q7596400 wd:Q7596404 wd:Q7670493 wd:Q7690231 wd:Q7764040 wd:Q806551 wd:Q83061 wd:Q847118 wd:Q857056 wd:Q93910 wd:Q968244 wd:Q96984451 wd:Q98603296 }\n  FILTER EXISTS { ?s wdt:P31/wdt:P279* ?c . ?c rdfs:label ?cl . FILTER(STR(?cl) = \"sports venue\") }\n  OPTIONAL { ?s wdt:P625 ?coord }\n  OPTIONAL { ?s wdt:P1083 ?cap }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". }\n}",
+  "fetchedAt": "2026-12-07T00:10:43.772Z",
+  "rows": [
+    {
+      "s": "http://www.wikidata.org/entity/Q968244",
+      "coord": "Point(-8.411789 41.366932)",
+      "cap": "6230",
+      "sLabel": "Estádio do CD das Aves"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q7596400",
+      "coord": "Point(26.20391667 44.37675)",
+      "sLabel": "Stadionul Inter Gaz"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q7596404",
+      "coord": "Point(21.93 47.071944)",
+      "cap": "11067",
+      "sLabel": "Stadionul Iuliu Bodola"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q7670493",
+      "coord": "Point(19.55 48.4333)",
+      "cap": "1200",
+      "sLabel": "TJ Baník Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q7690231",
+      "coord": "Point(-5.80028 54.7197)",
+      "cap": "5000",
+      "sLabel": "Taylors Avenue"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q96984451",
+      "coord": "Point(31.265277777 51.5425)",
+      "sLabel": "Chernihiv-Arena"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q98603296",
+      "coord": "Point(5.314611111 60.469638888)",
+      "sLabel": "Åsane Arena"
+    }
+  ]
+}

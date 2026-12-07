@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=40.736000&lon=31.606900&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":59600373,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":199535306,\"lat\":\"40.7361755\",\"lon\":\"31.6069284\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.836041809715446e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Çeşmeli Sokak, İhsaniye Mahallesi, Bolu Merkez, Bolu, Karadeniz Bölgesi, 14500, Türkiye\",\"address\":{\"road\":\"Çeşmeli Sokak\",\"suburb\":\"İhsaniye Mahallesi\",\"city\":\"Bolu Merkez\",\"province\":\"Bolu\",\"ISO3166-2-lvl4\":\"TR-14\",\"region\":\"Karadeniz Bölgesi\",\"postcode\":\"14500\",\"country\":\"Türkiye\",\"country_code\":\"tr\"},\"boundingbox\":[\"40.7355064\",\"40.7368445\",\"31.6062983\",\"31.6075584\"]}",
+  "fetchedAt": "2026-12-07T00:10:50.118Z"
+}

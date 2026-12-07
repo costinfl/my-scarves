@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=49.624611&lon=34.533028&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":192277724,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":124905785,\"lat\":\"49.6253887\",\"lon\":\"34.5321747\",\"category\":\"highway\",\"type\":\"residential\",\"place_rank\":26,\"importance\":0.05340025406271454,\"addresstype\":\"residential\",\"name\":\"Винахідницька вулиця\",\"display_name\":\"Винахідницька вулиця, Київський район, Полтава, Полтавська міська громада, Полтавський район, Полтавська область, 36013, Україна\",\"address\":{\"road\":\"Винахідницька вулиця\",\"borough\":\"Київський район\",\"city\":\"Полтава\",\"municipality\":\"Полтавська міська громада\",\"county\":\"Полтавський район\",\"state\":\"Полтавська область\",\"ISO3166-2-lvl4\":\"UA-53\",\"postcode\":\"36013\",\"country\":\"Україна\",\"country_code\":\"ua\"},\"boundingbox\":[\"49.6241030\",\"49.6260594\",\"34.5310030\",\"34.5327860\"]}",
+  "fetchedAt": "2026-12-07T00:11:16.366Z"
+}

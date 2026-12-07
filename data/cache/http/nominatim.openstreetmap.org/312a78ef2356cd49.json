@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=41.024167&lon=28.697778&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":59769007,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":315614036,\"lat\":\"41.0243238\",\"lon\":\"28.6977877\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.104371709768853e-05,\"addresstype\":\"leisure\",\"name\":\"Necmi Kadıoğlu Stadı\",\"display_name\":\"Necmi Kadıoğlu Stadı, Okurlar Caddesi, Yunus Emre Mahallesi, Esenyurt, İstanbul, Marmara Bölgesi, 34510, Türkiye\",\"address\":{\"leisure\":\"Necmi Kadıoğlu Stadı\",\"road\":\"Okurlar Caddesi\",\"suburb\":\"Yunus Emre Mahallesi\",\"town\":\"Esenyurt\",\"province\":\"İstanbul\",\"ISO3166-2-lvl4\":\"TR-34\",\"region\":\"Marmara Bölgesi\",\"postcode\":\"34510\",\"country\":\"Türkiye\",\"country_code\":\"tr\"},\"boundingbox\":[\"41.0238339\",\"41.0248136\",\"28.6973469\",\"28.6982284\"]}",
+  "fetchedAt": "2026-12-07T00:10:44.318Z"
+}
