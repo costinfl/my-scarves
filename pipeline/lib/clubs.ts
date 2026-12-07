@@ -56,7 +56,7 @@ SELECT DISTINCT ?team WHERE {
  * Clubs of a league with their venues. Members are the season's participants when Wikidata lists
  * them (exact), otherwise clubs with a P118 membership without end date (can be stale).
  */
-export const CLUBS_IN_LEAGUE = (leagueQid: string, seasonTeams: string[] = []) => `
+export const CLUBS_IN_LEAGUE = (leagueQid: string, seasonTeams: string[] = [], opts: { keepDissolved?: boolean } = {}) => `
 SELECT ?club ?clubLabel ?website ?logo ?stadium ?stadiumLabel ?rank ?coord ?capacity ?parent ?enwiki WHERE {
   ${
     seasonTeams.length > 0
@@ -68,7 +68,7 @@ SELECT ?club ?clubLabel ?website ?logo ?stadium ?stadiumLabel ?rank ?coord ?capa
   ?club wdt:P31/wdt:P279* wd:Q476028 .
   OPTIONAL { ?club wdt:P831 ?parent }
   OPTIONAL { ?enwiki schema:about ?club ; schema:isPartOf <https://en.wikipedia.org/> }
-  FILTER NOT EXISTS { ?club wdt:P576 ?dissolved }
+  ${opts.keepDissolved ? '' : 'FILTER NOT EXISTS { ?club wdt:P576 ?dissolved }'}
   OPTIONAL { ?club wdt:P856 ?website }
   OPTIONAL { ?club wdt:P154 ?logo }
   OPTIONAL {
