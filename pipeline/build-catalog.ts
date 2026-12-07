@@ -26,6 +26,7 @@ const catalog = buildCatalog({
   overrides: readJson(paths.overrides, {}),
   scarves: readJson(paths.scarves, []),
   packs: readJson(paths.packs, []),
+  otherClubs: readJson(paths.otherClubs, []),
 });
 writeJson(join(ROOT, 'site', 'public', 'data', 'catalog.json'), catalog);
 // Country outlines for the progress map (built rarely by `npm run geo`).

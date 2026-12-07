@@ -137,4 +137,42 @@ describe('buildCatalog', () => {
       { qid: 'Q2', association: 'ROU', tier: 2, name: 'Liga II' },
     ]);
   });
+
+  describe('other clubs', () => {
+    const mine = { qid: 'Q500', name: 'Fleetwood Town', association: 'ALB' };
+    const withOther = (otherClubs: CatalogInput['otherClubs'], extra: Partial<CatalogInput> = {}) => buildCatalog({ ...input, otherClubs, ...extra });
+
+    it('shows a listed club without details as pending, under the association I chose, and keeps its scarves', () => {
+      const c = withOther([mine], { scarves: [...input.scarves, { id: 's5', clubQid: 'Q500', status: 'owned' }] });
+      expect(c.clubs.find((x) => x.qid === 'Q500')).toMatchObject({
+        name: 'Fleetwood Town',
+        association: 'ALB',
+        league: 'other:ALB',
+        current: false,
+        other: true,
+        pending: true,
+        venues: [],
+        scarves: [{ id: 's5' }],
+      });
+      expect(c.associations.map((a) => a.code)).toContain('ALB');
+    });
+
+    it('is not pending once its details are in the clubs, and then uses them', () => {
+      const c = withOther([mine], { clubs: [...input.clubs, { qid: 'Q500', name: 'Fleetwood Town F.C.', association: 'ENG', leagues: [], stadiumIds: ['Q91'] }], stadiums: [...input.stadiums, { qid: 'Q91', name: 'Highbury', capacity: 5327 }] });
+      const club = c.clubs.find((x) => x.qid === 'Q500')!;
+      expect(club).toMatchObject({ name: 'Fleetwood Town F.C.', association: 'ALB', other: true, stadium: { name: 'Highbury' } });
+      expect(club.pending).toBeUndefined();
+    });
+
+    it('moves a relegated club I kept to the other clubs once I list it, and leaves it in its league otherwise', () => {
+      const scarves = [...input.scarves, { id: 's3', clubQid: 'Q11', status: 'owned' as const }];
+      expect(withOther([], { scarves }).clubs.find((x) => x.qid === 'Q11')).toMatchObject({ league: 'Q2', tier: 2, current: false });
+      expect(withOther([{ qid: 'Q11', name: 'Old Club', association: 'ROU' }], { scarves }).clubs.find((x) => x.qid === 'Q11')).toMatchObject({ league: 'other:ROU', current: false, other: true });
+    });
+
+    it('lets an imported league of this season win over my list', () => {
+      expect(withOther([{ qid: 'Q10', name: 'Rapid', association: 'ROU' }]).clubs.find((x) => x.qid === 'Q10')).toMatchObject({ league: 'Q1', tier: 1, current: true });
+      expect(withOther([{ qid: 'Q10', name: 'Rapid', association: 'ROU' }]).clubs.find((x) => x.qid === 'Q10')!.other).toBeUndefined();
+    });
+  });
 });

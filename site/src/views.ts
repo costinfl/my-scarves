@@ -96,7 +96,7 @@ function clubList(clubs: CatalogClub[], store: Store, filter: Filter = 'all', sh
       return html`<li>
         ${thumb && html`<img class="mini" src="${thumbUrl(thumb)}" alt="" loading="lazy">`}
         ${swatch(c)}<a href="${href.club(c.qid)}">${c.name}</a> ${badge(c)}
-        <span class="muted">${showLeague ? `${store.league.get(c.league)?.name ?? ''} · ` : ''}${c.stadium?.name ?? 'stadium unknown'}</span>
+        <span class="muted">${showLeague ? `${store.league.get(c.league)?.name ?? ''} · ` : ''}${c.pending ? 'details pending' : (c.stadium?.name ?? 'stadium unknown')}</span>
       </li>`;
     })}
   </ul>`;
@@ -189,22 +189,24 @@ export function clubView(store: Store, qid: string, canEdit = false): Html {
   const c = store.club.get(qid);
   const l = c && store.league.get(c.league);
   const a = c && store.association.get(c.association);
-  if (!c || !l || !a) return notFoundView();
+  // An other club is in no imported league, so it has no league page; it hangs under its country.
+  if (!c || !a || (!l && !c.other)) return notFoundView();
   const s = c.stadium;
   const hasCoords = s?.lat !== undefined && s.lon !== undefined;
   return html`
-    ${crumbs([a.name, href.association(a.code)], [l.name, href.league(l.qid)], [c.name])}
+    ${crumbs([a.name, href.association(a.code)], ...(l ? [[l.name, href.league(l.qid)] as [string, string]] : []), [c.name])}
     ${c.colors && scarfBand(c, 'club-band')}
     <header class="club-head">
       ${logoImg(c)}
       <div>
         <h1>${c.name} ${badge(c)}</h1>
-        <p class="muted">${l.name} · ${a.name}${c.home && ` · from ${store.association.get(c.home)?.name ?? c.home}`}${!c.current && ' · not in tier 1 or 2 this season'}
+        <p class="muted">${l?.name ?? 'Other clubs'} · ${a.name}${c.home && ` · from ${store.association.get(c.home)?.name ?? c.home}`}${!c.current && !c.other && ' · not in tier 1 or 2 this season'}
           ${canEdit && html` · <a href="${href.edit(c.qid)}">Edit</a> · <a href="${href.addScarf(c.qid)}">Add a scarf</a>`}</p>
         ${packChips(store.packsOf.get(c.qid) ?? [])}
       </div>
     </header>
     ${canEdit && packMembershipForm(c, store.catalog.packs)}
+    ${c.pending && html`<p class="pending">Details pending: the logo, colours, stadium and text arrive with the next data update. Your scarves are already here.</p>`}
     ${c.blurb &&
     html`<p class="blurb">${c.blurb.text}
       <small class="muted">From <a href="${c.blurb.source}" rel="noopener" target="_blank">Wikipedia</a>, CC BY-SA 4.0${c.blurb.status === 'draft' && ' · draft'}</small></p>`}
@@ -226,7 +228,7 @@ export function clubView(store: Store, qid: string, canEdit = false): Html {
               ? html`<div id="club-map" class="map small"></div>
                   <p class="muted">${s.lat!.toFixed(4)}, ${s.lon!.toFixed(4)}</p>`
               : html`<p class="muted">No coordinates on Wikidata yet.</p>`}`
-        : html`<p class="muted">No home stadium on Wikidata or in the Wikipedia infobox yet.</p>`}
+        : html`<p class="muted">${c.pending ? 'Not fetched yet.' : 'No home stadium on Wikidata or in the Wikipedia infobox yet.'}</p>`}
     </section>
 
     <section>

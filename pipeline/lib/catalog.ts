@@ -1,3 +1,4 @@
+import type { OtherClub } from './other-clubs.ts';
 import type {
   AddressInfo,
   Association,
@@ -43,9 +44,14 @@ export interface CatalogClub extends ClubEnrichment {
   association: string;
   /** League of the catalogue season, or the latest known one when `current` is false. */
   league: string;
-  tier: 1 | 2;
-  /** False for a club kept only because I have a scarf of it (relegated, or an older season). */
+  /** Missing for an other club: it is in no imported league. */
+  tier?: 1 | 2;
+  /** False for a club kept only because I have a scarf of it (relegated, or an older season), and for other clubs. */
   current: boolean;
+  /** On my list of other clubs (data/manual/other-clubs.json) and in no tier 1/2 league this season. */
+  other?: true;
+  /** Other club whose details have not been fetched yet; shown by name until the next data update. */
+  pending?: true;
   officialWebsite?: string;
   logoFile?: string;
   stadium?: CatalogStadium;
@@ -80,11 +86,21 @@ export interface CatalogInput {
   overrides: Overrides;
   scarves: Scarf[];
   packs?: Pack[];
+  /** My list of clubs outside the imported leagues. */
+  otherClubs?: OtherClub[];
 }
 
 type EnrichedClub = Club & ClubEnrichment;
 
-export function buildCatalog({ associations, leagues, clubs, stadiums, enrichment = noEnrichment, overrides, scarves, packs = [] }: CatalogInput): Catalog {
+export function buildCatalog({ associations, leagues, clubs: importedClubs, stadiums, enrichment = noEnrichment, overrides, scarves, packs = [], otherClubs = [] }: CatalogInput): Catalog {
+  // A listed club the data does not have yet is shown by its name only ("pending"), so scarves of it keep working.
+  const imported = new Set(importedClubs.map((c) => c.qid));
+  const pending = new Set(otherClubs.filter((o) => !imported.has(o.qid)).map((o) => o.qid));
+  const clubs: Club[] = [
+    ...importedClubs,
+    ...otherClubs.filter((o) => pending.has(o.qid)).map((o) => ({ qid: o.qid, name: o.name, association: o.association, leagues: [], stadiumIds: [] })),
+  ];
+  const listed = new Map(otherClubs.map((o) => [o.qid, o]));
   const merged: EnrichedClub[] = clubs.map((c) =>
     applyOverride<EnrichedClub>(
       {
@@ -122,17 +138,24 @@ export function buildCatalog({ associations, leagues, clubs, stadiums, enrichmen
     const clubScarves = scarves.filter((s) => s.clubQid === c.qid);
     // A club stays in the catalogue after relegation if I own a scarf of it or put it in a pack.
     const kept = clubScarves.length > 0 || inPack.has(c.qid);
-    const membership =
-      currentMembership ?? (kept ? [...known].sort((a, b) => b.season.localeCompare(a.season))[0] : undefined);
-    if (!membership) continue;
+    // My list wins over "kept in its last league", but an imported league this season wins over my list.
+    const other = listed.has(c.qid) && !currentMembership;
+    const membership = other
+      ? undefined
+      : (currentMembership ?? (kept ? [...known].sort((a, b) => b.season.localeCompare(a.season))[0] : undefined));
+    if (!membership && !other) continue;
     const stadium = c.stadiumIds[0] ? stadiumById.get(c.stadiumIds[0]) : undefined;
+    // The association on my list is the one I chose, whatever the import last said.
+    const association = other ? listed.get(c.qid)!.association : c.association;
     catalogClubs.push({
       qid: c.qid,
       name: c.name,
-      association: c.association,
-      league: membership.league,
-      tier: membership.tier,
-      current: membership === currentMembership,
+      association,
+      league: membership ? membership.league : `other:${association}`,
+      ...(membership ? { tier: membership.tier } : {}),
+      current: membership !== undefined && membership === currentMembership,
+      ...(other ? { other: true as const } : {}),
+      ...(other && pending.has(c.qid) ? { pending: true as const } : {}),
       ...(c.officialWebsite ? { officialWebsite: c.officialWebsite } : {}),
       ...(c.logoFile ? { logoFile: c.logoFile } : {}),
       ...(c.logo ? { logo: c.logo } : {}),
@@ -140,7 +163,7 @@ export function buildCatalog({ associations, leagues, clubs, stadiums, enrichmen
       ...(c.logoSource ? { logoSource: c.logoSource } : {}),
       ...(c.colors ? { colors: c.colors } : {}),
       ...(c.palette ? { palette: c.palette } : {}),
-      ...(c.home && c.home !== c.association ? { home: c.home } : {}),
+      ...(c.home && c.home !== association ? { home: c.home } : {}),
       ...(c.blurb ? { blurb: c.blurb } : {}),
       // The page shows only candidate/confirmed/manual shops; the editor also needs to see the rest.
       ...(c.fanshop ? { fanshop: c.fanshop } : {}),
