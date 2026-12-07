@@ -1,10 +1,18 @@
 {
-  "fetchedAt": "2026-10-15T07:34:31.458Z",
+  "fetchedAt": "2026-12-06T23:29:02.446Z",
   "version": 2,
   "entity": {
     "id": "Q137212488",
     "claims": {},
-    "sitelinks": {},
-    "labels": {}
+    "sitelinks": {
+      "enwiki": {
+        "title": "FC Sardarapat"
+      }
+    },
+    "labels": {
+      "en": {
+        "value": "FC Sardarapat"
+      }
+    }
   }
 }

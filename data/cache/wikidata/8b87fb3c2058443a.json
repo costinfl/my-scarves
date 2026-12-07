@@ -1,11 +1,7 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q2186582 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q2186582 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T07:31:55.661Z",
+  "fetchedAt": "2026-12-06T23:24:39.055Z",
   "rows": [
-    {
-      "article": "https://en.wikipedia.org/wiki/Cypriot_Second_Division",
-      "kind": "league"
-    },
     {
       "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Cypriot_Second_Division",
       "kind": "season"
@@ -87,6 +83,10 @@
       "kind": "season"
     },
     {
+      "article": "https://en.wikipedia.org/wiki/Cypriot_Second_Division",
+      "kind": "league"
+    },
+    {
       "article": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Cypriot_Second_Division",
       "kind": "season"
     },
@@ -152,6 +152,66 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Cypriot_Second_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1960%E2%80%9361_Cypriot_Second_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1962%E2%80%9363_Cypriot_Second_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1964%E2%80%9365_Cypriot_Second_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1969%E2%80%9370_Cypriot_Second_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1956%E2%80%9357_Cypriot_Second_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1955%E2%80%9356_Cypriot_Second_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1957%E2%80%9358_Cypriot_Second_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1959%E2%80%9360_Cypriot_Second_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cypriot_Second_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1974%E2%80%9375_Special_mixed_championship_Second%E2%80%93Third_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Cypriot_Second_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Cypriot_Second_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Cypriot_Second_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Cypriot_Second_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Cypriot_Second_Division",
       "kind": "season"
     },
     {
@@ -224,66 +284,6 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1967%E2%80%9368_Cypriot_Second_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1960%E2%80%9361_Cypriot_Second_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1962%E2%80%9363_Cypriot_Second_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1964%E2%80%9365_Cypriot_Second_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1969%E2%80%9370_Cypriot_Second_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1956%E2%80%9357_Cypriot_Second_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1955%E2%80%9356_Cypriot_Second_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1957%E2%80%9358_Cypriot_Second_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1959%E2%80%9360_Cypriot_Second_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cypriot_Second_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1974%E2%80%9375_Special_mixed_championship_Second%E2%80%93Third_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Cypriot_Second_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Cypriot_Second_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Cypriot_Second_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Cypriot_Second_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Cypriot_Second_Division",
       "kind": "season"
     }
   ]

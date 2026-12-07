@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?club ?clubLabel ?website ?logo ?stadium ?stadiumLabel ?rank ?coord ?capacity ?parent ?enwiki WHERE {\n  VALUES ?club { wd:Q19444 wd:Q19446 wd:Q19451 wd:Q19456 wd:Q19458 wd:Q18662 wd:Q19462 wd:Q19470 wd:Q18519 wd:Q18661 wd:Q19487 wd:Q18721 wd:Q19604 wd:Q19612 wd:Q18723 wd:Q19607 wd:Q18732 wd:Q18736 wd:Q18659 wd:Q2714 wd:Q18744 wd:Q18747 wd:Q19500 wd:Q18529 }\n  ?club wdt:P31/wdt:P279* wd:Q476028 .\n  OPTIONAL { ?club wdt:P831 ?parent }\n  OPTIONAL { ?enwiki schema:about ?club ; schema:isPartOf <https://en.wikipedia.org/> }\n  FILTER NOT EXISTS { ?club wdt:P576 ?dissolved }\n  OPTIONAL { ?club wdt:P856 ?website }\n  OPTIONAL { ?club wdt:P154 ?logo }\n  OPTIONAL {\n    ?club p:P115 ?venue .\n    ?venue ps:P115 ?stadium ; wikibase:rank ?rank .\n    FILTER(?rank != wikibase:DeprecatedRank)\n    FILTER NOT EXISTS { ?venue pq:P582 ?venueEnd }\n    OPTIONAL { ?stadium wdt:P625 ?coord }\n    OPTIONAL { ?stadium wdt:P1083 ?capacity }\n  }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en,mul,ro,es,fr,de,it,pt\". }\n}",
-  "fetchedAt": "2026-10-14T19:04:44.100Z",
+  "fetchedAt": "2026-12-06T23:25:41.304Z",
   "rows": [
     {
       "club": "http://www.wikidata.org/entity/Q2714",
@@ -78,8 +78,7 @@
       "enwiki": "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C.",
       "website": "https://www.qpr.co.uk/",
       "clubLabel": "Queens Park Rangers F.C.",
-      "stadiumLabel": "Kiyan Prince Foundation Stadium",
-      "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/QPr.jpg"
+      "stadiumLabel": "Kiyan Prince Foundation Stadium"
     },
     {
       "club": "http://www.wikidata.org/entity/Q18721",

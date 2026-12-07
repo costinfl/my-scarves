@@ -1,0 +1,18 @@
+{
+  "fetchedAt": "2026-12-06T23:29:02.446Z",
+  "version": 2,
+  "entity": {
+    "id": "Q1347229",
+    "claims": {},
+    "sitelinks": {
+      "enwiki": {
+        "title": "RFC Liège"
+      }
+    },
+    "labels": {
+      "en": {
+        "value": "R.F.C. de Liège"
+      }
+    }
+  }
+}

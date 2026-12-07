@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=53.904439&lon=27.416553&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":172167394,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":166965599,\"lat\":\"53.9046387\",\"lon\":\"27.4163552\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":7.699473563740013e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"завулак Акадэміка Вышалескага, Красны Бор, Фрунзенскі раён, Мінск, 220003, Беларусь\",\"address\":{\"road\":\"завулак Акадэміка Вышалескага\",\"suburb\":\"Красны Бор\",\"city_district\":\"Фрунзенскі раён\",\"city\":\"Мінск\",\"ISO3166-2-lvl4\":\"BY-HM\",\"postcode\":\"220003\",\"country\":\"Беларусь\",\"country_code\":\"by\"},\"boundingbox\":[\"53.9040337\",\"53.9052437\",\"27.4154245\",\"27.4172860\"]}",
+  "fetchedAt": "2026-12-06T23:29:52.694Z"
+}

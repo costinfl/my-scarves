@@ -1,54 +1,10 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q739479 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q739479 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T09:33:33.200Z",
+  "fetchedAt": "2026-12-06T23:27:55.855Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Faroe_Islands_Premier_League",
       "kind": "league"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1977_1._deild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1978_1._deild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1979_1._deild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1982_1._deild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1985_1._deild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1986_1._deild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1988_1._deild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1989_1._deild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1990_1._deild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1991_1._deild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1993_1._deild",
-      "kind": "season"
     },
     {
       "article": "https://en.wikipedia.org/wiki/1975_Meistaradeildin",
@@ -115,59 +71,47 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1947_Meistaradeildin",
+      "article": "https://en.wikipedia.org/wiki/1977_1._deild",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1948_Meistaradeildin",
+      "article": "https://en.wikipedia.org/wiki/1978_1._deild",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1960_Meistaradeildin",
+      "article": "https://en.wikipedia.org/wiki/1979_1._deild",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1961_Meistaradeildin",
+      "article": "https://en.wikipedia.org/wiki/1982_1._deild",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1966_Meistaradeildin",
+      "article": "https://en.wikipedia.org/wiki/1985_1._deild",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1945_Meistaradeildin",
+      "article": "https://en.wikipedia.org/wiki/1986_1._deild",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1952_Meistaradeildin",
+      "article": "https://en.wikipedia.org/wiki/1988_1._deild",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1962_Meistaradeildin",
+      "article": "https://en.wikipedia.org/wiki/1989_1._deild",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1965_Meistaradeildin",
+      "article": "https://en.wikipedia.org/wiki/1990_1._deild",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1964_Meistaradeildin",
+      "article": "https://en.wikipedia.org/wiki/1991_1._deild",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1963_Meistaradeildin",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1987_1._deild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1980_1._deild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1968_Meistaradeildin",
+      "article": "https://en.wikipedia.org/wiki/1993_1._deild",
       "kind": "season"
     },
     {
@@ -255,19 +199,59 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2022_Faroe_Islands_Premier_League",
+      "article": "https://en.wikipedia.org/wiki/1947_Meistaradeildin",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2023_Faroe_Islands_Premier_League",
+      "article": "https://en.wikipedia.org/wiki/1948_Meistaradeildin",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2024_Faroe_Islands_Premier_League",
+      "article": "https://en.wikipedia.org/wiki/1960_Meistaradeildin",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2025_Faroe_Islands_Premier_League",
+      "article": "https://en.wikipedia.org/wiki/1961_Meistaradeildin",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1966_Meistaradeildin",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1945_Meistaradeildin",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1952_Meistaradeildin",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1962_Meistaradeildin",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1965_Meistaradeildin",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1964_Meistaradeildin",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1963_Meistaradeildin",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1987_1._deild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1980_1._deild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1968_Meistaradeildin",
       "kind": "season"
     },
     {
@@ -336,6 +320,26 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2020_Faroe_Islands_Premier_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2022_Faroe_Islands_Premier_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2023_Faroe_Islands_Premier_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2024_Faroe_Islands_Premier_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2025_Faroe_Islands_Premier_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2026_Faroe_Islands_Premier_League",
       "kind": "season"
     }
   ]

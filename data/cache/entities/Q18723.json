@@ -1,19 +1,9 @@
 {
-  "fetchedAt": "2026-10-11T11:13:02.122Z",
+  "fetchedAt": "2026-12-06T23:29:04.535Z",
   "version": 2,
   "entity": {
     "id": "Q18723",
     "claims": {
-      "P154": [
-        {
-          "rank": "normal",
-          "mainsnak": {
-            "datavalue": {
-              "value": "QPr.jpg"
-            }
-          }
-        }
-      ],
       "P6364": [
         {
           "rank": "normal",

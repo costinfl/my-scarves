@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=51.239444&lon=5.307222&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":111571622,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":110238688,\"lat\":\"51.2394944\",\"lon\":\"5.3072964\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.7109178301625355e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Lepelstraat, Lommel, Hamont-Achel, Maaseik, Limburg, Vlaanderen, 3920, België / Belgique / Belgien\",\"address\":{\"road\":\"Lepelstraat\",\"city_district\":\"Lommel\",\"town\":\"Lommel\",\"municipality\":\"Hamont-Achel\",\"county\":\"Maaseik\",\"state\":\"Limburg\",\"ISO3166-2-lvl6\":\"BE-VLI\",\"ISO3166-2-lvl4\":\"BE-VLG\",\"postcode\":\"3920\",\"country\":\"België / Belgique / Belgien\",\"country_code\":\"be\"},\"boundingbox\":[\"51.2390312\",\"51.2401178\",\"5.3066825\",\"5.3079399\"]}",
+  "fetchedAt": "2026-12-06T23:29:47.627Z"
+}

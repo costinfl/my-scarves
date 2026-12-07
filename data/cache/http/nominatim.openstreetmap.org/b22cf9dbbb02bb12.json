@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=43.061883&lon=17.682576&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":57010629,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":858579558,\"lat\":\"43.0619580\",\"lon\":\"17.6829124\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.7708857862165524e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"R-425a, Otok, Gabela, Grad Čapljina, Hercegovačko-neretvanska županija (kanton), Federacija Bosne i Hercegovine, 88307, Bosna i Hercegovina / Босна и Херцеговина\",\"address\":{\"road\":\"R-425a\",\"hamlet\":\"Otok\",\"village\":\"Gabela\",\"county\":\"Grad Čapljina\",\"state_district\":\"Hercegovačko-neretvanska županija (kanton)\",\"state\":\"Federacija Bosne i Hercegovine\",\"ISO3166-2-lvl4\":\"BA-BIH\",\"postcode\":\"88307\",\"country\":\"Bosna i Hercegovina / Босна и Херцеговина\",\"country_code\":\"ba\"},\"boundingbox\":[\"43.0614691\",\"43.0624468\",\"17.6824051\",\"17.6834195\"]}",
+  "fetchedAt": "2026-12-06T23:29:37.311Z"
+}

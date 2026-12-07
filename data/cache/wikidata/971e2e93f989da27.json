@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q1361974 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q1361974 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T07:32:38.128Z",
+  "fetchedAt": "2026-12-06T23:23:55.071Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/First_League_of_the_Republika_Srpska",

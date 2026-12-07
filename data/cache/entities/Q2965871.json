@@ -1,0 +1,55 @@
+{
+  "fetchedAt": "2026-12-06T23:29:07.402Z",
+  "version": 2,
+  "entity": {
+    "id": "Q2965871",
+    "claims": {
+      "P154": [
+        {
+          "rank": "normal",
+          "mainsnak": {
+            "datavalue": {
+              "value": "Logo Yantra.png"
+            }
+          }
+        }
+      ],
+      "P6364": [
+        {
+          "rank": "normal",
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 3133,
+                "id": "Q3133"
+              }
+            }
+          }
+        },
+        {
+          "rank": "normal",
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 23444,
+                "id": "Q23444"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sitelinks": {
+      "enwiki": {
+        "title": "FC Yantra Gabrovo"
+      }
+    },
+    "labels": {
+      "en": {
+        "value": "FC Yantra"
+      }
+    }
+  }
+}

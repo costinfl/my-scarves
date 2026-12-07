@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q217016 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q217016 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-14T19:06:00.468Z",
+  "fetchedAt": "2026-12-06T23:24:51.448Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Czech_First_League",
@@ -31,6 +31,30 @@
       "kind": "season"
     },
     {
+      "article": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Czech_First_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1993%E2%80%9394_Czech_First_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1994%E2%80%9395_Czech_First_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2005%E2%80%9306_Czech_First_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Czech_First_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Czech_First_League",
+      "kind": "season"
+    },
+    {
       "article": "https://en.wikipedia.org/wiki/1995%E2%80%9396_Czech_First_League",
       "kind": "season"
     },
@@ -56,30 +80,6 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1996%E2%80%9397_Czech_First_League",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Czech_First_League",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1993%E2%80%9394_Czech_First_League",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1994%E2%80%9395_Czech_First_League",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2005%E2%80%9306_Czech_First_League",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Czech_First_League",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Czech_First_League",
       "kind": "season"
     },
     {

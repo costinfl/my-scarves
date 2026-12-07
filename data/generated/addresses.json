@@ -1099,6 +1099,10 @@
     "text": "Rue des Pêcheurs, 1400 Yverdon-les-Bains",
     "osmUrl": "https://www.openstreetmap.org/way/79701353"
   },
+  "Q677582": {
+    "text": "Slagveldstraat, 9160 Lokeren",
+    "osmUrl": "https://www.openstreetmap.org/way/93732242"
+  },
   "Q677617": {
     "text": "Pflanzlgutstraße, 4061 Wagram",
     "osmUrl": "https://www.openstreetmap.org/node/3504576618"
@@ -2235,6 +2239,10 @@
     "text": "Hollendersvingen, 5528 Haugesund",
     "osmUrl": "https://www.openstreetmap.org/way/38358564"
   },
+  "Q1610381": {
+    "text": "Pannenhuisstraat, 2500 Lier",
+    "osmUrl": "https://www.openstreetmap.org/way/139235643"
+  },
   "Q1611857": {
     "text": "Stadionvegen, 9007 Tromsø",
     "osmUrl": "https://www.openstreetmap.org/way/3962982"
@@ -2639,6 +2647,10 @@
     "text": "Rue Auguste Lumière, 1950 Luxembourg",
     "osmUrl": "https://www.openstreetmap.org/node/5459427553"
   },
+  "Q2279580": {
+    "text": "Rue Charles Malis - Charles Malisstraat, 1080 Molenbeek-Saint-Jean - Sint-Jans-Molenbeek",
+    "osmUrl": "https://www.openstreetmap.org/way/184961599"
+  },
   "Q2296961": {
     "text": "вулиця Липова Алея, 79035 Львів",
     "osmUrl": "https://www.openstreetmap.org/way/42100207"
@@ -2779,6 +2791,10 @@
     "text": "Harku, 11612 Tallinn",
     "osmUrl": "https://www.openstreetmap.org/way/975815427"
   },
+  "Q2590363": {
+    "text": "завулак Акадэміка Вышалескага, 220003 Мінск",
+    "osmUrl": "https://www.openstreetmap.org/way/166965599"
+  },
   "Q2597930": {
     "text": "Marijonų g., 35127 Panevėžys",
     "osmUrl": "https://www.openstreetmap.org/node/6250962108"
@@ -2810,6 +2826,10 @@
   "Q2717715": {
     "text": "E303, 5510 Δασάκι Άχνας",
     "osmUrl": "https://www.openstreetmap.org/way/258918146"
+  },
+  "Q2728139": {
+    "text": "Ulica Woodrowa Wilsona, 31112 Osijek",
+    "osmUrl": "https://www.openstreetmap.org/way/209507722"
   },
   "Q2743782": {
     "text": "Добановачка, 11080 Градска општина Земун",
@@ -2855,6 +2875,10 @@
     "text": "Aiolias, 5402 Παραλίμνι",
     "osmUrl": "https://www.openstreetmap.org/way/1070287079"
   },
+  "Q2923539": {
+    "text": "Helsinginkatu, 00530 Helsinki",
+    "osmUrl": "https://www.openstreetmap.org/way/8082645"
+  },
   "Q2939135": {
     "text": "Seymour Road",
     "osmUrl": "https://www.openstreetmap.org/way/128281382"
@@ -2898,6 +2922,10 @@
   "Q3133033": {
     "text": "Rue des Sports, 4324 Esch-sur-Alzette",
     "osmUrl": "https://www.openstreetmap.org/way/25822358"
+  },
+  "Q3153676": {
+    "text": "Lepelstraat, 3920 Lommel",
+    "osmUrl": "https://www.openstreetmap.org/way/110238688"
   },
   "Q3229439": {
     "text": "Kolodvorska ulica / Vasút utca, 9220 Lendava / Lendva",
@@ -3079,6 +3107,10 @@
     "text": "Strada Ișnovăț 1, MD-6827 Suruceni",
     "osmUrl": "https://www.openstreetmap.org/way/992295366"
   },
+  "Q3495908": {
+    "text": "Faubourg d'Arival, 6762 Virton",
+    "osmUrl": "https://www.openstreetmap.org/way/443775601"
+  },
   "Q3496024": {
     "text": "Rue de Stavropol, 34500 Béziers",
     "osmUrl": "https://www.openstreetmap.org/way/38192108"
@@ -3186,6 +3218,10 @@
   "Q3622953": {
     "text": "Филип Тотю, 5000 Велико Търново",
     "osmUrl": "https://www.openstreetmap.org/way/222753123"
+  },
+  "Q3623304": {
+    "text": "6204, 2620 Самораново",
+    "osmUrl": "https://www.openstreetmap.org/way/216105150"
   },
   "Q3623321": {
     "text": "ул. Кавала, 7020 Русе",
@@ -3343,9 +3379,17 @@
     "text": "37, 4400 Пазарджик",
     "osmUrl": "https://www.openstreetmap.org/way/160244017"
   },
+  "Q4355477": {
+    "text": "Баба Зара, 5300 Габрово",
+    "osmUrl": "https://www.openstreetmap.org/way/227704817"
+  },
   "Q4355613": {
     "text": "Симеон Велики, 9704 Шумен",
     "osmUrl": "https://www.openstreetmap.org/way/212613973"
+  },
+  "Q4356844": {
+    "text": "Цар Борис III, 6206 Самоков",
+    "osmUrl": "https://www.openstreetmap.org/way/206860596"
   },
   "Q4366184": {
     "text": "Нулевая Продольная магистраль, 400078 Волгоград",
@@ -3883,6 +3927,10 @@
     "text": "Mýravegur 16, 620 Runavík",
     "osmUrl": "https://www.openstreetmap.org/node/444643636"
   },
+  "Q7383667": {
+    "text": "Rruga Besim Qorri, 3005 Elbasan",
+    "osmUrl": "https://www.openstreetmap.org/way/242499490"
+  },
   "Q7389386": {
     "text": "Сарајевска, 11186 Градска општина Земун",
     "osmUrl": "https://www.openstreetmap.org/way/412982252"
@@ -4299,6 +4347,26 @@
     "text": "Bredgade 140, 9490 Pandrup",
     "osmUrl": "https://www.openstreetmap.org/node/966826240"
   },
+  "Q12333481": {
+    "text": "Bethesdavej, 8200 Aarhus",
+    "osmUrl": "https://www.openstreetmap.org/way/98499047"
+  },
+  "Q12334297": {
+    "text": "Engvej, 7800 Skive",
+    "osmUrl": "https://www.openstreetmap.org/way/735336263"
+  },
+  "Q12336593": {
+    "text": "Lerpyttervej 45, 7700 Thisted",
+    "osmUrl": "https://www.openstreetmap.org/node/342703004"
+  },
+  "Q12339427": {
+    "text": "Ruten, 2700 København",
+    "osmUrl": "https://www.openstreetmap.org/way/26285968"
+  },
+  "Q12370689": {
+    "text": "Võidu, 11212 Tallinn",
+    "osmUrl": "https://www.openstreetmap.org/way/48647181"
+  },
   "Q12404179": {
     "text": "הנבחרת, 7680900 נס ציונה",
     "osmUrl": "https://www.openstreetmap.org/way/59232517"
@@ -4383,6 +4451,10 @@
     "text": "Искър, 9650 Каварна",
     "osmUrl": "https://www.openstreetmap.org/way/280014577"
   },
+  "Q15242633": {
+    "text": "Иван Момчилов, 5100 Горна Оряховица",
+    "osmUrl": "https://www.openstreetmap.org/way/280485816"
+  },
   "Q15251379": {
     "text": "5, 8270 Krško",
     "osmUrl": "https://www.openstreetmap.org/way/685299148"
@@ -4402,6 +4474,10 @@
   "Q15285180": {
     "text": "İpək Yolu, Şəmkir",
     "osmUrl": "https://www.openstreetmap.org/way/544369254"
+  },
+  "Q15694367": {
+    "text": "Rue de la Boverie, 4100 Seraing",
+    "osmUrl": "https://www.openstreetmap.org/way/242450189"
   },
   "Q15703619": {
     "text": "Bagdoniškio g., 83128 Pakruojis",
@@ -4434,6 +4510,10 @@
   "Q16256063": {
     "text": "Кемал Сејфула, 1009 Скопје",
     "osmUrl": "https://www.openstreetmap.org/way/476397812"
+  },
+  "Q16311622": {
+    "text": "Հանրապետության փողոց, 0905 Արմավիր",
+    "osmUrl": "https://www.openstreetmap.org/way/1541083928"
   },
   "Q16372227": {
     "text": "ჯავახიშვილის ქუჩა, 3500 ოზურგეთი",
@@ -4571,6 +4651,10 @@
     "text": "улица Таращанцев, 400009 Волгоград",
     "osmUrl": "https://www.openstreetmap.org/way/35843480"
   },
+  "Q18625006": {
+    "text": "Redise, 76401 Laagri alevik",
+    "osmUrl": "https://www.openstreetmap.org/way/111354077"
+  },
   "Q18662238": {
     "text": "Bryggerigatan, 10600 Raseborg",
     "osmUrl": "https://www.openstreetmap.org/way/1251183740"
@@ -4578,6 +4662,10 @@
   "Q19401450": {
     "text": "вулиця Героїв Небесної Сотні 75а, 30400 Шепетівка",
     "osmUrl": "https://www.openstreetmap.org/node/5395636121"
+  },
+  "Q19401452": {
+    "text": "R-425a, 88307 Gabela",
+    "osmUrl": "https://www.openstreetmap.org/way/858579558"
   },
   "Q19611724": {
     "text": "Bağımsızlık Caddesi, 41310 İzmit",
@@ -4622,6 +4710,10 @@
   "Q20741125": {
     "text": "Rruga Kongresi i Dibrës, 8304 Peshkopi",
     "osmUrl": "https://www.openstreetmap.org/way/1315412754"
+  },
+  "Q20987674": {
+    "text": "Երիտասարդության փողոց, 2501 Չարենցավան",
+    "osmUrl": "https://www.openstreetmap.org/way/1081174306"
   },
   "Q20988339": {
     "text": "1411/4. Sokak, 35060 Bornova",
@@ -4703,6 +4795,10 @@
     "text": "10. српске ударне бригаде 36a, 17530 Сурдулица",
     "osmUrl": "https://www.openstreetmap.org/node/10860858925"
   },
+  "Q25346119": {
+    "text": "325 Brdska Brigada, 72250 Vitez",
+    "osmUrl": "https://www.openstreetmap.org/way/970036983"
+  },
   "Q25419598": {
     "text": "Avenida Teixeira de Pascoaes, 4600-758 Amarante",
     "osmUrl": "https://www.openstreetmap.org/way/825803066"
@@ -4714,6 +4810,10 @@
   "Q25460410": {
     "text": "Ménfői utca, 9019 Győr",
     "osmUrl": "https://www.openstreetmap.org/way/148823418"
+  },
+  "Q25517915": {
+    "text": "Ringi, 74116 Maardu linn",
+    "osmUrl": "https://www.openstreetmap.org/way/158017457"
   },
   "Q26253987": {
     "text": "Дачна вулиця, 08652 Ковалівка",
@@ -4835,6 +4935,10 @@
     "text": "Smiltenes tehnikums - Mēri - Lobērģi, LV-4729 Smiltene",
     "osmUrl": "https://www.openstreetmap.org/way/812815677"
   },
+  "Q73438091": {
+    "text": "Stadthallestraße, 3300 Amstetten",
+    "osmUrl": "https://www.openstreetmap.org/way/464110905"
+  },
   "Q74124387": {
     "text": "Ekebergveien, 1181 Oslo",
     "osmUrl": "https://www.openstreetmap.org/way/98356658"
@@ -4955,6 +5059,10 @@
     "text": "Μαρκόπουλο - Λαύριο, 190 03 Μαρκόπουλο",
     "osmUrl": "https://www.openstreetmap.org/way/32047483"
   },
+  "Q135110334": {
+    "text": "Boulevard du Tivoli 80, 7100 La Louvière",
+    "osmUrl": "https://www.openstreetmap.org/node/4381106335"
+  },
   "Q135204837": {
     "text": "Tengströmsgatan, 68620 Jakobstad",
     "osmUrl": "https://www.openstreetmap.org/node/13026738078"
@@ -4974,6 +5082,10 @@
   "Q139007600": {
     "text": "Galinės g., 14301 Galinė",
     "osmUrl": "https://www.openstreetmap.org/way/1381993782"
+  },
+  "Q139973818": {
+    "text": "Vapaudentie, 67100 Kokkola",
+    "osmUrl": "https://www.openstreetmap.org/way/1460334548"
   },
   "Q140038602": {
     "text": "Via Trevano, 6948 Lugano",

@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=50.477503&lon=4.201314&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":103968195,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"node\",\"osm_id\":4381106335,\"lat\":\"50.4775306\",\"lon\":\"4.2004043\",\"category\":\"amenity\",\"type\":\"recycling\",\"place_rank\":30,\"importance\":5.928358892190459e-05,\"addresstype\":\"amenity\",\"name\":\"\",\"display_name\":\"80, Boulevard du Tivoli, Baume, Tivoli, La Grattine, La Louvière, Hainaut, Wallonie, 7100, België / Belgique / Belgien\",\"address\":{\"house_number\":\"80\",\"road\":\"Boulevard du Tivoli\",\"neighbourhood\":\"Baume\",\"quarter\":\"Tivoli\",\"hamlet\":\"La Grattine\",\"city_district\":\"La Louvière\",\"town\":\"La Louvière\",\"county\":\"La Louvière\",\"state\":\"Hainaut\",\"ISO3166-2-lvl6\":\"BE-WHT\",\"ISO3166-2-lvl4\":\"BE-WAL\",\"postcode\":\"7100\",\"country\":\"België / Belgique / Belgien\",\"country_code\":\"be\"},\"boundingbox\":[\"50.4774806\",\"50.4775806\",\"4.2003543\",\"4.2004543\"]}",
+  "fetchedAt": "2026-12-06T23:29:41.053Z"
+}
