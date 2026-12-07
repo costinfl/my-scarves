@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://en.wikipedia.org/w/api.php?action=parse&format=json&formatversion=2&prop=wikitext&section=0&redirects=1&page=FC%20Real%20Sire%C8%9Bi",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"parse\":{\"title\":\"FC Real Sireți\",\"pageid\":84822617,\"redirects\":[],\"wikitext\":\"{{short description|Moldovan football club}}\\n{{Infobox football club\\n| name = Real Sireți\\n| image = FC_Real_Sireți_logo.png\\n| full_name = \\n| nickname = \\n| founded = {{Start date and years ago|df=yes|2023|3|1}}\\n| ground = [[Nisporeni Central Stadium]]\\n| capacity = 5,200\\n| chairman = \\n| owner = Vladimir Rebeja\\n| manager = [[Stanislav Luca]]\\n| league = [[Moldovan Liga|Liga]]\\n| season = 2026–27 Moldovan Liga\\n| position = \\n| website = {{website|https://realsireti.md/en|Website}}\\n}}\\n\\n'''Fotbal Club Real Sireți''', commonly known as '''Real Sireți''' is a [[Moldova]]n [[association football]] club based in [[Sireți]]. The club currently competes in the [[Moldovan Liga|Liga]], the top tier of [[football in Moldova]].\"}}",
+  "fetchedAt": "2026-12-06T23:55:16.570Z"
+}

@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=63.990600&lon=-22.563100&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":285428932,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":196590440,\"lat\":\"63.9909649\",\"lon\":\"-22.5629031\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.531624322876352e-05,\"addresstype\":\"leisure\",\"name\":\"Njarðarvíkurvöllur\",\"display_name\":\"Njarðarvíkurvöllur, Afreksbraut, Ytri-Njarðvík, Keflavík, Reykjanesbær, Suðurnes, 230, Ísland\",\"address\":{\"leisure\":\"Njarðarvíkurvöllur\",\"road\":\"Afreksbraut\",\"suburb\":\"Ytri-Njarðvík\",\"town\":\"Keflavík\",\"ISO3166-2-lvl6\":\"IS-RKN\",\"state_district\":\"Suðurnes\",\"ISO3166-2-lvl5\":\"IS-2\",\"postcode\":\"230\",\"country\":\"Ísland\",\"country_code\":\"is\"},\"boundingbox\":[\"63.9905307\",\"63.9913989\",\"-22.5641735\",\"-22.5616328\"]}",
+  "fetchedAt": "2026-12-06T23:55:41.749Z"
+}

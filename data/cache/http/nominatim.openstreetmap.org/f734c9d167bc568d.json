@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=47.556500&lon=18.417972&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":72380060,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":103331183,\"lat\":\"47.5565338\",\"lon\":\"18.4177613\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":6.0679789425452314e-05,\"addresstype\":\"leisure\",\"name\":\"Grosics Gyula stadion\",\"display_name\":\"Grosics Gyula stadion, Szent Borbála út, Paletta lakópark, Ságvári-lakótelep, Tatabánya, Tatabányai járás, Komárom-Esztergom megye, Dunántúl, 2800, Magyarország\",\"address\":{\"leisure\":\"Grosics Gyula stadion\",\"road\":\"Szent Borbála út\",\"neighbourhood\":\"Paletta lakópark\",\"suburb\":\"Ságvári-lakótelep\",\"city\":\"Tatabánya\",\"ISO3166-2-lvl8\":\"HU-TB\",\"municipality\":\"Tatabányai járás\",\"county\":\"Komárom-Esztergom megye\",\"ISO3166-2-lvl6\":\"HU-KE\",\"state\":\"Dunántúl\",\"postcode\":\"2800\",\"country\":\"Magyarország\",\"country_code\":\"hu\"},\"boundingbox\":[\"47.5560052\",\"47.5570622\",\"18.4168989\",\"18.4186237\"]}",
+  "fetchedAt": "2026-12-06T23:55:32.088Z"
+}

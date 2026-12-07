@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q275665 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q275665 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T09:32:21.483Z",
+  "fetchedAt": "2026-12-06T23:53:48.159Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/1991_A_Lyga",
@@ -43,204 +43,8 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2021_A_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2022_A_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2023_A_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2024_A_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2025_A_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2009_A_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2010_A_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2011_A_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2012_A_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2013_A_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1945_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1946_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1947_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1949_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1948_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1950_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1951_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1952_LFF_Lyga",
-      "kind": "season"
-    },
-    {
       "article": "https://en.wikipedia.org/wiki/Toplyga",
       "kind": "league"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1978_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1922_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1923_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1924_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1925_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1926_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1927_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1928_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1929_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1930_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1931_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1932_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1933_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1934_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1937_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1937%E2%80%9338_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1938%E2%80%9339_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1999_A_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2003_A_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2006_A_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2008_A_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1962%E2%80%9363_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1964_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1965_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1966_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1967_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1968_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1969_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1970_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1971_LFF_Lyga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2004_A_Lyga",
-      "kind": "season"
     },
     {
       "article": "https://en.wikipedia.org/wiki/1972_LFF_Lyga",
@@ -319,6 +123,110 @@
       "kind": "season"
     },
     {
+      "article": "https://en.wikipedia.org/wiki/1999_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2003_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2006_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2008_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1962%E2%80%9363_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1964_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1965_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1966_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1967_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1968_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1969_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1970_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1971_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2004_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2019_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2020_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2014_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2015_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2016_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2017_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1939%E2%80%9340_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1941_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1942_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1942%E2%80%9343_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1943%E2%80%9344_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2018_A_Lyga",
+      "kind": "season"
+    },
+    {
       "article": "https://en.wikipedia.org/wiki/1990_Lithuanian_Top_League",
       "kind": "season"
     },
@@ -379,51 +287,143 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2019_A_Lyga",
+      "article": "https://en.wikipedia.org/wiki/1978_LFF_Lyga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2020_A_Lyga",
+      "article": "https://en.wikipedia.org/wiki/1922_LFF_Lyga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2014_A_Lyga",
+      "article": "https://en.wikipedia.org/wiki/1923_LFF_Lyga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2015_A_Lyga",
+      "article": "https://en.wikipedia.org/wiki/1924_LFF_Lyga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2016_A_Lyga",
+      "article": "https://en.wikipedia.org/wiki/1925_LFF_Lyga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2017_A_Lyga",
+      "article": "https://en.wikipedia.org/wiki/1926_LFF_Lyga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1939%E2%80%9340_LFF_Lyga",
+      "article": "https://en.wikipedia.org/wiki/1927_LFF_Lyga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1941_LFF_Lyga",
+      "article": "https://en.wikipedia.org/wiki/1928_LFF_Lyga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1942_LFF_Lyga",
+      "article": "https://en.wikipedia.org/wiki/1929_LFF_Lyga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1942%E2%80%9343_LFF_Lyga",
+      "article": "https://en.wikipedia.org/wiki/1930_LFF_Lyga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1943%E2%80%9344_LFF_Lyga",
+      "article": "https://en.wikipedia.org/wiki/1931_LFF_Lyga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2018_A_Lyga",
+      "article": "https://en.wikipedia.org/wiki/1932_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1933_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1934_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1937_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1937%E2%80%9338_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1938%E2%80%9339_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2021_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2022_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2023_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2024_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2025_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2009_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2010_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2011_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2012_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2013_A_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1945_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1946_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1947_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1949_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1948_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1950_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1951_LFF_Lyga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1952_LFF_Lyga",
       "kind": "season"
     }
   ]

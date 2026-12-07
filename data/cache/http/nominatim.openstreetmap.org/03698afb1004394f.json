@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=44.065328&lon=10.076805&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":76430099,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":268352706,\"lat\":\"44.0653289\",\"lon\":\"10.0767974\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":6.471580071712853e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Via Piave, Gildona, Perticata, Fontia, Carrara, Massa-Carrara, Toscana, 54033, Italia\",\"address\":{\"road\":\"Via Piave\",\"quarter\":\"Gildona\",\"suburb\":\"Perticata\",\"village\":\"Fontia\",\"town\":\"Carrara\",\"province\":\"Massa-Carrara\",\"ISO3166-2-lvl6\":\"IT-MS\",\"state\":\"Toscana\",\"ISO3166-2-lvl4\":\"IT-52\",\"postcode\":\"54033\",\"country\":\"Italia\",\"country_code\":\"it\"},\"boundingbox\":[\"44.0648253\",\"44.0658324\",\"10.0763072\",\"10.0772877\"]}",
+  "fetchedAt": "2026-12-06T23:55:31.030Z"
+}

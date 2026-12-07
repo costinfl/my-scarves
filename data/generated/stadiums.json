@@ -123,7 +123,7 @@
     "name": "Juventus Stadium",
     "lat": 45.109594,
     "lon": 7.641247,
-    "capacity": 41689
+    "capacity": 41700
   },
   {
     "qid": "Q64858",
@@ -8563,6 +8563,12 @@
     "lat": 41.636611111,
     "lon": -0.901805555,
     "capacity": 43110
+  },
+  {
+    "qid": "Q139007600",
+    "name": "FK Transinvest stadium",
+    "lat": 54.8066,
+    "lon": 25.165
   },
   {
     "qid": "Q140038602",

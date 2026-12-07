@@ -1,0 +1,157 @@
+{
+  "query": "SELECT ?s ?sLabel ?coord ?cap WHERE {\n  VALUES ?s { wd:Q1001104 wd:Q1008046 wd:Q1017210 wd:Q1019443 wd:Q1023747 wd:Q103725 wd:Q106896 wd:Q123663199 wd:Q123757747 wd:Q127871 wd:Q132891292 wd:Q135583772 wd:Q146317 wd:Q14645211 wd:Q1474452 wd:Q14857353 wd:Q152387 wd:Q152406 wd:Q162548 wd:Q167659 wd:Q1718604 wd:Q1728656 wd:Q1764 wd:Q1773 wd:Q1781 wd:Q178382 wd:Q182521 wd:Q187821 wd:Q190786 wd:Q191120 wd:Q203344 wd:Q206872 wd:Q207350 wd:Q209009 wd:Q210087 wd:Q211 wd:Q21197 wd:Q214948 wd:Q216 wd:Q217 wd:Q2249997 wd:Q230 wd:Q2301509 wd:Q232 wd:Q23564 wd:Q236 wd:Q239295 wd:Q2394234 wd:Q24912801 wd:Q249715 wd:Q28 wd:Q29042 wd:Q30635032 wd:Q3065980 wd:Q3342356 wd:Q344608 wd:Q3649379 wd:Q3967924 wd:Q4126424 wd:Q4423910 wd:Q48743115 wd:Q48768960 wd:Q488379 wd:Q491123 wd:Q496442 wd:Q506775 wd:Q60785621 wd:Q61386509 wd:Q61944 wd:Q636935 wd:Q6744485 wd:Q740832 wd:Q7428369 wd:Q757049 wd:Q7596358 wd:Q773682 wd:Q7825697 wd:Q7938224 wd:Q7944193 wd:Q798747 wd:Q832342 wd:Q858713 wd:Q866692 wd:Q86752109 wd:Q86752123 wd:Q941032 wd:Q941980 wd:Q956932 wd:Q97586012 wd:Q985399 wd:Q990657 wd:Q994 }\n  FILTER EXISTS { ?s wdt:P31/wdt:P279* ?c . ?c rdfs:label ?cl . FILTER(STR(?cl) = \"sports venue\") }\n  OPTIONAL { ?s wdt:P625 ?coord }\n  OPTIONAL { ?s wdt:P1083 ?cap }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". }\n}",
+  "fetchedAt": "2026-12-06T23:55:28.042Z",
+  "rows": [
+    {
+      "s": "http://www.wikidata.org/entity/Q127871",
+      "coord": "Point(35.311325 32.6898)",
+      "cap": "5200",
+      "sLabel": "Barel Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q190786",
+      "coord": "Point(24.2717 55.078)",
+      "cap": "1008",
+      "sLabel": "Jonava City Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q190786",
+      "coord": "Point(24.2717 55.078)",
+      "cap": "2040",
+      "sLabel": "Jonava City Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q190786",
+      "coord": "Point(24.2717 55.078)",
+      "cap": "2580",
+      "sLabel": "Jonava City Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q239295",
+      "coord": "Point(28.866944 46.980278)",
+      "cap": "10400",
+      "sLabel": "Zimbru Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q1008046",
+      "coord": "Point(65.503439 44.826029)",
+      "cap": "7300",
+      "sLabel": "Gany Muratbayev Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q1474452",
+      "coord": "Point(24.116408 56.961372)",
+      "cap": "8087",
+      "sLabel": "Skonto Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q1728656",
+      "coord": "Point(-21.938611 64.075833)",
+      "cap": "6000",
+      "sLabel": "Kaplakriki"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q3649379",
+      "coord": "Point(45.480824 41.91165)",
+      "cap": "12000",
+      "sLabel": "Municipal Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q3967924",
+      "coord": "Point(10.076805 44.065328)",
+      "cap": "3520",
+      "sLabel": "Stadio dei Marmi"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q4126424",
+      "coord": "Point(82.586921 49.969924)",
+      "cap": "8500",
+      "sLabel": "Vostok Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q4423910",
+      "coord": "Point(23.6101985 56.9495911)",
+      "cap": "2800",
+      "sLabel": "Sloka"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q6744485",
+      "coord": "Point(19.792778 47.184722)",
+      "cap": "4000",
+      "sLabel": "Malomtó széli stadion"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q7428369",
+      "coord": "Point(23.2956 55.9367)",
+      "cap": "3000",
+      "sLabel": "Šiauliai City Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q7596358",
+      "coord": "Point(24.0883 56.9332)",
+      "sLabel": "Jānis Skredelis' stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q7825697",
+      "coord": "Point(-23.136141 66.072956)",
+      "cap": "2000",
+      "sLabel": "Q7825697"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q7938224",
+      "coord": "Point(42.993888888 42.354444444)",
+      "cap": "14700",
+      "sLabel": "Vladimer Bochorishvili Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q7944193",
+      "coord": "Point(18.41797222 47.5565)",
+      "sLabel": "Városi Stadion"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q14857353",
+      "coord": "Point(-18.117777777 65.691388888)",
+      "sLabel": "Þórsvöllur"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q24912801",
+      "coord": "Point(20.493861 42.778222)",
+      "sLabel": "Stadiumi \"Demush Mavraj\""
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q30635032",
+      "coord": "Point(19.217361111 42.41175)",
+      "sLabel": "Stari Ribnjak Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q48768960",
+      "coord": "Point(14.415416944 35.896611111)",
+      "sLabel": "Centenary Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q60785621",
+      "sLabel": "Wittmann Antal park"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q61386509",
+      "coord": "Point(22.2424 55.9848)",
+      "cap": "2250",
+      "sLabel": "Telšiai city stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q86752109",
+      "coord": "Point(-21.819444444 64.1025)",
+      "sLabel": "Leiknisvöllur"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q86752123",
+      "coord": "Point(-22.5631 63.9906)",
+      "sLabel": "Njarðtaksvöllurinn"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q123663199",
+      "coord": "Point(28.18005 47.07637)",
+      "sLabel": "Nisporeni Stadium"
+    }
+  ]
+}

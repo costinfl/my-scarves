@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-10-15T07:34:34.634Z",
+  "fetchedAt": "2026-12-06T23:55:02.130Z",
   "version": 2,
   "entity": {
     "id": "Q25535620",
@@ -33,12 +33,12 @@
     },
     "sitelinks": {
       "enwiki": {
-        "title": "PAS Pyrgos 1968"
+        "title": "PAS Pyrgos F.C."
       }
     },
     "labels": {
       "en": {
-        "value": "PAS Pyrgos 1968"
+        "value": "P.A.S. Pyrgos"
       }
     }
   }

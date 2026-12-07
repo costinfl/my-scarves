@@ -11100,6 +11100,21 @@
     "officialWebsite": "https://www.olympiacos.org"
   },
   {
+    "qid": "Q25535620",
+    "name": "P.A.S. Pyrgos",
+    "association": "GRE",
+    "leagues": [
+      {
+        "league": "Q63980269",
+        "tier": 2,
+        "season": "2026-27"
+      }
+    ],
+    "stadiumIds": [
+      "Q7263521"
+    ]
+  },
+  {
     "qid": "Q4122219",
     "name": "Panathinaikos F.C.",
     "association": "GRE",
@@ -11179,21 +11194,6 @@
       "Q1141292"
     ],
     "officialWebsite": "https://www.paokfc.gr"
-  },
-  {
-    "qid": "Q25535620",
-    "name": "PAS Pyrgos 1968",
-    "association": "GRE",
-    "leagues": [
-      {
-        "league": "Q63980269",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
-    "stadiumIds": [
-      "Q7263521"
-    ]
   },
   {
     "qid": "Q43375974",
@@ -14441,7 +14441,13 @@
     "qid": "Q1735177",
     "name": "Kaspii Aqtau",
     "association": "KAZ",
-    "leagues": [],
+    "leagues": [
+      {
+        "league": "Q326422",
+        "tier": 1,
+        "season": "2026-27"
+      }
+    ],
     "stadiumIds": [
       "Q8070634"
     ],
@@ -15171,7 +15177,9 @@
         "season": "2026-27"
       }
     ],
-    "stadiumIds": [],
+    "stadiumIds": [
+      "Q139007600"
+    ],
     "officialWebsite": "https://fktransinvest.lt"
   },
   {
@@ -16051,6 +16059,11 @@
         "league": "Q384531",
         "tier": 1,
         "season": "2026-27"
+      },
+      {
+        "league": "Q370184",
+        "tier": 2,
+        "season": "2026-27"
       }
     ],
     "stadiumIds": [
@@ -16135,6 +16148,19 @@
     "officialWebsite": "http://www.fc-sheriff.com/"
   },
   {
+    "qid": "Q125843692",
+    "name": "FC Stăuceni",
+    "association": "MDA",
+    "leagues": [
+      {
+        "league": "Q370184",
+        "tier": 2,
+        "season": "2026-27"
+      }
+    ],
+    "stadiumIds": []
+  },
+  {
     "qid": "Q127923053",
     "name": "FC Vulturii Cutezători",
     "association": "MDA",
@@ -16214,6 +16240,11 @@
       {
         "league": "Q384531",
         "tier": 1,
+        "season": "2026-27"
+      },
+      {
+        "league": "Q370184",
+        "tier": 2,
         "season": "2026-27"
       }
     ],
@@ -17166,13 +17197,7 @@
     "qid": "Q1164490",
     "name": "FK Jedinstvo Bijelo Polje",
     "association": "MNE",
-    "leagues": [
-      {
-        "league": "Q271271",
-        "tier": 1,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [
       "Q5591983"
     ]
@@ -17227,6 +17252,11 @@
     "name": "FK Otrant",
     "association": "MNE",
     "leagues": [
+      {
+        "league": "Q271271",
+        "tier": 1,
+        "season": "2026-27"
+      },
       {
         "league": "Q325597",
         "tier": 2,
