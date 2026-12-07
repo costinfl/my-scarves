@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q754488 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q754488 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-14T19:05:07.323Z",
+  "fetchedAt": "2026-12-07T00:07:38.394Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Liga_Portugal_2",
@@ -12,6 +12,46 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liga_Portugal_2",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Liga_de_Honra",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Liga_de_Honra",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Liga_de_Honra",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Liga_de_Honra",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Segunda_Liga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Liga_de_Honra",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2000%E2%80%9301_Segunda_Liga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Segunda_Divis%C3%A3o_de_Honra",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1995%E2%80%9396_Segunda_Divis%C3%A3o_de_Honra",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Liga_de_Honra",
       "kind": "season"
     },
     {
@@ -60,46 +100,6 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2005%E2%80%9306_Liga_de_Honra",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Liga_de_Honra",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Liga_de_Honra",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Liga_de_Honra",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Liga_de_Honra",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Segunda_Liga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Liga_de_Honra",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2000%E2%80%9301_Segunda_Liga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Segunda_Divis%C3%A3o_de_Honra",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1995%E2%80%9396_Segunda_Divis%C3%A3o_de_Honra",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Liga_de_Honra",
       "kind": "season"
     },
     {

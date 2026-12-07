@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q1561244 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q1561244 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-14T19:05:54.441Z",
+  "fetchedAt": "2026-12-07T00:09:37.971Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Ukrainian_First_League",
@@ -67,14 +67,6 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Ukrainian_First_League",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Ukrainian_First_League",
-      "kind": "season"
-    },
-    {
       "article": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Ukrainian_First_League",
       "kind": "season"
     },
@@ -128,6 +120,14 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ukrainian_First_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Ukrainian_First_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Ukrainian_First_League",
       "kind": "season"
     },
     {

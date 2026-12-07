@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q386384 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q386384 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-14T19:05:48.423Z",
+  "fetchedAt": "2026-12-07T00:07:56.431Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Liga_II",
@@ -104,6 +104,70 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1980%E2%80%9381_Divizia_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Liga_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Liga_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Liga_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Liga_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Liga_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1981%E2%80%9382_Divizia_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1982%E2%80%9383_Divizia_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1983%E2%80%9384_Divizia_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1984%E2%80%9385_Divizia_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1985%E2%80%9386_Divizia_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1986%E2%80%9387_Divizia_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1987%E2%80%9388_Divizia_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1988%E2%80%9389_Divizia_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Liga_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Liga_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liga_II",
       "kind": "season"
     },
     {
@@ -288,70 +352,6 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Liga_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Liga_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Liga_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Liga_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Liga_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Liga_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1981%E2%80%9382_Divizia_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1982%E2%80%9383_Divizia_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1983%E2%80%9384_Divizia_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1984%E2%80%9385_Divizia_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1985%E2%80%9386_Divizia_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1986%E2%80%9387_Divizia_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1987%E2%80%9388_Divizia_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1988%E2%80%9389_Divizia_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Liga_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Liga_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liga_II",
       "kind": "season"
     }
   ]

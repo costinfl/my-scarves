@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q387662 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q387662 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T09:35:43.092Z",
+  "fetchedAt": "2026-12-07T00:08:08.784Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Campionato_Sammarinese",
@@ -43,63 +43,7 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Campionato_Sammarinese_di_Calcio",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Campionato_Sammarinese_di_Calcio",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Campionato_Sammarinese_di_Calcio",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Campionato_Sammarinese_di_Calcio",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Campionato_Sammarinese_di_Calcio",
-      "kind": "season"
-    },
-    {
       "article": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Campionato_Sammarinese_di_Calcio",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1996%E2%80%9397_Campionato_Sammarinese_di_Calcio",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1997%E2%80%9398_Campionato_Sammarinese_di_Calcio",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2000%E2%80%9301_Campionato_Sammarinese_di_Calcio",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2001%E2%80%9302_Campionato_Sammarinese_di_Calcio",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Campionato_Sammarinese_di_Calcio",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Campionato_Sammarinese_di_Calcio",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Campionato_Sammarinese_di_Calcio",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Campionato_Sammarinese_di_Calcio",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Campionato_Sammarinese_di_Calcio",
       "kind": "season"
     },
     {
@@ -139,6 +83,26 @@
       "kind": "season"
     },
     {
+      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Campionato_Sammarinese_di_Calcio",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Campionato_Sammarinese_di_Calcio",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Campionato_Sammarinese_di_Calcio",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Campionato_Sammarinese_di_Calcio",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Campionato_Sammarinese_di_Calcio",
+      "kind": "season"
+    },
+    {
       "article": "https://en.wikipedia.org/wiki/2013%E2%80%9314_Campionato_Sammarinese_di_Calcio",
       "kind": "season"
     },
@@ -168,6 +132,42 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Campionato_Sammarinese_di_Calcio",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1996%E2%80%9397_Campionato_Sammarinese_di_Calcio",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1997%E2%80%9398_Campionato_Sammarinese_di_Calcio",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2000%E2%80%9301_Campionato_Sammarinese_di_Calcio",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2001%E2%80%9302_Campionato_Sammarinese_di_Calcio",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Campionato_Sammarinese_di_Calcio",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Campionato_Sammarinese_di_Calcio",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Campionato_Sammarinese_di_Calcio",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Campionato_Sammarinese_di_Calcio",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Campionato_Sammarinese_di_Calcio",
       "kind": "season"
     }
   ]

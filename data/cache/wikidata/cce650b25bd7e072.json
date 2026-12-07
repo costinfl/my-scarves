@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?club ?clubLabel ?website ?logo ?stadium ?stadiumLabel ?rank ?coord ?capacity ?parent ?enwiki WHERE {\n  VALUES ?club { wd:Q43710 wd:Q806415 wd:Q4869413 wd:Q20472948 wd:Q891679 wd:Q203573 wd:Q31192116 wd:Q1398111 wd:Q108368442 wd:Q344328 wd:Q608122 wd:Q1536956 wd:Q18411460 wd:Q97205551 wd:Q989553 wd:Q1347349 wd:Q1933473 wd:Q372599 wd:Q6062228 wd:Q815349 }\n  ?club wdt:P31/wdt:P279* wd:Q476028 .\n  OPTIONAL { ?club wdt:P831 ?parent }\n  OPTIONAL { ?enwiki schema:about ?club ; schema:isPartOf <https://en.wikipedia.org/> }\n  FILTER NOT EXISTS { ?club wdt:P576 ?dissolved }\n  OPTIONAL { ?club wdt:P856 ?website }\n  OPTIONAL { ?club wdt:P154 ?logo }\n  OPTIONAL {\n    ?club p:P115 ?venue .\n    ?venue ps:P115 ?stadium ; wikibase:rank ?rank .\n    FILTER(?rank != wikibase:DeprecatedRank)\n    FILTER NOT EXISTS { ?venue pq:P582 ?venueEnd }\n    OPTIONAL { ?stadium wdt:P625 ?coord }\n    OPTIONAL { ?stadium wdt:P1083 ?capacity }\n  }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en,mul,ro,es,fr,de,it,pt\". }\n}",
-  "fetchedAt": "2026-10-14T19:05:26.042Z",
+  "fetchedAt": "2026-12-07T00:09:25.228Z",
   "rows": [
     {
       "club": "http://www.wikidata.org/entity/Q203573",

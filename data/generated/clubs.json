@@ -16526,7 +16526,7 @@
     "stadiumIds": [
       "Q1164804"
     ],
-    "officialWebsite": "https://fkvardar.mk"
+    "officialWebsite": "https://fcvardar.com/"
   },
   {
     "qid": "Q2412557",
@@ -19682,7 +19682,7 @@
     "stadiumIds": [
       "Q3059095"
     ],
-    "officialWebsite": "https://www.cdestrela.pt/",
+    "officialWebsite": "https://estrelamadora.pt/",
     "logoFile": "Símbolo Estrela da Amadora.svg"
   },
   {
@@ -20790,7 +20790,7 @@
     ],
     "stadiumIds": [],
     "officialWebsite": "https://www.fc-chayka.ru/",
-    "logoFile": "FCChayka2020.png"
+    "logoFile": "Chayka Peschanokopskoye FC logo 2020.svg"
   },
   {
     "qid": "Q1974456",
@@ -21669,7 +21669,7 @@
     "stadiumIds": [
       "Q3654708"
     ],
-    "officialWebsite": "http://www.polisportivalibertas.com/"
+    "officialWebsite": "https://www.aclibertas.com/"
   },
   {
     "qid": "Q917145",
@@ -21718,22 +21718,6 @@
       "Q3654715"
     ],
     "officialWebsite": "https://www.fcfiorentinocalcio.com/"
-  },
-  {
-    "qid": "Q704857",
-    "name": "gil paja",
-    "association": "SMR",
-    "leagues": [
-      {
-        "league": "Q387662",
-        "tier": 1,
-        "season": "2026-27"
-      }
-    ],
-    "stadiumIds": [
-      "Q9341095"
-    ],
-    "officialWebsite": "http://www.trepenne.com/"
   },
   {
     "qid": "Q542103",
@@ -21859,6 +21843,22 @@
     "stadiumIds": [
       "Q3654708"
     ]
+  },
+  {
+    "qid": "Q704857",
+    "name": "SP Tre Penne",
+    "association": "SMR",
+    "leagues": [
+      {
+        "league": "Q387662",
+        "tier": 1,
+        "season": "2026-27"
+      }
+    ],
+    "stadiumIds": [
+      "Q9341095"
+    ],
+    "officialWebsite": "http://www.trepenne.com/"
   },
   {
     "qid": "Q506224",
@@ -23474,7 +23474,8 @@
     "stadiumIds": [
       "Q16632819"
     ],
-    "officialWebsite": "https://nkaluminij.net/"
+    "officialWebsite": "https://nkaluminij.net/",
+    "logoFile": "NK Aluminij – Official Club Crest.png"
   },
   {
     "qid": "Q912438",

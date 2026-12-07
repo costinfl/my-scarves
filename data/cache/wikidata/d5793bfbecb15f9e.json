@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q235307 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q235307 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T07:30:30.762Z",
+  "fetchedAt": "2026-12-07T00:08:27.249Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Serbian_SuperLiga",
@@ -35,26 +35,6 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Serbian_SuperLiga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Serbian_SuperLiga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Serbian_SuperLiga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Serbian_SuperLiga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serbian_SuperLiga",
-      "kind": "season"
-    },
-    {
       "article": "https://en.wikipedia.org/wiki/2013%E2%80%9314_Serbian_SuperLiga",
       "kind": "season"
     },
@@ -84,6 +64,26 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Serbian_SuperLiga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Serbian_SuperLiga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Serbian_SuperLiga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Serbian_SuperLiga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Serbian_SuperLiga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serbian_SuperLiga",
       "kind": "season"
     }
   ]

@@ -1,70 +1,10 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q485568 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q485568 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-14T19:05:22.105Z",
+  "fetchedAt": "2026-12-07T00:09:19.111Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/S%C3%BCper_Lig",
       "kind": "league"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1995%E2%80%9396_1.Lig",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1994%E2%80%9395_1.Lig",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1977%E2%80%9378_1.Lig",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1992%E2%80%9393_1.Lig",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1979%E2%80%9380_1.Lig",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1980%E2%80%9381_1.Lig",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1983%E2%80%9384_1.Lig",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1986%E2%80%9387_1.Lig",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1970%E2%80%9371_1.Lig",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2008%E2%80%9309_S%C3%BCper_Lig",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1966%E2%80%9367_1.Lig",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1985%E2%80%9386_1.Lig",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2009%E2%80%9310_S%C3%BCper_Lig",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1973%E2%80%9374_1.Lig",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1984%E2%80%9385_1.Lig",
-      "kind": "season"
     },
     {
       "article": "https://en.wikipedia.org/wiki/1993%E2%80%9394_1.Lig",
@@ -99,35 +39,31 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2010%E2%80%9311_S%C3%BCper_Lig",
+      "article": "https://en.wikipedia.org/wiki/1970%E2%80%9371_1.Lig",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1987%E2%80%9388_1.Lig",
+      "article": "https://en.wikipedia.org/wiki/2008%E2%80%9309_S%C3%BCper_Lig",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1991%E2%80%9392_1.Lig",
+      "article": "https://en.wikipedia.org/wiki/1966%E2%80%9367_1.Lig",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1976%E2%80%9377_1.Lig",
+      "article": "https://en.wikipedia.org/wiki/1985%E2%80%9386_1.Lig",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1971%E2%80%9372_1.Lig",
+      "article": "https://en.wikipedia.org/wiki/2009%E2%80%9310_S%C3%BCper_Lig",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1998%E2%80%9399_1.Lig",
+      "article": "https://en.wikipedia.org/wiki/1973%E2%80%9374_1.Lig",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2000%E2%80%9301_1.Lig",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig",
+      "article": "https://en.wikipedia.org/wiki/1984%E2%80%9385_1.Lig",
       "kind": "season"
     },
     {
@@ -160,6 +96,70 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1982%E2%80%9383_1.Lig",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1995%E2%80%9396_1.Lig",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1994%E2%80%9395_1.Lig",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1977%E2%80%9378_1.Lig",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1992%E2%80%9393_1.Lig",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1979%E2%80%9380_1.Lig",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1980%E2%80%9381_1.Lig",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1983%E2%80%9384_1.Lig",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1986%E2%80%9387_1.Lig",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2010%E2%80%9311_S%C3%BCper_Lig",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1987%E2%80%9388_1.Lig",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1991%E2%80%9392_1.Lig",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1976%E2%80%9377_1.Lig",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1971%E2%80%9372_1.Lig",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1998%E2%80%9399_1.Lig",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2000%E2%80%9301_1.Lig",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig",
       "kind": "season"
     },
     {
@@ -247,10 +247,6 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2018%E2%80%9319_S%C3%BCper_Lig",
-      "kind": "season"
-    },
-    {
       "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_S%C3%BCper_Lig",
       "kind": "season"
     },
@@ -264,6 +260,10 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_S%C3%BCper_Lig",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2018%E2%80%9319_S%C3%BCper_Lig",
       "kind": "season"
     },
     {

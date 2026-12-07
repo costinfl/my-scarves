@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q182994 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q182994 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-14T19:05:04.392Z",
+  "fetchedAt": "2026-12-07T00:07:33.884Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Primeira_Liga",
@@ -16,6 +16,38 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Primeira_Liga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1947%E2%80%9348_Primeira_Divis%C3%A3o",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1992%E2%80%9393_Primeira_Divis%C3%A3o",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Primeira_Liga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1941%E2%80%9342_Primeira_Divis%C3%A3o",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1976%E2%80%9377_Primeira_Divis%C3%A3o",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1990%E2%80%9391_Primeira_Divis%C3%A3o",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Primeira_Liga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1934%E2%80%9335_Campeonato_da_Liga",
       "kind": "season"
     },
     {
@@ -115,35 +147,39 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1947%E2%80%9348_Primeira_Divis%C3%A3o",
+      "article": "https://en.wikipedia.org/wiki/1984%E2%80%9385_Primeira_Divis%C3%A3o",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1992%E2%80%9393_Primeira_Divis%C3%A3o",
+      "article": "https://en.wikipedia.org/wiki/1987%E2%80%9388_Primeira_Divis%C3%A3o",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Primeira_Liga",
+      "article": "https://en.wikipedia.org/wiki/1989%E2%80%9390_Primeira_Divis%C3%A3o",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1941%E2%80%9342_Primeira_Divis%C3%A3o",
+      "article": "https://en.wikipedia.org/wiki/1995%E2%80%9396_Primeira_Divis%C3%A3o",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1976%E2%80%9377_Primeira_Divis%C3%A3o",
+      "article": "https://en.wikipedia.org/wiki/1996%E2%80%9397_Primeira_Divis%C3%A3o",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1990%E2%80%9391_Primeira_Divis%C3%A3o",
+      "article": "https://en.wikipedia.org/wiki/1975%E2%80%9376_Primeira_Divis%C3%A3o",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Primeira_Liga",
+      "article": "https://en.wikipedia.org/wiki/1980%E2%80%9381_Primeira_Divis%C3%A3o",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1934%E2%80%9335_Campeonato_da_Liga",
+      "article": "https://en.wikipedia.org/wiki/1982%E2%80%9383_Primeira_Divis%C3%A3o",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1993%E2%80%9394_Primeira_Divis%C3%A3o",
       "kind": "season"
     },
     {
@@ -271,66 +307,6 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1984%E2%80%9385_Primeira_Divis%C3%A3o",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1987%E2%80%9388_Primeira_Divis%C3%A3o",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1989%E2%80%9390_Primeira_Divis%C3%A3o",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1995%E2%80%9396_Primeira_Divis%C3%A3o",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1996%E2%80%9397_Primeira_Divis%C3%A3o",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1975%E2%80%9376_Primeira_Divis%C3%A3o",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1980%E2%80%9381_Primeira_Divis%C3%A3o",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1982%E2%80%9383_Primeira_Divis%C3%A3o",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1993%E2%80%9394_Primeira_Divis%C3%A3o",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Primeira_Liga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Primeira_Liga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Primeira_Liga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Primeira_Liga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Primeira_Liga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Primeira_Liga",
-      "kind": "season"
-    },
-    {
       "article": "https://en.wikipedia.org/wiki/1971%E2%80%9372_Primeira_Divis%C3%A3o",
       "kind": "season"
     },
@@ -396,6 +372,30 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Primeira_Liga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Primeira_Liga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Primeira_Liga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Primeira_Liga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Primeira_Liga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Primeira_Liga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Primeira_Liga",
       "kind": "season"
     }
   ]

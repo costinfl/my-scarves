@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q201671 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q201671 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-14T19:06:13.044Z",
+  "fetchedAt": "2026-12-07T00:07:17.356Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Eliteserien",
@@ -39,34 +39,6 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1970_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1971_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1972_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1973_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1975_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1976_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1977_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
       "article": "https://en.wikipedia.org/wiki/1978_Norwegian_First_Division",
       "kind": "season"
     },
@@ -99,6 +71,34 @@
       "kind": "season"
     },
     {
+      "article": "https://en.wikipedia.org/wiki/1970_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1971_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1972_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1973_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1975_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1976_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1977_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
       "article": "https://en.wikipedia.org/wiki/1986_Norwegian_First_Division",
       "kind": "season"
     },
@@ -127,10 +127,6 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2006_Tippeligaen",
-      "kind": "season"
-    },
-    {
       "article": "https://en.wikipedia.org/wiki/2008_Tippeligaen",
       "kind": "season"
     },
@@ -155,59 +151,11 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1951%E2%80%9352_Norwegian_Main_League",
+      "article": "https://en.wikipedia.org/wiki/1958%E2%80%9359_Norwegian_Main_League",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1949%E2%80%9350_Norwegian_Main_League",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2012_Tippeligaen",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2011_Tippeligaen",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2009_Tippeligaen",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1993_Tippeligaen",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2010_Tippeligaen",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2013_Tippeligaen",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2001_Tippeligaen",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1948%E2%80%9349_Norwegian_Main_League",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1996_Tippeligaen",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2003_Tippeligaen",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1999_Tippeligaen",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1938%E2%80%9339_League_of_Norway",
+      "article": "https://en.wikipedia.org/wiki/1959%E2%80%9360_Norwegian_Main_League",
       "kind": "season"
     },
     {
@@ -235,11 +183,63 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1958%E2%80%9359_Norwegian_Main_League",
+      "article": "https://en.wikipedia.org/wiki/2006_Tippeligaen",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1959%E2%80%9360_Norwegian_Main_League",
+      "article": "https://en.wikipedia.org/wiki/1951%E2%80%9352_Norwegian_Main_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1949%E2%80%9350_Norwegian_Main_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2012_Tippeligaen",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2011_Tippeligaen",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2009_Tippeligaen",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1993_Tippeligaen",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2001_Tippeligaen",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2010_Tippeligaen",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2013_Tippeligaen",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1938%E2%80%9339_League_of_Norway",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1948%E2%80%9349_Norwegian_Main_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1996_Tippeligaen",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2003_Tippeligaen",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1999_Tippeligaen",
       "kind": "season"
     },
     {
@@ -263,7 +263,15 @@
       "kind": "season"
     },
     {
+      "article": "https://en.wikipedia.org/wiki/1994_Tippeligaen",
+      "kind": "season"
+    },
+    {
       "article": "https://en.wikipedia.org/wiki/2000_Tippeligaen",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2002_Tippeligaen",
       "kind": "season"
     },
     {
@@ -279,15 +287,11 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1994_Tippeligaen",
-      "kind": "season"
-    },
-    {
       "article": "https://en.wikipedia.org/wiki/1997_Tippeligaen",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2002_Tippeligaen",
+      "article": "https://en.wikipedia.org/wiki/2017_Eliteserien",
       "kind": "season"
     },
     {
@@ -299,7 +303,11 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2017_Eliteserien",
+      "article": "https://en.wikipedia.org/wiki/2023_Eliteserien",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2024_Eliteserien",
       "kind": "season"
     },
     {
@@ -312,14 +320,6 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2020_Eliteserien",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2023_Eliteserien",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2024_Eliteserien",
       "kind": "season"
     },
     {
