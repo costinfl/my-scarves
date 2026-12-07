@@ -1,0 +1,114 @@
+{
+  "query": "SELECT ?league ?label ?isFootballLeague ?participants WHERE {\n  VALUES ?league { wd:Q155965 wd:Q2186582 wd:Q217016 wd:Q1261184 wd:Q204752 wd:Q162031 wd:Q9448 wd:Q19510 wd:Q239738 wd:Q1087541 wd:Q739479 wd:Q1000903 wd:Q220875 wd:Q384536 wd:Q13394 wd:Q217374 wd:Q219007 wd:Q2270893 }\n  # Some big items (Bundesliga, Serie A) only carry a language-neutral \"mul\" label, no \"en\" one.\n  OPTIONAL { ?league rdfs:label ?en . FILTER(LANG(?en) = \"en\") }\n  OPTIONAL { ?league rdfs:label ?mul . FILTER(LANG(?mul) = \"mul\") }\n  BIND(COALESCE(?en, ?mul) AS ?label)\n  # Either typed as an association football league, or as a sports league whose sport (P641) is football.\n  BIND(EXISTS { ?league wdt:P31/wdt:P279* wd:Q15991303 } || EXISTS { ?league wdt:P31/wdt:P279* wd:Q623109 ; wdt:P641 wd:Q2736 } AS ?isFootballLeague)\n  OPTIONAL { ?league wdt:P1132 ?participants }\n}",
+  "fetchedAt": "2026-12-07T14:44:49.967Z",
+  "rows": [
+    {
+      "league": "http://www.wikidata.org/entity/Q9448",
+      "label": "Premier League",
+      "isFootballLeague": "true",
+      "participants": "20"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q13394",
+      "label": "Ligue 1",
+      "isFootballLeague": "true",
+      "participants": "18"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q19510",
+      "label": "EFL Championship",
+      "isFootballLeague": "true",
+      "participants": "24"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q155965",
+      "label": "Cypriot First Division",
+      "isFootballLeague": "true",
+      "participants": "12"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q162031",
+      "label": "Danish 1st Division",
+      "isFootballLeague": "true",
+      "participants": "12"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q204752",
+      "label": "Danish Superliga",
+      "isFootballLeague": "true",
+      "participants": "12"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q217016",
+      "label": "Czech First League",
+      "isFootballLeague": "true",
+      "participants": "16"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q217374",
+      "label": "Ligue 2",
+      "isFootballLeague": "true",
+      "participants": "18"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q219007",
+      "label": "Erovnuli Liga",
+      "isFootballLeague": "true",
+      "participants": "10"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q220875",
+      "label": "Veikkausliiga",
+      "isFootballLeague": "true",
+      "participants": "12"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q239738",
+      "label": "Meistriliiga",
+      "isFootballLeague": "true",
+      "participants": "10"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q384536",
+      "label": "Ykkösliiga",
+      "isFootballLeague": "true",
+      "participants": "10"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q739479",
+      "label": "Faroe Islands Premier League",
+      "isFootballLeague": "true",
+      "participants": "10"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q1000903",
+      "label": "1. deild",
+      "isFootballLeague": "true",
+      "participants": "10"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q1087541",
+      "label": "Esiliiga",
+      "isFootballLeague": "true",
+      "participants": "10"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q1261184",
+      "label": "Czech FNL",
+      "isFootballLeague": "true",
+      "participants": "16"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q2186582",
+      "label": "Cypriot Second Division",
+      "isFootballLeague": "true",
+      "participants": "16"
+    },
+    {
+      "league": "http://www.wikidata.org/entity/Q2270893",
+      "label": "Erovnuli Liga 2",
+      "isFootballLeague": "true",
+      "participants": "10"
+    }
+  ]
+}
