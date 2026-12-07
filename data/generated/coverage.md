@@ -593,6 +593,12 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 
 </details>
 
+## Kept outside tier 1/2
+
+Clubs I own a scarf of or put in a pack that are not in a tier 1/2 league this season. They stay on the site; nothing is lost.
+
+None.
+
 ## To review
 
 - ALB AF Elbasani (Q112072621): no home venue (P115) on Wikidata; using Ruzhdi Bizhuta Stadium from the Wikipedia infobox
