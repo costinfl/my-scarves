@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q116909 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q116909 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T07:33:40.065Z",
+  "fetchedAt": "2026-12-06T23:21:10.858Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Kategoria_e_Par%C3%AB",
@@ -252,6 +252,22 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1973%E2%80%9374_Kategoria_e_Dyt%C3%AB",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1970%E2%80%9371_Kategoria_e_Dyt%C3%AB",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1971%E2%80%9372_Kategoria_e_Dyt%C3%AB",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1972%E2%80%9373_Kategoria_e_Dyt%C3%AB",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1969%E2%80%9370_Kategoria_e_Dyt%C3%AB",
       "kind": "season"
     }
   ]

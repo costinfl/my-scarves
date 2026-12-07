@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?club ?clubLabel ?website ?logo ?stadium ?stadiumLabel ?rank ?coord ?capacity ?parent ?enwiki WHERE {\n  VALUES ?club { wd:Q1886 wd:Q1893 wd:Q1900 wd:Q1120838 wd:Q2052 wd:Q845043 wd:Q2074 wd:Q631 wd:Q1422 wd:Q2609 wd:Q13391 wd:Q1543 wd:Q289482 wd:Q2641 wd:Q2693 wd:Q2739 wd:Q8603 wd:Q2768 wd:Q2798 wd:Q501245 }\n  ?club wdt:P31/wdt:P279* wd:Q476028 .\n  OPTIONAL { ?club wdt:P831 ?parent }\n  OPTIONAL { ?enwiki schema:about ?club ; schema:isPartOf <https://en.wikipedia.org/> }\n  FILTER NOT EXISTS { ?club wdt:P576 ?dissolved }\n  OPTIONAL { ?club wdt:P856 ?website }\n  OPTIONAL { ?club wdt:P154 ?logo }\n  OPTIONAL {\n    ?club p:P115 ?venue .\n    ?venue ps:P115 ?stadium ; wikibase:rank ?rank .\n    FILTER(?rank != wikibase:DeprecatedRank)\n    FILTER NOT EXISTS { ?venue pq:P582 ?venueEnd }\n    OPTIONAL { ?stadium wdt:P625 ?coord }\n    OPTIONAL { ?stadium wdt:P1083 ?capacity }\n  }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en,mul,ro,es,fr,de,it,pt\". }\n}",
-  "fetchedAt": "2026-10-14T19:04:59.868Z",
+  "fetchedAt": "2026-12-06T23:53:07.219Z",
   "rows": [
     {
       "club": "http://www.wikidata.org/entity/Q289482",
@@ -65,7 +65,7 @@
       "stadium": "http://www.wikidata.org/entity/Q62149",
       "rank": "http://wikiba.se/ontology#PreferredRank",
       "coord": "Point(7.641247 45.109594)",
-      "capacity": "41689",
+      "capacity": "41700",
       "enwiki": "https://en.wikipedia.org/wiki/Juventus_FC",
       "website": "https://www.juventus.com",
       "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Juventus%20FC%20-%20pictogram%20white%20%28Italy%2C%202017%29.svg",
@@ -77,7 +77,7 @@
       "stadium": "http://www.wikidata.org/entity/Q62149",
       "rank": "http://wikiba.se/ontology#PreferredRank",
       "coord": "Point(7.641247 45.109594)",
-      "capacity": "41689",
+      "capacity": "41700",
       "enwiki": "https://en.wikipedia.org/wiki/Juventus_FC",
       "website": "https://www.juventus.com",
       "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Juventus%20FC%20-%20pictogram%20white%20%28Italy%2C%202017%29.svg",
@@ -89,7 +89,7 @@
       "stadium": "http://www.wikidata.org/entity/Q62149",
       "rank": "http://wikiba.se/ontology#PreferredRank",
       "coord": "Point(7.641247 45.109594)",
-      "capacity": "41689",
+      "capacity": "41700",
       "enwiki": "https://en.wikipedia.org/wiki/Juventus_FC",
       "website": "https://www.juventus.com",
       "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Juventus%20FC%20-%20logo%20black%20%28Italy%2C%202020%29.svg",
@@ -101,7 +101,7 @@
       "stadium": "http://www.wikidata.org/entity/Q62149",
       "rank": "http://wikiba.se/ontology#PreferredRank",
       "coord": "Point(7.641247 45.109594)",
-      "capacity": "41689",
+      "capacity": "41700",
       "enwiki": "https://en.wikipedia.org/wiki/Juventus_FC",
       "website": "https://www.juventus.com",
       "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Juventus%20FC%20-%20logo%20black%20%28Italy%2C%202020%29.svg",

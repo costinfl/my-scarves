@@ -1,11 +1,7 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q326859 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q326859 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T07:32:07.051Z",
+  "fetchedAt": "2026-12-06T23:22:45.811Z",
   "rows": [
-    {
-      "article": "https://en.wikipedia.org/wiki/Azerbaijan_Premier_League",
-      "kind": "league"
-    },
     {
       "article": "https://en.wikipedia.org/wiki/1993%E2%80%9394_Azerbaijan_Top_League",
       "kind": "season"
@@ -113,6 +109,10 @@
     {
       "article": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Azerbaijan_Premier_League",
       "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/Azerbaijan_Premier_League",
+      "kind": "league"
     },
     {
       "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Azerbaijan_Premier_League",

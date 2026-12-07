@@ -1,11 +1,7 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q209967 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q209967 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T07:30:23.270Z",
+  "fetchedAt": "2026-12-06T23:24:17.645Z",
   "rows": [
-    {
-      "article": "https://en.wikipedia.org/wiki/First_Football_League_(Croatia)",
-      "kind": "league"
-    },
     {
       "article": "https://en.wikipedia.org/wiki/1993%E2%80%9394_Croatian_Second_Football_League",
       "kind": "season"
@@ -61,6 +57,10 @@
     {
       "article": "https://en.wikipedia.org/wiki/1992%E2%80%9393_Croatian_Second_Football_League",
       "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/First_Football_League_(Croatia)",
+      "kind": "league"
     },
     {
       "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_First_Football_League_(Croatia)",

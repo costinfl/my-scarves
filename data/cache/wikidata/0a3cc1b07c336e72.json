@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q239738 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q239738 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T09:31:29.612Z",
+  "fetchedAt": "2026-12-06T23:25:43.062Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Meistriliiga",
@@ -119,6 +119,66 @@
       "kind": "season"
     },
     {
+      "article": "https://en.wikipedia.org/wiki/2005_Meistriliiga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1999_Meistriliiga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2001_Meistriliiga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1948_Estonian_SSR_Football_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1993%E2%80%9394_Meistriliiga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2012_Meistriliiga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2009_Meistriliiga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2013_Meistriliiga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2021_Meistriliiga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2022_Meistriliiga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2023_Meistriliiga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2024_Meistriliiga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2025_Meistriliiga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2020_Meistriliiga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2026_Meistriliiga",
+      "kind": "season"
+    },
+    {
       "article": "https://en.wikipedia.org/wiki/1992_Meistriliiga",
       "kind": "season"
     },
@@ -151,35 +211,59 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2005_Meistriliiga",
+      "article": "https://en.wikipedia.org/wiki/2017_Esiliiga_B",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1999_Meistriliiga",
+      "article": "https://en.wikipedia.org/wiki/2018_Meistriliiga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2001_Meistriliiga",
+      "article": "https://en.wikipedia.org/wiki/2019_Meistriliiga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1948_Estonian_SSR_Football_Championship",
+      "article": "https://en.wikipedia.org/wiki/2014_Meistriliiga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1993%E2%80%9394_Meistriliiga",
+      "article": "https://en.wikipedia.org/wiki/2015_Meistriliiga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2012_Meistriliiga",
+      "article": "https://en.wikipedia.org/wiki/2016_Meistriliiga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2009_Meistriliiga",
+      "article": "https://en.wikipedia.org/wiki/2017_Meistriliiga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2013_Meistriliiga",
+      "article": "https://en.wikipedia.org/wiki/1937%E2%80%9338_Estonian_Football_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1938%E2%80%9339_Estonian_Football_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1939%E2%80%9340_Estonian_Football_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1942_Estonian_Football_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1943_Estonian_Football_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1941_Estonian_Football_Championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1944_Estonian_Football_Championship",
       "kind": "season"
     },
     {
@@ -348,90 +432,6 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1990_Estonian_SSR_Football_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2021_Meistriliiga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2022_Meistriliiga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2023_Meistriliiga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2024_Meistriliiga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2025_Meistriliiga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2020_Meistriliiga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2026_Meistriliiga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2014_Meistriliiga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2015_Meistriliiga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2016_Meistriliiga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2017_Meistriliiga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1937%E2%80%9338_Estonian_Football_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1938%E2%80%9339_Estonian_Football_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1939%E2%80%9340_Estonian_Football_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1942_Estonian_Football_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1943_Estonian_Football_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1941_Estonian_Football_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1944_Estonian_Football_Championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2017_Esiliiga_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2018_Meistriliiga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2019_Meistriliiga",
       "kind": "season"
     }
   ]

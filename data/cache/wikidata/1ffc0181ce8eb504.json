@@ -1,0 +1,125 @@
+{
+  "query": "SELECT ?club ?clubLabel ?website ?logo ?stadium ?stadiumLabel ?rank ?coord ?capacity ?parent ?enwiki WHERE {\n  VALUES ?club { wd:Q2268833 wd:Q101625593 wd:Q1065328 wd:Q1423718 wd:Q18001655 wd:Q216032 wd:Q18232 wd:Q2456491 wd:Q2313985 wd:Q95183770 wd:Q2308515 wd:Q1347229 wd:Q114056326 wd:Q925973 wd:Q650917 }\n  ?club wdt:P31/wdt:P279* wd:Q476028 .\n  OPTIONAL { ?club wdt:P831 ?parent }\n  OPTIONAL { ?enwiki schema:about ?club ; schema:isPartOf <https://en.wikipedia.org/> }\n  FILTER NOT EXISTS { ?club wdt:P576 ?dissolved }\n  OPTIONAL { ?club wdt:P856 ?website }\n  OPTIONAL { ?club wdt:P154 ?logo }\n  OPTIONAL {\n    ?club p:P115 ?venue .\n    ?venue ps:P115 ?stadium ; wikibase:rank ?rank .\n    FILTER(?rank != wikibase:DeprecatedRank)\n    FILTER NOT EXISTS { ?venue pq:P582 ?venueEnd }\n    OPTIONAL { ?stadium wdt:P625 ?coord }\n    OPTIONAL { ?stadium wdt:P1083 ?capacity }\n  }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en,mul,ro,es,fr,de,it,pt\". }\n}",
+  "fetchedAt": "2026-12-06T23:23:37.374Z",
+  "rows": [
+    {
+      "club": "http://www.wikidata.org/entity/Q216032",
+      "stadium": "http://www.wikidata.org/entity/Q925654",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(5.533333 51.005)",
+      "capacity": "25000",
+      "enwiki": "https://en.wikipedia.org/wiki/KRC_Genk",
+      "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/KRC%20Genk%20Logo%202016.svg",
+      "website": "https://www.krcgenk.be/",
+      "clubLabel": "K.R.C. Genk",
+      "stadiumLabel": "Cegeka Arena"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q650917",
+      "stadium": "http://www.wikidata.org/entity/Q3495908",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(5.53059 49.5625)",
+      "capacity": "4000",
+      "enwiki": "https://en.wikipedia.org/wiki/Royal_Excelsior_Virton",
+      "website": "https://revirton.be/",
+      "clubLabel": "R.E. Virton",
+      "stadiumLabel": "Stade Yvan Georges"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q1065328",
+      "stadium": "http://www.wikidata.org/entity/Q2744854",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(4.070833 50.883889)",
+      "capacity": "12000",
+      "enwiki": "https://en.wikipedia.org/wiki/FCV_Dender_EH",
+      "website": "https://fcvdendereh.be/",
+      "clubLabel": "F.C. Verbroedering Dender Eendracht Hekelgem",
+      "stadiumLabel": "Florent Beeckmanstadion"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q1423718",
+      "stadium": "http://www.wikidata.org/entity/Q469079",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(6.045833 50.626389)",
+      "capacity": "8000",
+      "enwiki": "https://en.wikipedia.org/wiki/KAS_Eupen",
+      "website": "http://as-eupen.be/",
+      "clubLabel": "K.A.S. Eupen",
+      "stadiumLabel": "Kehrweg Stadion"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q2268833",
+      "stadium": "http://www.wikidata.org/entity/Q1057087",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(4.382222 51.185)",
+      "capacity": "12771",
+      "enwiki": "https://en.wikipedia.org/wiki/K_Beerschot_VA",
+      "website": "http://www.beerschotwilrijk.be",
+      "clubLabel": "K Beerschot VA",
+      "stadiumLabel": "Olympisch Stadion Antwerp"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q2313985",
+      "stadium": "http://www.wikidata.org/entity/Q1610381",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(4.573611 51.144167)",
+      "capacity": "14538",
+      "enwiki": "https://en.wikipedia.org/wiki/Lierse_SK_(2018)",
+      "website": "https://www.lierse.com/",
+      "clubLabel": "Lierse Kempenzonen",
+      "stadiumLabel": "Herman Vanderpoortenstadion"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q18232",
+      "stadium": "http://www.wikidata.org/entity/Q1711746",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(3.766111 51.031389)",
+      "capacity": "12919",
+      "enwiki": "https://en.wikipedia.org/wiki/KAA_Gent",
+      "website": "http://www.kaagent.be/",
+      "clubLabel": "KAA Gent",
+      "stadiumLabel": "Jules Ottenstadion"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q925973",
+      "enwiki": "https://en.wikipedia.org/wiki/RFC_Seraing_(1922)",
+      "website": "https://www.rfc-seraing.be",
+      "clubLabel": "RFC Seraing"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q1347229",
+      "enwiki": "https://en.wikipedia.org/wiki/RFC_Li%C3%A8ge",
+      "website": "https://fcliege.be/",
+      "clubLabel": "R.F.C. de Liège"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q2308515",
+      "enwiki": "https://en.wikipedia.org/wiki/Patro_Eisden_Maasmechelen",
+      "website": "https://patroeisden.com/",
+      "clubLabel": "K. Patro Eisden Maasmechelen"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q2456491",
+      "enwiki": "https://en.wikipedia.org/wiki/Sporting_Hasselt",
+      "website": "https://www.sportinghasselt.be/",
+      "clubLabel": "Sporting Hasselt"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q95183770",
+      "enwiki": "https://en.wikipedia.org/wiki/KSC_Lokeren_(2025)",
+      "clubLabel": "K.S.C. Lokeren-Temse"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q101625593",
+      "enwiki": "https://en.wikipedia.org/wiki/Club_NXT",
+      "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Isabel%20van%20den%20Berg%20-%20Ter%20Specke%20Bokaal%202024%20in%20Lisse%2C%20Nederland.jpg",
+      "clubLabel": "Club NXT"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q114056326",
+      "enwiki": "https://en.wikipedia.org/wiki/RSCA_Futures",
+      "website": "https://www.rsca.be/fr/teams/futures",
+      "clubLabel": "RSCA Futures"
+    }
+  ]
+}

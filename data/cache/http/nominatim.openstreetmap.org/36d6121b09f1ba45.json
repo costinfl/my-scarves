@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=43.133333&lon=25.700000&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":60159319,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":280485816,\"lat\":\"43.1313326\",\"lon\":\"25.6976876\",\"category\":\"highway\",\"type\":\"tertiary\",\"place_rank\":26,\"importance\":0.05339787518120085,\"addresstype\":\"tertiary\",\"name\":\"Иван Момчилов\",\"display_name\":\"Иван Момчилов, кв. Калтинец, Горна Оряховица, Велико Търново, 5100, България\",\"address\":{\"road\":\"Иван Момчилов\",\"suburb\":\"кв. Калтинец\",\"town\":\"Горна Оряховица\",\"state_district\":\"Горна Оряховица\",\"state\":\"Велико Търново\",\"ISO3166-2-lvl4\":\"BG-04\",\"postcode\":\"5100\",\"country\":\"България\",\"country_code\":\"bg\"},\"boundingbox\":[\"43.1275359\",\"43.1362992\",\"25.6934300\",\"25.7008197\"]}",
+  "fetchedAt": "2026-12-06T23:29:32.272Z"
+}

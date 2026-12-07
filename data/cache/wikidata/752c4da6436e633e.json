@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q325597 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q325597 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T09:33:27.885Z",
+  "fetchedAt": "2026-12-06T23:54:29.944Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Montenegrin_Second_League",

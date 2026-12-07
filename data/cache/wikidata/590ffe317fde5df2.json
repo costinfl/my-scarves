@@ -1,0 +1,194 @@
+{
+  "query": "SELECT ?club ?clubLabel ?website ?logo ?stadium ?stadiumLabel ?rank ?coord ?capacity ?parent ?enwiki WHERE {\n  VALUES ?club { wd:Q374254 wd:Q21181106 wd:Q12289607 wd:Q762017 wd:Q16837310 wd:Q119729112 wd:Q5765870 wd:Q2591893 wd:Q20718281 wd:Q1520817 wd:Q1462564 wd:Q1137240 wd:Q2096853 wd:Q2034147 wd:Q2258322 wd:Q526794 wd:Q1325004 wd:Q2965871 }\n  ?club wdt:P31/wdt:P279* wd:Q476028 .\n  OPTIONAL { ?club wdt:P831 ?parent }\n  OPTIONAL { ?enwiki schema:about ?club ; schema:isPartOf <https://en.wikipedia.org/> }\n  FILTER NOT EXISTS { ?club wdt:P576 ?dissolved }\n  OPTIONAL { ?club wdt:P856 ?website }\n  OPTIONAL { ?club wdt:P154 ?logo }\n  OPTIONAL {\n    ?club p:P115 ?venue .\n    ?venue ps:P115 ?stadium ; wikibase:rank ?rank .\n    FILTER(?rank != wikibase:DeprecatedRank)\n    FILTER NOT EXISTS { ?venue pq:P582 ?venueEnd }\n    OPTIONAL { ?stadium wdt:P625 ?coord }\n    OPTIONAL { ?stadium wdt:P1083 ?capacity }\n  }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en,mul,ro,es,fr,de,it,pt\". }\n}",
+  "fetchedAt": "2026-12-06T23:24:10.237Z",
+  "rows": [
+    {
+      "club": "http://www.wikidata.org/entity/Q119729112",
+      "enwiki": "https://en.wikipedia.org/wiki/FC_Fratria",
+      "clubLabel": "FC Fratria"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q374254",
+      "enwiki": "https://en.wikipedia.org/wiki/PFC_Beroe_Stara_Zagora",
+      "clubLabel": "PFC Beroe Stara Zagora",
+      "stadium": "http://www.wikidata.org/entity/Q303387",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(25.615278 42.432778)",
+      "capacity": "12128",
+      "website": "https://beroeclub.com",
+      "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/BeroeLogo.png",
+      "stadiumLabel": "Beroe Stadium"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q526794",
+      "enwiki": "https://en.wikipedia.org/wiki/FC_Sportist_Svoge",
+      "clubLabel": "FC Sportist Svoge",
+      "stadium": "http://www.wikidata.org/entity/Q3658742",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(23.35 42.962222)",
+      "capacity": "3500",
+      "website": "http://sportist-svoge.net/",
+      "stadiumLabel": "Chavdar Tsvetkov Stadium"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q762017",
+      "enwiki": "https://en.wikipedia.org/wiki/FC_Dobrudzha_Dobrich",
+      "clubLabel": "PFC Dobrudzha Dobrich",
+      "stadium": "http://www.wikidata.org/entity/Q5309428",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(27.826806 43.556028)",
+      "capacity": "12500",
+      "stadiumLabel": "Druzhba Stadium"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q762017",
+      "enwiki": "https://en.wikipedia.org/wiki/FC_Dobrudzha_Dobrich",
+      "clubLabel": "PFC Dobrudzha Dobrich",
+      "stadium": "http://www.wikidata.org/entity/Q27795907",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "stadiumLabel": "Druzhba Stadium"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q1137240",
+      "enwiki": "https://en.wikipedia.org/wiki/OFC_Nesebar",
+      "clubLabel": "PFC Nesebar",
+      "stadium": "http://www.wikidata.org/entity/Q6997232",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(27.705 42.666806)",
+      "capacity": "7000",
+      "website": "https://ofcnesebar.com",
+      "stadiumLabel": "Nesebar Stadium"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q1325004",
+      "enwiki": "https://en.wikipedia.org/wiki/OFK_Vihren_Sandanski",
+      "clubLabel": "FC Vihren Sandanski",
+      "stadium": "http://www.wikidata.org/entity/Q7415985",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(23.28361111 41.57361111)",
+      "website": "https://ofkvihren.com",
+      "stadiumLabel": "Sandanski Stadium"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q1462564",
+      "enwiki": "https://en.wikipedia.org/wiki/PFC_Montana",
+      "clubLabel": "PFC Montana",
+      "stadium": "http://www.wikidata.org/entity/Q3622944",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(23.225278 43.398611)",
+      "capacity": "8000",
+      "website": "https://pfcmontana.bg/",
+      "stadiumLabel": "Ogosta Stadium"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q1520817",
+      "enwiki": "https://en.wikipedia.org/wiki/FC_Marek_Dupnitsa",
+      "clubLabel": "PFC Marek Dupnitsa",
+      "stadium": "http://www.wikidata.org/entity/Q3623304",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(23.135556 42.275556)",
+      "capacity": "16050",
+      "website": "https://marek1915.com",
+      "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Marekold3.png",
+      "stadiumLabel": "Bonchuk Stadium"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q2034147",
+      "enwiki": "https://en.wikipedia.org/wiki/FC_Rilski_Sportist_Samokov",
+      "clubLabel": "PFC Rilski Sportist Samokov",
+      "stadium": "http://www.wikidata.org/entity/Q4356844",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(23.55916667 42.32222222)",
+      "website": "https://pfcrilskisportist.com",
+      "stadiumLabel": "Iskar Stadium"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q2096853",
+      "enwiki": "https://en.wikipedia.org/wiki/OFC_Pirin_Blagoevgrad",
+      "clubLabel": "FC Pirin Blagoevgrad",
+      "stadium": "http://www.wikidata.org/entity/Q3625090",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(23.1 42.026389)",
+      "capacity": "7500",
+      "website": "https://fcpirin.com/",
+      "stadiumLabel": "Hristo Botev Stadium"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q2591893",
+      "enwiki": "https://en.wikipedia.org/wiki/FC_Lokomotiv_Gorna_Oryahovitsa",
+      "clubLabel": "FC Lokomotiv Gorna Oryahovitsa",
+      "stadium": "http://www.wikidata.org/entity/Q15242633",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(25.7 43.13333333)",
+      "capacity": "12000",
+      "website": "http://lokomotivgo.com/",
+      "stadiumLabel": "Lokomotiv Stadium (Gorna Oryahovitsa)"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q2965871",
+      "enwiki": "https://en.wikipedia.org/wiki/FC_Yantra_Gabrovo",
+      "clubLabel": "FC Yantra",
+      "stadium": "http://www.wikidata.org/entity/Q4355477",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(25.319722 42.86)",
+      "capacity": "14000",
+      "website": "http://fcyantragabrovo.com/gabrovo/",
+      "logo": "http://commons.wikimedia.org/wiki/Special:FilePath/Logo%20Yantra.png",
+      "stadiumLabel": "Hristo Botev Stadium"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q5765870",
+      "enwiki": "https://en.wikipedia.org/wiki/FC_Hebar_Pazardzhik",
+      "clubLabel": "FC Hebar 1918",
+      "stadium": "http://www.wikidata.org/entity/Q4355474",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(24.3225 42.21083333)",
+      "website": "http://hebarfc.com/pattern_la1=",
+      "stadiumLabel": "Georgi Benkovski Stadium"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q12289607",
+      "enwiki": "https://en.wikipedia.org/wiki/PFC_CSKA_Sofia_II",
+      "clubLabel": "PFC CSKA Sofia II",
+      "stadium": "http://www.wikidata.org/entity/Q804933",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(23.339769 42.684258)",
+      "capacity": "22015",
+      "website": "http://www.cska.bg/",
+      "stadiumLabel": "Balgarska Armia Stadium"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q16837310",
+      "enwiki": "https://en.wikipedia.org/wiki/SFC_Etar_Veliko_Tarnovo",
+      "clubLabel": "OFC Etar Veliko Tarnovo",
+      "stadium": "http://www.wikidata.org/entity/Q3622953",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(25.620556 43.077222)",
+      "capacity": "25000",
+      "website": "http://etarvt.bg/",
+      "stadiumLabel": "Ivaylo Stadium"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q20718281",
+      "enwiki": "https://en.wikipedia.org/wiki/PFC_Ludogorets_Razgrad_II",
+      "clubLabel": "PFC Ludogorets Razgrad II",
+      "stadium": "http://www.wikidata.org/entity/Q3625171",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(26.5275 43.53361111)",
+      "capacity": "9000",
+      "website": "http://www.ludogorets.com/all_news.php",
+      "stadiumLabel": "Huvepharma Arena",
+      "parent": "http://www.wikidata.org/entity/Q1339086"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q21181106",
+      "enwiki": "https://en.wikipedia.org/wiki/FC_Chernomorets_1919_Burgas",
+      "clubLabel": "FC Chernomorets 1919 Burgas",
+      "stadium": "http://www.wikidata.org/entity/Q12299078",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(27.370555555 42.520555555)",
+      "website": "http://www.chernomoretz1919.com/",
+      "stadiumLabel": "Q12299078"
+    }
+  ]
+}

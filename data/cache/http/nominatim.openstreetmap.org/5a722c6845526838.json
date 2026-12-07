@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=41.911650&lon=45.480824&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":210929838,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":304526723,\"lat\":\"41.9116666\",\"lon\":\"45.4808847\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":0.26124069590558274,\"addresstype\":\"leisure\",\"name\":\"გივი ჩოხელის სტადიონი\",\"display_name\":\"გივი ჩოხელის სტადიონი, გიორგი ლეონიძის ქუჩა, თელავი, თელავის მუნიციპალიტეტი, კახეთი, 2200, საქართველო\",\"address\":{\"leisure\":\"გივი ჩოხელის სტადიონი\",\"road\":\"გიორგი ლეონიძის ქუჩა\",\"city\":\"თელავი\",\"county\":\"თელავის მუნიციპალიტეტი\",\"state\":\"კახეთი\",\"ISO3166-2-lvl4\":\"GE-KA\",\"postcode\":\"2200\",\"country\":\"საქართველო\",\"country_code\":\"ge\"},\"boundingbox\":[\"41.9111364\",\"41.9121968\",\"45.4803599\",\"45.4814095\"]}",
+  "fetchedAt": "2026-12-06T23:55:43.977Z"
+}

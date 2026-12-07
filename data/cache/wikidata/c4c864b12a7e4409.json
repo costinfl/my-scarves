@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?club ?clubLabel ?website ?logo ?stadium ?stadiumLabel ?rank ?coord ?capacity ?parent ?enwiki WHERE {\n  VALUES ?club { wd:Q11040351 wd:Q132159651 wd:Q846357 wd:Q218074 wd:Q908477 wd:Q723476 wd:Q43082535 wd:Q2450828 wd:Q723471 wd:Q260200 wd:Q750779 wd:Q18129467 }\n  ?club wdt:P31/wdt:P279* wd:Q476028 .\n  OPTIONAL { ?club wdt:P831 ?parent }\n  OPTIONAL { ?enwiki schema:about ?club ; schema:isPartOf <https://en.wikipedia.org/> }\n  FILTER NOT EXISTS { ?club wdt:P576 ?dissolved }\n  OPTIONAL { ?club wdt:P856 ?website }\n  OPTIONAL { ?club wdt:P154 ?logo }\n  OPTIONAL {\n    ?club p:P115 ?venue .\n    ?venue ps:P115 ?stadium ; wikibase:rank ?rank .\n    FILTER(?rank != wikibase:DeprecatedRank)\n    FILTER NOT EXISTS { ?venue pq:P582 ?venueEnd }\n    OPTIONAL { ?stadium wdt:P625 ?coord }\n    OPTIONAL { ?stadium wdt:P1083 ?capacity }\n  }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en,mul,ro,es,fr,de,it,pt\". }\n}",
-  "fetchedAt": "2026-10-15T07:32:08.628Z",
+  "fetchedAt": "2026-12-06T23:22:47.511Z",
   "rows": [
     {
       "club": "http://www.wikidata.org/entity/Q218074",
@@ -11,7 +11,7 @@
       "enwiki": "https://en.wikipedia.org/wiki/Neft%C3%A7i_PFK",
       "website": "https://neftchi.az/az",
       "clubLabel": "Neftchi Baku PFC",
-      "stadiumLabel": "Bakcell Arena"
+      "stadiumLabel": "Neftçi Arena"
     },
     {
       "club": "http://www.wikidata.org/entity/Q260200",
@@ -126,9 +126,10 @@
       "club": "http://www.wikidata.org/entity/Q11040351",
       "stadium": "http://www.wikidata.org/entity/Q15831231",
       "rank": "http://wikiba.se/ontology#NormalRank",
-      "coord": "Point(45.41222222 39.20888889)",
+      "coord": "Point(45.413363888 39.219247222)",
       "capacity": "12800",
       "enwiki": "https://en.wikipedia.org/wiki/Araz-Nax%C3%A7%C4%B1van_PFK",
+      "website": "https://anpfc.az/",
       "clubLabel": "Araz PFK",
       "stadiumLabel": "Nakhchivan City Stadium"
     },
@@ -158,7 +159,7 @@
       "club": "http://www.wikidata.org/entity/Q132159651",
       "enwiki": "https://en.wikipedia.org/wiki/%C4%B0mi%C5%9Fli_FK",
       "website": "https://imishli-pfk.com/",
-      "clubLabel": "Imishli"
+      "clubLabel": "İmişli FK"
     }
   ]
 }

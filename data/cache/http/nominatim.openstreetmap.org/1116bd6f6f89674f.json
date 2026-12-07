@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=51.144167&lon=4.573611&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":106762020,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":139235643,\"lat\":\"51.1442562\",\"lon\":\"4.5737707\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":6.0891889829816395e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Pannenhuisstraat, Bogerse Velden, Lier, Mechelen, Antwerpen, Vlaanderen, 2500, België / Belgique / Belgien\",\"address\":{\"road\":\"Pannenhuisstraat\",\"quarter\":\"Bogerse Velden\",\"city_district\":\"Lier\",\"town\":\"Lier\",\"county\":\"Mechelen\",\"state\":\"Antwerpen\",\"ISO3166-2-lvl6\":\"BE-VAN\",\"ISO3166-2-lvl4\":\"BE-VLG\",\"postcode\":\"2500\",\"country\":\"België / Belgique / Belgien\",\"country_code\":\"be\"},\"boundingbox\":[\"51.1437093\",\"51.1448031\",\"4.5730526\",\"4.5744888\"]}",
+  "fetchedAt": "2026-12-06T23:29:30.216Z"
+}

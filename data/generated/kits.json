@@ -4869,6 +4869,12 @@
     "socks": "#000088",
     "source": "https://en.wikipedia.org/wiki/FC_Dinamo_Batumi"
   },
+  "Q1347229": {
+    "body": "#FF0000",
+    "shorts": "#FFFFFF",
+    "socks": "#FFFFFF",
+    "source": "https://en.wikipedia.org/wiki/RFC_Li%C3%A8ge"
+  },
   "Q1349653": {
     "body": "#1437FF",
     "shorts": "#1437FF",
@@ -5228,6 +5234,12 @@
     "socks": "#328129",
     "source": "https://en.wikipedia.org/wiki/FC_KEK-u"
   },
+  "Q1520817": {
+    "body": "#FF0000",
+    "shorts": "#FF0000",
+    "socks": "#FF0000",
+    "source": "https://en.wikipedia.org/wiki/FC_Marek_Dupnitsa"
+  },
   "Q1526049": {
     "body": "#EF0000",
     "shorts": "#EF0000",
@@ -5570,6 +5582,12 @@
     "socks": "#000000",
     "source": "https://en.wikipedia.org/wiki/UE_Extremenya"
   },
+  "Q2034147": {
+    "body": "#14349B",
+    "shorts": "#14349B",
+    "socks": "#14349B",
+    "source": "https://en.wikipedia.org/wiki/FC_Rilski_Sportist_Samokov"
+  },
   "Q2036012": {
     "body": "#F60A0F",
     "shorts": "#F60A0F",
@@ -5720,6 +5738,18 @@
     "socks": "#FF0000",
     "source": "https://en.wikipedia.org/wiki/FC_Etropole"
   },
+  "Q2308515": {
+    "body": "#660099",
+    "shorts": "#660099",
+    "socks": "#660099",
+    "source": "https://en.wikipedia.org/wiki/Patro_Eisden_Maasmechelen"
+  },
+  "Q2313985": {
+    "body": "#FFEE00",
+    "shorts": "#FFEE00",
+    "socks": "#FFEE00",
+    "source": "https://en.wikipedia.org/wiki/Lierse_SK_(2018)"
+  },
   "Q2330244": {
     "body": "#FFFF00",
     "shorts": "#0B00DE",
@@ -5785,6 +5815,12 @@
     "shorts": "#000000",
     "socks": "#0000FF",
     "source": "https://en.wikipedia.org/wiki/Armagh_City_F.C."
+  },
+  "Q2456491": {
+    "body": "#022A46",
+    "shorts": "#022A46",
+    "socks": "#15452B",
+    "source": "https://en.wikipedia.org/wiki/Sporting_Hasselt"
   },
   "Q2464401": {
     "body": "#DD0000",
@@ -5899,6 +5935,12 @@
     "shorts": "#FFFFFF",
     "socks": "#0000FF",
     "source": "https://en.wikipedia.org/wiki/FC_Orsha"
+  },
+  "Q2591893": {
+    "body": "#FFFFFF",
+    "shorts": "#000000",
+    "socks": "#000000",
+    "source": "https://en.wikipedia.org/wiki/FC_Lokomotiv_Gorna_Oryahovitsa"
   },
   "Q2608062": {
     "body": "#FFEE00",
@@ -6091,6 +6133,12 @@
     "shorts": "#000080",
     "socks": "#000080",
     "source": "https://en.wikipedia.org/wiki/Cambrian_United_F.C."
+  },
+  "Q2965871": {
+    "body": "#008022",
+    "shorts": "#008022",
+    "socks": "#008022",
+    "source": "https://en.wikipedia.org/wiki/FC_Yantra_Gabrovo"
   },
   "Q2994166": {
     "body": "#0B4A9E",
@@ -7358,6 +7406,12 @@
     "socks": "#000000",
     "source": "https://en.wikipedia.org/wiki/RWDM_Brussels"
   },
+  "Q21181106": {
+    "body": "#000060",
+    "shorts": "#000060",
+    "socks": "#000060",
+    "source": "https://en.wikipedia.org/wiki/FC_Chernomorets_1919_Burgas"
+  },
   "Q21659260": {
     "body": "#00438A",
     "shorts": "#000000",
@@ -7734,6 +7788,12 @@
     "socks": "#FFFF00",
     "source": "https://en.wikipedia.org/wiki/CSF_Spartanii_Sportul"
   },
+  "Q95183770": {
+    "body": "#FFFFFF",
+    "shorts": "#000000",
+    "socks": "#FED801",
+    "source": "https://en.wikipedia.org/wiki/KSC_Lokeren_(2025)"
+  },
   "Q96397011": {
     "body": "#FF0000",
     "shorts": "#FF0000",
@@ -7830,6 +7890,12 @@
     "socks": "#122560",
     "source": "https://en.wikipedia.org/wiki/FC_Bihor_Oradea_(2022)"
   },
+  "Q114056326": {
+    "body": "#5C2195",
+    "shorts": "#5C2195",
+    "socks": "#5C2195",
+    "source": "https://en.wikipedia.org/wiki/RSCA_Futures"
+  },
   "Q115245702": {
     "body": "#09820B",
     "shorts": "#09820B",
@@ -7853,6 +7919,12 @@
     "shorts": "#0000FF",
     "socks": "#FFF200",
     "source": "https://en.wikipedia.org/wiki/FK_TransINVEST"
+  },
+  "Q119729112": {
+    "body": "#800000",
+    "shorts": "#800000",
+    "socks": "#800000",
+    "source": "https://en.wikipedia.org/wiki/FC_Fratria"
   },
   "Q120458868": {
     "body": "#0000FF",

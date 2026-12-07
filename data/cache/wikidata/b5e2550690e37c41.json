@@ -1,14 +1,14 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q326422 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q326422 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T07:32:18.710Z",
+  "fetchedAt": "2026-12-06T23:53:14.645Z",
   "rows": [
-    {
-      "article": "https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League",
-      "kind": "season"
-    },
     {
       "article": "https://en.wikipedia.org/wiki/Kazakhstan_Premier_League",
       "kind": "league"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League",
+      "kind": "season"
     },
     {
       "article": "https://en.wikipedia.org/wiki/2014_Kazakhstan_Premier_League",

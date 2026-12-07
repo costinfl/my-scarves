@@ -4,41 +4,41 @@ Counts are clubs with a current tier 1/2 membership. "Missing" columns count clu
 
 | Association | Clubs | Expected | No stadium | No coordinates | No logo | No website |
 |---|---:|---:|---:|---:|---:|---:|
-| ALB Albania | 22 | 34 | 2 (9%) | 2 (9%) | 22 (100%) | 12 (55%) |
+| ALB Albania | 22 | 34 | 1 (5%) | 1 (5%) | 22 (100%) | 12 (55%) |
 | AND Andorra | 18 | 23 | 7 (39%) | 9 (50%) | 18 (100%) | 9 (50%) |
-| ARM Armenia | 16 | 24 | 5 (31%) | 5 (31%) | 12 (75%) | 5 (31%) |
-| AUT Austria | 25 | 26 | 5 (20%) | 5 (20%) | 11 (44%) | 1 (4%) |
-| AZE Azerbaijan | 41 | 25 | 12 (29%) | 12 (29%) | 38 (93%) | 21 (51%) |
-| BLR Belarus | 34 | 34 | 12 (35%) | 12 (35%) | 31 (91%) | 13 (38%) |
-| BEL Belgium | 28 | 34 | 5 (18%) | 6 (21%) | 22 (79%) | 4 (14%) |
-| BIH Bosnia and Herzegovina | 43 | 40 | 22 (51%) | 22 (51%) | 41 (95%) | 17 (40%) |
-| BUL Bulgaria | 49 | 30 | 13 (27%) | 13 (27%) | 40 (82%) | 12 (24%) |
+| ARM Armenia | 16 | 24 | 1 (6%) | 1 (6%) | 12 (75%) | 5 (31%) |
+| AUT Austria | 25 | 26 | 4 (16%) | 4 (16%) | 11 (44%) | 1 (4%) |
+| AZE Azerbaijan | 41 | 25 | 11 (27%) | 11 (27%) | 38 (93%) | 20 (49%) |
+| BLR Belarus | 34 | 34 | 9 (26%) | 9 (26%) | 31 (91%) | 12 (35%) |
+| BEL Belgium | 30 | 34 | 3 (10%) | 3 (10%) | 25 (83%) | 2 (7%) |
+| BIH Bosnia and Herzegovina | 43 | 40 | 20 (47%) | 20 (47%) | 41 (95%) | 17 (40%) |
+| BUL Bulgaria | 30 | 30 | 0 (0%) | 0 (0%) | 21 (70%) | 2 (7%) |
 | CRO Croatia | 24 | 26 | 7 (29%) | 7 (29%) | 20 (83%) | 4 (17%) |
-| CYP Cyprus | 24 | 28 | 1 (4%) | 1 (4%) | 21 (88%) | 5 (21%) |
-| CZE Czechia | 30 | 32 | 4 (13%) | 4 (13%) | 17 (57%) | 0 (0%) |
-| DEN Denmark | 23 | 24 | 2 (9%) | 2 (9%) | 18 (78%) | 0 (0%) |
+| CYP Cyprus | 24 | 28 | 0 (0%) | 0 (0%) | 21 (88%) | 5 (21%) |
+| CZE Czechia | 30 | 32 | 3 (10%) | 3 (10%) | 17 (57%) | 0 (0%) |
+| DEN Denmark | 23 | 24 | 1 (4%) | 1 (4%) | 18 (78%) | 0 (0%) |
 | ENG England | 44 | 44 | 0 (0%) | 0 (0%) | 41 (93%) | 0 (0%) |
-| EST Estonia | 19 | 20 | 6 (32%) | 6 (32%) | 14 (74%) | 2 (11%) |
+| EST Estonia | 19 | 20 | 3 (16%) | 3 (16%) | 14 (74%) | 2 (11%) |
 | FRO Faroe Islands | 17 | 20 | 4 (24%) | 4 (24%) | 13 (76%) | 3 (18%) |
-| FIN Finland | 19 | 22 | 4 (21%) | 4 (21%) | 17 (89%) | 0 (0%) |
+| FIN Finland | 19 | 22 | 2 (11%) | 2 (11%) | 17 (89%) | 0 (0%) |
 | FRA France | 36 | 36 | 0 (0%) | 0 (0%) | 18 (50%) | 0 (0%) |
-| GEO Georgia | 33 | 20 | 17 (52%) | 17 (52%) | 30 (91%) | 16 (48%) |
+| GEO Georgia | 33 | 20 | 15 (45%) | 15 (45%) | 30 (91%) | 16 (48%) |
 | GER Germany | 36 | 38 | 0 (0%) | 0 (0%) | 6 (17%) | 0 (0%) |
 | GIB Gibraltar | 12 | 12 | 0 (0%) | 0 (0%) | 11 (92%) | 4 (33%) |
 | GRE Greece | 26 | 30 | 3 (12%) | 3 (12%) | 23 (88%) | 4 (15%) |
-| HUN Hungary | 49 | 44 | 19 (39%) | 20 (41%) | 37 (76%) | 17 (35%) |
-| ISL Iceland | 22 | 24 | 8 (36%) | 8 (36%) | 16 (73%) | 4 (18%) |
-| ISR Israel | 29 | 30 | 4 (14%) | 4 (14%) | 29 (100%) | 12 (41%) |
-| ITA Italy | 39 | 40 | 1 (3%) | 1 (3%) | 20 (51%) | 0 (0%) |
-| KAZ Kazakhstan | 36 | 21 | 16 (44%) | 16 (44%) | 34 (94%) | 14 (39%) |
-| KOS Kosovo | 27 | 28 | 15 (56%) | 15 (56%) | 25 (93%) | 16 (59%) |
-| LVA Latvia | 28 | 18 | 18 (64%) | 18 (64%) | 26 (93%) | 10 (36%) |
+| HUN Hungary | 49 | 44 | 16 (33%) | 18 (37%) | 37 (76%) | 17 (35%) |
+| ISL Iceland | 22 | 24 | 3 (14%) | 3 (14%) | 16 (73%) | 4 (18%) |
+| ISR Israel | 29 | 30 | 3 (10%) | 3 (10%) | 29 (100%) | 12 (41%) |
+| ITA Italy | 39 | 40 | 0 (0%) | 0 (0%) | 20 (51%) | 0 (0%) |
+| KAZ Kazakhstan | 37 | 21 | 14 (38%) | 14 (38%) | 35 (95%) | 14 (38%) |
+| KOS Kosovo | 27 | 28 | 14 (52%) | 14 (52%) | 25 (93%) | 16 (59%) |
+| LVA Latvia | 28 | 18 | 15 (54%) | 15 (54%) | 26 (93%) | 10 (36%) |
 | LIE Liechtenstein | 0 | ? | - | - | - | - |
-| LTU Lithuania | 23 | 21 | 11 (48%) | 11 (48%) | 21 (91%) | 10 (43%) |
+| LTU Lithuania | 23 | 21 | 7 (30%) | 7 (30%) | 21 (91%) | 10 (43%) |
 | LUX Luxembourg | 27 | 30 | 9 (33%) | 9 (33%) | 22 (81%) | 0 (0%) |
-| MLT Malta | 28 | 26 | 7 (25%) | 7 (25%) | 27 (96%) | 9 (32%) |
-| MDA Moldova | 15 | 12 | 7 (47%) | 7 (47%) | 14 (93%) | 9 (60%) |
-| MNE Montenegro | 25 | 22 | 3 (12%) | 3 (12%) | 25 (100%) | 17 (68%) |
+| MLT Malta | 28 | 26 | 6 (21%) | 6 (21%) | 27 (96%) | 9 (32%) |
+| MDA Moldova | 16 | 12 | 5 (31%) | 5 (31%) | 15 (94%) | 10 (63%) |
+| MNE Montenegro | 24 | 22 | 2 (8%) | 2 (8%) | 24 (100%) | 16 (67%) |
 | NED Netherlands | 37 | 38 | 0 (0%) | 0 (0%) | 24 (65%) | 0 (0%) |
 | MKD North Macedonia | 22 | 20 | 5 (23%) | 5 (23%) | 19 (86%) | 10 (45%) |
 | NIR Northern Ireland | 28 | 41 | 11 (39%) | 11 (39%) | 28 (100%) | 3 (11%) |
@@ -68,41 +68,41 @@ Counts of clubs that have the field. Logo: UEFA badge / Commons file. Colours: W
 
 | Association | Clubs | Logo | Colours | Blurb | Stadium address | Fan shop candidate |
 |---|---:|---:|---:|---:|---:|---:|
-| ALB Albania | 22 | 13 / 0 | 12 / 10 | 22 (100%) | 20 (91%) | 2 (9%) |
+| ALB Albania | 22 | 13 / 0 | 12 / 10 | 22 (100%) | 21 (95%) | 2 (9%) |
 | AND Andorra | 18 | 9 / 0 | 4 / 8 | 18 (100%) | 9 (50%) | 0 (0%) |
-| ARM Armenia | 16 | 10 / 4 | 5 / 4 | 15 (94%) | 11 (69%) | 2 (13%) |
-| AUT Austria | 25 | 14 / 14 | 16 / 8 | 25 (100%) | 20 (80%) | 18 (72%) |
-| AZE Azerbaijan | 41 | 11 / 3 | 11 / 19 | 39 (95%) | 29 (71%) | 2 (5%) |
-| BLR Belarus | 34 | 16 / 3 | 1 / 24 | 31 (91%) | 22 (65%) | 4 (12%) |
-| BEL Belgium | 28 | 14 / 6 | 18 / 8 | 27 (96%) | 22 (79%) | 19 (68%) |
-| BIH Bosnia and Herzegovina | 43 | 12 / 2 | 10 / 32 | 43 (100%) | 21 (49%) | 6 (14%) |
-| BUL Bulgaria | 49 | 13 / 9 | 11 / 35 | 48 (98%) | 36 (73%) | 7 (14%) |
+| ARM Armenia | 16 | 10 / 4 | 5 / 4 | 16 (100%) | 15 (94%) | 2 (13%) |
+| AUT Austria | 25 | 14 / 14 | 16 / 8 | 25 (100%) | 21 (84%) | 19 (76%) |
+| AZE Azerbaijan | 41 | 11 / 3 | 11 / 19 | 39 (95%) | 30 (73%) | 2 (5%) |
+| BLR Belarus | 34 | 16 / 3 | 1 / 24 | 31 (91%) | 25 (74%) | 4 (12%) |
+| BEL Belgium | 30 | 12 / 5 | 17 / 12 | 30 (100%) | 27 (90%) | 22 (73%) |
+| BIH Bosnia and Herzegovina | 43 | 12 / 2 | 10 / 32 | 43 (100%) | 23 (53%) | 6 (14%) |
+| BUL Bulgaria | 30 | 12 / 9 | 12 / 18 | 30 (100%) | 30 (100%) | 7 (23%) |
 | CRO Croatia | 24 | 11 / 4 | 0 / 19 | 24 (100%) | 17 (71%) | 6 (25%) |
-| CYP Cyprus | 24 | 13 / 3 | 24 / 0 | 24 (100%) | 23 (96%) | 8 (33%) |
-| CZE Czechia | 30 | 15 / 12 | 4 / 21 | 30 (100%) | 26 (87%) | 24 (80%) |
-| DEN Denmark | 23 | 17 / 5 | 5 / 15 | 23 (100%) | 21 (91%) | 14 (61%) |
+| CYP Cyprus | 24 | 13 / 3 | 24 / 0 | 24 (100%) | 24 (100%) | 8 (33%) |
+| CZE Czechia | 30 | 15 / 12 | 4 / 21 | 30 (100%) | 27 (90%) | 24 (80%) |
+| DEN Denmark | 23 | 17 / 5 | 6 / 14 | 23 (100%) | 22 (96%) | 15 (65%) |
 | ENG England | 44 | 35 / 3 | 43 / 1 | 44 (100%) | 44 (100%) | 21 (48%) |
-| EST Estonia | 19 | 7 / 5 | 4 / 15 | 19 (100%) | 13 (68%) | 0 (0%) |
+| EST Estonia | 19 | 7 / 5 | 4 / 15 | 19 (100%) | 16 (84%) | 0 (0%) |
 | FRO Faroe Islands | 17 | 10 / 4 | 0 / 16 | 17 (100%) | 13 (76%) | 2 (12%) |
-| FIN Finland | 19 | 10 / 2 | 9 / 9 | 19 (100%) | 15 (79%) | 8 (42%) |
-| FRA France | 36 | 27 / 16 | 17 / 11 | 36 (100%) | 36 (100%) | 28 (78%) |
-| GEO Georgia | 33 | 11 / 3 | 0 / 20 | 33 (100%) | 16 (48%) | 2 (6%) |
+| FIN Finland | 19 | 10 / 2 | 9 / 9 | 19 (100%) | 17 (89%) | 8 (42%) |
+| FRA France | 36 | 28 / 16 | 17 / 11 | 36 (100%) | 36 (100%) | 28 (78%) |
+| GEO Georgia | 33 | 11 / 3 | 0 / 20 | 33 (100%) | 18 (55%) | 2 (6%) |
 | GER Germany | 36 | 26 / 30 | 15 / 17 | 36 (100%) | 36 (100%) | 18 (50%) |
 | GIB Gibraltar | 12 | 7 / 1 | 0 / 10 | 12 (100%) | 12 (100%) | 2 (17%) |
-| GRE Greece | 26 | 12 / 3 | 26 / 0 | 26 (100%) | 23 (88%) | 8 (31%) |
-| HUN Hungary | 49 | 18 / 12 | 2 / 40 | 47 (96%) | 29 (59%) | 10 (20%) |
-| ISL Iceland | 22 | 15 / 6 | 1 / 18 | 21 (95%) | 14 (64%) | 5 (23%) |
-| ISR Israel | 29 | 14 / 0 | 0 / 26 | 29 (100%) | 25 (86%) | 7 (24%) |
-| ITA Italy | 39 | 21 / 19 | 26 / 8 | 39 (100%) | 38 (97%) | 33 (85%) |
-| KAZ Kazakhstan | 36 | 14 / 2 | 1 / 17 | 36 (100%) | 20 (56%) | 0 (0%) |
-| KOS Kosovo | 27 | 9 / 2 | 1 / 19 | 24 (89%) | 12 (44%) | 0 (0%) |
-| LVA Latvia | 28 | 7 / 2 | 0 / 15 | 26 (93%) | 10 (36%) | 1 (4%) |
+| GRE Greece | 26 | 13 / 3 | 26 / 0 | 26 (100%) | 23 (88%) | 8 (31%) |
+| HUN Hungary | 49 | 18 / 12 | 2 / 40 | 47 (96%) | 31 (63%) | 10 (20%) |
+| ISL Iceland | 22 | 15 / 6 | 1 / 18 | 21 (95%) | 19 (86%) | 5 (23%) |
+| ISR Israel | 29 | 14 / 0 | 0 / 26 | 29 (100%) | 26 (90%) | 7 (24%) |
+| ITA Italy | 39 | 21 / 19 | 26 / 8 | 39 (100%) | 39 (100%) | 33 (85%) |
+| KAZ Kazakhstan | 37 | 14 / 2 | 1 / 18 | 37 (100%) | 23 (62%) | 0 (0%) |
+| KOS Kosovo | 27 | 9 / 2 | 1 / 19 | 24 (89%) | 13 (48%) | 0 (0%) |
+| LVA Latvia | 28 | 7 / 2 | 0 / 15 | 26 (93%) | 13 (46%) | 1 (4%) |
 | LIE Liechtenstein | 0 | 0 / 0 | 0 / 0 | - | - | - |
-| LTU Lithuania | 23 | 9 / 2 | 3 / 17 | 23 (100%) | 12 (52%) | 3 (13%) |
+| LTU Lithuania | 23 | 9 / 2 | 3 / 17 | 23 (100%) | 16 (70%) | 3 (13%) |
 | LUX Luxembourg | 27 | 13 / 5 | 0 / 21 | 27 (100%) | 18 (67%) | 6 (22%) |
-| MLT Malta | 28 | 17 / 1 | 2 / 23 | 28 (100%) | 21 (75%) | 2 (7%) |
-| MDA Moldova | 15 | 5 / 1 | 1 / 10 | 14 (93%) | 8 (53%) | 0 (0%) |
-| MNE Montenegro | 25 | 12 / 0 | 0 / 20 | 25 (100%) | 22 (88%) | 0 (0%) |
+| MLT Malta | 28 | 17 / 1 | 2 / 23 | 28 (100%) | 22 (79%) | 2 (7%) |
+| MDA Moldova | 16 | 5 / 1 | 1 / 10 | 16 (100%) | 11 (69%) | 0 (0%) |
+| MNE Montenegro | 24 | 12 / 0 | 0 / 20 | 24 (100%) | 22 (92%) | 0 (0%) |
 | NED Netherlands | 37 | 22 / 13 | 3 / 27 | 37 (100%) | 37 (100%) | 31 (84%) |
 | MKD North Macedonia | 22 | 12 / 3 | 0 / 18 | 22 (100%) | 17 (77%) | 2 (9%) |
 | NIR Northern Ireland | 28 | 11 / 0 | 9 / 17 | 28 (100%) | 17 (61%) | 12 (43%) |
@@ -134,7 +134,7 @@ Membership source: "season" = the season's participant list on Wikidata (exact);
 | ALB Albanian First Division (Q116909) | 2 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Kategoria_e_Par%C3%AB) | 12 | 20 | -8 |
 | AND Primera Divisió (Q257282) | 1 | ok | open | 11 | 12 | -1 |
 | AND Segona Divisió (Q541065) | 2 | ok | open | 7 | 11 | -4 |
-| ARM Armenian Premier League (Q237181) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Armenian_Premier_League) | 11 | 8 | +3 |
+| ARM Armenian Premier League (Q237181) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Armenian_Premier_League) | 12 | 8 | +4 |
 | ARM Armenian First League (Q2299810) | 2 | ok | open | 5 | 16 | -11 |
 | AUT Bundesliga (Q219592) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Austrian_Football_Bundesliga) | 12 | 10 | +2 |
 | AUT Austrian Football Second League (Q650236) | 2 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Austrian_Football_Second_League) | 16 | 16 | 0 |
@@ -143,12 +143,12 @@ Membership source: "season" = the season's participant list on Wikidata (exact);
 | BLR Belarusian Premier League (Q244464) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026_Belarusian_Premier_League) | 16 | 16 | 0 |
 | BLR Belarusian First League (Q27054) | 2 | ok | open | 18 | 18 | 0 |
 | BEL Belgian Pro League (Q216022) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Belgian_Pro_League) | 18 | 18 | 0 |
-| BEL Challenger Pro League (Q23925620) | 2 | ok | open | 11 | 16 | -5 |
+| BEL Challenger Pro League (Q23925620) | 2 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Challenger_Pro_League) | 14 | 16 | -2 |
 | BIH Premier League of Bosnia and Herzegovina (Q391006) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League_of_Bosnia_and_Herzegovina) | 10 | 10 | 0 |
-| BIH First League of the Federation of Bosnia and Herzegovina (Q1361966) | 2 | ok | [wikipedia](https://en.wikipedia.org/wiki/First_League_of_the_Federation_of_Bosnia_and_Herzegovina) | 16 | 16 | 0 |
+| BIH First League of the Federation of Bosnia and Herzegovina (Q1361966) | 2 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_First_League_of_the_Federation_of_Bosnia_and_Herzegovina) | 16 | 16 | 0 |
 | BIH First League of the Republika Srpska (Q1361974) | 2 | ok | open | 18 | 14 | +4 |
 | BUL First Professional Football League (Q12837728) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_First_Professional_Football_League_(Bulgaria)) | 14 | 14 | 0 |
-| BUL Bulgarian B Professional Football Group (Q797414) | 2 | ok | open | 35 | 16 | +19 |
+| BUL Bulgarian B Professional Football Group (Q797414) | 2 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Second_Professional_Football_League_(Bulgaria)) | 16 | 16 | 0 |
 | CRO Croatian Football League (Q162604) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Croatian_Football_League) | 10 | 10 | 0 |
 | CRO Prva nogometna liga (Q209967) | 2 | ok | open | 15 | 16 | -1 |
 | CYP Cypriot First Division (Q155965) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Cypriot_First_Division) | 14 | 12 | +2 |
@@ -169,8 +169,8 @@ Membership source: "season" = the season's participant list on Wikidata (exact);
 | FRA Ligue 2 (Q217374) | 2 | ok | season | 18 | 18 | 0 |
 | GEO Erovnuli Liga (Q219007) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026_Erovnuli_Liga) | 10 | 10 | 0 |
 | GEO Erovnuli Liga 2 (Q2270893) | 2 | ok | open | 23 | 10 | +13 |
-| GER Bundesliga (Q82595) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Bundesliga) | 18 | 20 | -2 |
-| GER 2. Bundesliga (Q152665) | 2 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_2._Bundesliga) | 18 | 18 | 0 |
+| GER Bundesliga (Q82595) | 1 | ok | season | 18 | 20 | -2 |
+| GER 2. Bundesliga (Q152665) | 2 | failed: The operation was aborted due to timeout | open | 18 | 18 | 0 |
 | GIB Gibraltar National League (Q1522963) | 1 | ok | open | 12 | 12 | 0 |
 | GRE Super League Greece (Q235114) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Super_League_Greece) | 14 | 14 | 0 |
 | GRE Super League Greece 2 (Q63980269) | 2 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Super_League_Greece_2) | 13 | 16 | -3 |
@@ -182,7 +182,7 @@ Membership source: "season" = the season's participant list on Wikidata (exact);
 | ISR Liga Leumit (Q1824581) | 2 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Liga_Leumit) | 15 | 16 | -1 |
 | ITA Serie A (Q15804) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A) | 20 | 20 | 0 |
 | ITA Serie B (Q194052) | 2 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_B) | 19 | 20 | -1 |
-| KAZ Kazakhstan Premier League (Q326422) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League) | 15 | 12 | +3 |
+| KAZ Kazakhstan Premier League (Q326422) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026_Kazakhstan_Premier_League) | 16 | 12 | +4 |
 | KAZ Kazakhstan First League (Q1361963) | 2 | ok | open | 22 | 9 | +13 |
 | KOS Football Superleague of Kosovo (Q978160) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Football_Superleague_of_Kosovo) | 10 | 12 | -2 |
 | KOS First Football League of Kosovo (Q1549827) | 2 | ok | open | 19 | 16 | +3 |
@@ -195,8 +195,8 @@ Membership source: "season" = the season's participant list on Wikidata (exact);
 | MLT Maltese Premier League (Q318480) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Maltese_Premier_League) | 12 | 12 | 0 |
 | MLT Maltese First Division (Q58305) | 2 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Maltese_Challenge_League) | 16 | 14 | +2 |
 | MDA Moldovan National Division (Q384531) | 1 | ok | open | 8 | 12 | -4 |
-| MDA Moldovan Liga 1 (Q370184) | 2 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Moldovan_Liga_1) | 7 | ? | ? |
-| MNE Montenegrin First League (Q271271) | 1 | ok | open | 10 | 10 | 0 |
+| MDA Moldovan Liga 1 (Q370184) | 2 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Moldovan_Liga_1) | 10 | ? | ? |
+| MNE Montenegrin First League (Q271271) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Montenegrin_First_League) | 10 | 10 | 0 |
 | MNE Montenegrin Second League (Q325597) | 2 | ok | open | 15 | 12 | +3 |
 | NED Eredivisie (Q167541) | 1 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Eredivisie) | 18 | 18 | 0 |
 | NED Eerste Divisie (Q610823) | 2 | ok | [wikipedia](https://en.wikipedia.org/wiki/2026%E2%80%9327_Eerste_Divisie) | 19 | 20 | -1 |
@@ -263,15 +263,15 @@ CF Atlètic Amèrica, FC Encamp, FS La Massana, GALAXY FCI JENLAI, UE Engordany,
 
 </details>
 
-<details><summary>ARM Armenian Premier League: 11 found, 8 expected</summary>
+<details><summary>ARM Armenian Premier League: 12 found, 8 expected</summary>
 
-Alashkert FC, BKMA Yerevan, FC Ararat Yerevan, FC Ararat-Armenia, FC Noah, FC Pyunik, FC Syunik, FC Urartu, FC Van, Gandzasar-Kapan FC, Shirak FC
+Alashkert FC, BKMA Yerevan, FC Ararat Yerevan, FC Ararat-Armenia, FC Noah, FC Pyunik, FC Sardarapat, FC Syunik, FC Urartu, FC Van, Gandzasar-Kapan FC, Shirak FC
 
 </details>
 
 <details><summary>ARM Armenian First League: 5 found, 16 expected</summary>
 
-Erebuni SC, FC Mika, Lernayin Artsakh Stepanakert, Sardarapat F. C., Shirak F.C.-2
+Erebuni SC, FC Mika, FC Sardarapat, Lernayin Artsakh Stepanakert, Shirak F.C.-2
 
 </details>
 
@@ -283,7 +283,7 @@ FC Red Bull Salzburg, FK Austria Wien, Grazer AK, LASK Linz, SC Austria Lustenau
 
 <details><summary>AZE Azerbaijan Premier League: 11 found, 12 expected</summary>
 
-Araz PFK, Gabala FC, Imishli, Kapaz PFC, Neftchi Baku PFC, Qarabağ FK, Sabah Football Club, Shamakhi FK, Sumgayit PFC, Turan Tovuz PFK, Zira FK
+Araz PFK, Gabala FC, İmişli FK, Kapaz PFC, Neftchi Baku PFC, Qarabağ FK, Sabah Football Club, Shamakhi FK, Sumgayit PFC, Turan Tovuz PFK, Zira FK
 
 </details>
 
@@ -293,21 +293,15 @@ Ağsu FK, Araz Saatli, Avtomobilçi Yevlax FK, Azeri Baku FK, Bakili Baku, Baku 
 
 </details>
 
-<details><summary>BEL Challenger Pro League: 11 found, 16 expected</summary>
+<details><summary>BEL Challenger Pro League: 14 found, 16 expected</summary>
 
-Club NXT, Jong Genk, K Beerschot VA, K.A.S. Eupen, K.S.V. Roeselare, KV Oostende, Lommel SK, RFC Seraing, Royale Union Tubize-Braine, RWDM Brussels, SL16 FC
+Club NXT, F.C. Verbroedering Dender Eendracht Hekelgem, K Beerschot VA, K. Patro Eisden Maasmechelen, K.A.S. Eupen, K.R.C. Genk, K.S.C. Lokeren-Temse, KAA Gent, Lierse Kempenzonen, R.E. Virton, R.F.C. de Liège, RFC Seraing, RSCA Futures, Sporting Hasselt
 
 </details>
 
 <details><summary>BIH First League of the Republika Srpska: 18 found, 14 expected</summary>
 
 FK Borac Šamac, FK BSK Banja Luka, FK Drina HE Višegrad, FK Drina Zvornik, FK Famos Vojkovići, FK Kozara Gradiška, FK Leotar, FK Ljubić Prnjavor, FK Mladost Gacko, FK Mladost Velika Obarska, FK Modriča, FK Podrinje Janja, FK Proleter Teslić, FK Sloboda Mrkonjić Grad, FK Sloboda Novi Grad, FK Sutjeska Foča, FK Tekstilac Derventa, FK Zvijezda 09
-
-</details>
-
-<details><summary>BUL Bulgarian B Professional Football Group: 35 found, 16 expected</summary>
-
-Akademik Sofia, F.C. Pirin Razlog, F.C. Sozopol, F.C. Vitosha Bistritsa, FC Bansko, FC Botev Galabovo, FC Chavdar Etropole, FC Hebar 1918, FC Kariana Erden, FC Levski Karlovo, FC Malesh Mikrevo, FC Oborishte, FC Pirin Blagoevgrad, FC Slivnishki Geroy, FC Sportist Svoge, FC Vihren Sandanski, Neftochimic Burgas 1986, OFC Etar Veliko Tarnovo, OFC Sliven 2000, PFC Belite orli Pleven, PFC Beroe Stara Zagora, PFC Brestnik 1948, PFC Chavdar Byala Slatina, PFC Chernomorets Pomorie, PFC CSKA Sofia II, PFC Kaliakra Kavarna, PFC Litex Lovech II, PFC Lokomotiv Mezdra, PFC Minyor Radnevo, PFC Montana, PFC Nesebar, PFC Shumen 2010, PFC Svetkavitsa, POFC Rakovski, Septemvri Simitli
 
 </details>
 
@@ -367,7 +361,7 @@ Chkherimela FC, FC Adeli Batumi, FC Aeti Sokhumi, FC Algeti Marneuli, FC Chiatur
 
 <details><summary>GRE Super League Greece 2: 13 found, 16 expected</summary>
 
-A.P.S. Panthrakikos, A.P.S. Zakynthos, A.S. Nestos Chrysoupolis, Asteras Tripoli F.C., Athens Kallithea F.C., Athlitiki Enosi Larissa F.C., G.S. Marko, Hellas Syros F.C., M.G.S. Apollon Kalamarias (association football), Niki Volos F.C., Panionios F.C., Panserraikos F.C., PAS Pyrgos 1968
+A.P.S. Panthrakikos, A.P.S. Zakynthos, A.S. Nestos Chrysoupolis, Asteras Tripoli F.C., Athens Kallithea F.C., Athlitiki Enosi Larissa F.C., G.S. Marko, Hellas Syros F.C., M.G.S. Apollon Kalamarias (association football), Niki Volos F.C., P.A.S. Pyrgos, Panionios F.C., Panserraikos F.C.
 
 </details>
 
@@ -389,9 +383,9 @@ Ascoli Calcio 1898 FC, Benevento Calcio, Carrarese Calcio, Cesena FC, Empoli FC,
 
 </details>
 
-<details><summary>KAZ Kazakhstan Premier League: 15 found, 12 expected</summary>
+<details><summary>KAZ Kazakhstan Premier League: 16 found, 12 expected</summary>
 
-FC Aktobe, FC Altai Semey, FC Astana, FC Atyrau, FC Irtysh Pavlodar, FC Kairat, FC Kaisar, FC Kyzylzhar, FC Okzhetpes, FC Ordabasy, FC Tobol, FC Ulytau, FC Yelimay, FC Zhenis, FC Zhetysu
+FC Aktobe, FC Altai Semey, FC Astana, FC Atyrau, FC Irtysh Pavlodar, FC Kairat, FC Kaisar, FC Kyzylzhar, FC Okzhetpes, FC Ordabasy, FC Tobol, FC Ulytau, FC Yelimay, FC Zhenis, FC Zhetysu, Kaspii Aqtau
 
 </details>
 
@@ -601,7 +595,7 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 
 ## To review
 
-- ALB AF Elbasani (Q112072621): no home venue (P115)
+- ALB AF Elbasani (Q112072621): no home venue (P115) on Wikidata; using Ruzhdi Bizhuta Stadium from the Wikipedia infobox
 - ALB FK Vora (Q13384986): no home venue (P115)
 - ALB KF Teuta Durrës (Q81635): several home venues (Niko Dovana Stadium, Edmond Hasanbelliu); first one shown, set stadiumIds in overrides.json to choose
 - AND Atlètic Club d'Escaldes (Q757407): stadium Centre de entrenamiento de la FAF has no coordinates
@@ -613,17 +607,18 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - AND Futbol Club Penya d'Andorra (Q2743725): no home venue (P115)
 - AND Inter Club d'Escaldes (Q729512): stadium Centre de entrenamiento de la FAF has no coordinates
 - AND UE Sant Julià (Q635670): no home venue (P115)
-- ARM BKMA Yerevan (Q2035312): no home venue (P115)
+- ARM BKMA Yerevan (Q2035312): no home venue (P115) on Wikidata; using Football Academy Stadium (Yerevan) from the Wikipedia infobox
 - ARM Erebuni SC (Q25408708): no home venue (P115)
-- ARM FC Syunik (Q134937660): no home venue (P115)
-- ARM FC Van (Q74112200): no home venue (P115)
-- ARM Sardarapat F. C. (Q137212488): no home venue (P115)
+- ARM FC Sardarapat (Q137212488): current member of both tiers
+- ARM FC Sardarapat (Q137212488): no home venue (P115) on Wikidata; using Armavir City Stadium from the Wikipedia infobox
+- ARM FC Syunik (Q134937660): no home venue (P115) on Wikidata; using Gandzasar Stadium from the Wikipedia infobox
+- ARM FC Van (Q74112200): no home venue (P115) on Wikidata; using Charentsavan City Stadium from the Wikipedia infobox
 - AUT ASK Voitsberg (Q297832): no home venue (P115)
 - AUT FK Austria Wien (Q131209): current member of both tiers
 - AUT Floridsdorfer AC (Q696474): no home venue (P115)
 - AUT SK Rapid Wien (Q131215): current member of both tiers
 - AUT SK Sturm Graz (Q124007617): current member of both tiers
-- AUT SKU Amstetten (Q2206406): no home venue (P115)
+- AUT SKU Amstetten (Q2206406): no home venue (P115) on Wikidata; using Ertl Glas Stadion from the Wikipedia infobox
 - AUT SV Austria Salzburg (Q22866): no home venue (P115)
 - AUT WSC Hertha Wels (Q63168427): no home venue (P115)
 - AZE Araz Saatli (Q129315609): no home venue (P115)
@@ -633,21 +628,24 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - AZE Bine FK (Q42295701): no home venue (P115)
 - AZE FK Qaradağ (Q1962465): no home venue (P115)
 - AZE FK Sabah-2 (Q56071303): no home venue (P115)
-- AZE Imishli (Q132159651): no home venue (P115)
 - AZE Plastik Salyan FK (Q12669635): no home venue (P115)
 - AZE Qarabağ FK (Q723476): several home venues (Azersun Arena, Tofiq Bahramov Stadium, Imarat Stadium); first one shown, set stadiumIds in overrides.json to choose
 - AZE Shamakhi FK (Q723471): several home venues (ASK Arena, Shamakhi City Stadium); first one shown, set stadiumIds in overrides.json to choose
 - AZE Shirvan FK (Q11170061): no home venue (P115)
 - AZE Çıraqqala Siyəzən FK (Q11040264): no home venue (P115)
+- AZE İmişli FK (Q132159651): no home venue (P115) on Wikidata; using Imishli City Stadium from the Wikipedia infobox
 - AZE Şirvan Şamaxı FK (Q11040472): no home venue (P115)
-- BEL Club NXT (Q101625593): no home venue (P115)
-- BEL KV Oostende (Q370206): stadium Albertpark has no coordinates
-- BEL Lommel SK (Q1668203): current member of both tiers
-- BEL Lommel SK (Q1668203): no home venue (P115)
-- BEL RAAL La Louvière (Q536651): no home venue (P115)
-- BEL RFC Seraing (Q925973): no home venue (P115)
-- BEL RWDM Brussels (Q20979061): no home venue (P115)
-- BEL SL16 FC (Q115476719): several home venues (Stade Maurice Dufrasne, SL16 Football Campus); first one shown, set stadiumIds in overrides.json to choose
+- BEL Club NXT (Q101625593): no home venue (P115) on Wikidata; using Schiervelde Stadion from the Wikipedia infobox
+- BEL K. Patro Eisden Maasmechelen (Q2308515): no home venue (P115)
+- BEL K.R.C. Genk (Q216032): current member of both tiers
+- BEL K.S.C. Lokeren-Temse (Q95183770): no home venue (P115) on Wikidata; using Daknamstadion from the Wikipedia infobox
+- BEL KAA Gent (Q18232): current member of both tiers
+- BEL Lommel SK (Q1668203): no home venue (P115) on Wikidata; using Soevereinstadion from the Wikipedia infobox
+- BEL R.F.C. de Liège (Q1347229): no home venue (P115)
+- BEL RAAL La Louvière (Q536651): no home venue (P115) on Wikidata; using Easi Arena from the Wikipedia infobox
+- BEL RFC Seraing (Q925973): no home venue (P115) on Wikidata; using Stade du Pairay from the Wikipedia infobox
+- BEL RSCA Futures (Q114056326): no home venue (P115) on Wikidata; using Lotto Park from the Wikipedia infobox
+- BEL Sporting Hasselt (Q2456491): no home venue (P115)
 - BIH FK BSK Banja Luka (Q1292264): current member of both tiers
 - BIH FK BSK Banja Luka (Q1292264): no home venue (P115)
 - BIH FK Borac Šamac (Q4865079): no home venue (P115)
@@ -668,36 +666,25 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - BIH HNK Tomislav (Q12632028): no home venue (P115)
 - BIH HNK Čapljina (Q1565726): no home venue (P115)
 - BIH NK Bratstvo Gračanica (Q6954493): no home venue (P115)
-- BIH NK GOŠK Gabela (Q212119): no home venue (P115)
+- BIH NK GOŠK Gabela (Q212119): no home venue (P115) on Wikidata; using Stadium Perica-Pero Pavlović from the Wikipedia infobox
 - BIH NK TOŠK Tešanj (Q3509932): no home venue (P115)
-- BIH NK Vitez (Q1552445): no home venue (P115)
+- BIH NK Vitez (Q1552445): no home venue (P115) on Wikidata; using Gradski Stadion Vitez from the Wikipedia infobox
 - BLR Bumprom Gomel (Q51838185): no home venue (P115)
 - BLR FC Astraviec (Q90922797): no home venue (P115)
-- BLR FC BATE-2 Borisov (Q125360483): no home venue (P115)
+- BLR FC BATE-2 Borisov (Q125360483): no home venue (P115) on Wikidata; using Haradski Stadium from the Wikipedia infobox
 - BLR FC Baranovichi (Q2496995): no home venue (P115)
-- BLR FC Dinamo-2 Minsk (Q24909001): no home venue (P115)
+- BLR FC Dinamo-2 Minsk (Q24909001): no home venue (P115) on Wikidata; using Dinamo-Yuni Stadium from the Wikipedia infobox
 - BLR FC Homieĺ-2 (Q130382813): no home venue (P115)
-- BLR FC Maxline Viciebsk (Q281780): no home venue (P115)
+- BLR FC Maxline Viciebsk (Q281780): no home venue (P115) on Wikidata; using Vitebsky Central Sport Complex from the Wikipedia infobox
 - BLR FC Minsk-2 (Q3917413): no home venue (P115)
 - BLR FC Niva Doŭbizna (Q106702741): no home venue (P115)
 - BLR FC SKA-1938 (Q3091283): no home venue (P115)
 - BLR FC Unixlabs (Q111652265): no home venue (P115)
 - BLR FC Volna Pinsk (Q2498749): no home venue (P115)
-- BUL Bulgarian B Professional Football Group: excluded Q24185173 (no label)
-- BUL F.C. Pirin Razlog (Q2741487): no home venue (P115)
-- BUL FC Bansko (Q1136989): no home venue (P115)
-- BUL FC Botev Galabovo (Q16827963): no home venue (P115)
-- BUL FC Chavdar Etropole (Q2301724): no home venue (P115)
-- BUL FC Kariana Erden (Q28405132): no home venue (P115)
-- BUL FC Levski Karlovo (Q12297389): no home venue (P115)
-- BUL FC Malesh Mikrevo (Q3658328): no home venue (P115)
-- BUL FC Oborishte (Q12297401): no home venue (P115)
-- BUL FC Slivnishki Geroy (Q5423722): no home venue (P115)
+- BUL FC Chernomorets 1919 Burgas (Q21181106): no home venue (P115) on Wikidata; using Lazur Stadium from the Wikipedia infobox
+- BUL FC Fratria (Q119729112): no home venue (P115) on Wikidata; using Spartak Stadium from the Wikipedia infobox
 - BUL First Professional Football League: excluded PFC Ludogorets Razgrad II (Q20718281), part of club Q1339086 (P831)
-- BUL PFC Chavdar Byala Slatina (Q7119066): no home venue (P115)
-- BUL PFC Minyor Radnevo (Q7119073): no home venue (P115)
-- BUL POFC Rakovski (Q3625019): no home venue (P115)
-- BUL Septemvri Simitli (Q2238669): no home venue (P115)
+- BUL PFC Dobrudzha Dobrich (Q762017): several home venues (Druzhba Stadium, Druzhba Stadium); first one shown, set stadiumIds in overrides.json to choose
 - CRO HNK Gorica (Q918425): several home venues (Stadion Maksimir, Stadion Radnik); first one shown, set stadiumIds in overrides.json to choose
 - CRO NK Bistra (Q12637540): no home venue (P115)
 - CRO NK HAŠK 1903 (Q493015): no home venue (P115)
@@ -709,14 +696,14 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - CRO NK Zelina (Q9158590): no home venue (P115)
 - CYP Karmiotissa Pano Polemidion (Q12878793): current member of both tiers
 - CYP PAC Omonia 29M (Q113318729): current member of both tiers
-- CYP PAC Omonia 29M (Q113318729): no home venue (P115)
+- CYP PAC Omonia 29M (Q113318729): no home venue (P115) on Wikidata; using Peristerona Stadium from the Wikipedia infobox
 - CZE 1. SK Prostějov (Q1956025): no home venue (P115)
 - CZE Arsenal Česká Lípa (Q1165253): no home venue (P115)
 - CZE Czech FNL: excluded SK Slavia Prague B (Q55632216)
 - CZE FC Baník Ostrava (Q329471): current member of both tiers
 - CZE FC Silon Táborsko (Q404384): no home venue (P115)
-- CZE SK Artis Brno (Q12050697): no home venue (P115)
-- DEN Aarhus Fremad (Q239624): no home venue (P115)
+- CZE SK Artis Brno (Q12050697): no home venue (P115) on Wikidata; using Městský fotbalový stadion Srbská from the Wikipedia infobox
+- DEN Aarhus Fremad (Q239624): no home venue (P115) on Wikidata; using Riisvangen Stadion from the Wikipedia infobox
 - DEN Hillerød Fodbold (Q31193518): no home venue (P115)
 - ENG Cardiff City F.C. (Q18662): plays abroad, home association WAL
 - ENG Swansea City A.F.C. (Q18659): plays abroad, home association WAL
@@ -727,15 +714,14 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - EST FC Elva (Q1387084): no home venue (P115)
 - EST FC Levadia II Tallinn (Q2528324): no home venue (P115)
 - EST FC Nõmme United (Q5425073): current member of both tiers
-- EST FC Nõmme United (Q5425073): no home venue (P115)
+- EST FC Nõmme United (Q5425073): no home venue (P115) on Wikidata; using Männiku Stadium from the Wikipedia infobox
 - EST FC Tallinn (Q105424906): no home venue (P115)
-- EST Harju JK Laagri (Q56275728): no home venue (P115)
-- EST Maardu Linnameeskond (Q16412614): no home venue (P115)
+- EST Harju JK Laagri (Q56275728): no home venue (P115) on Wikidata; using Laagri Stadium from the Wikipedia infobox
 - FIN FF Jaro (Q746853): several home venues (Jakobstads Centralplan, Project Liv Arena); first one shown, set stadiumIds in overrides.json to choose
 - FIN JIPPO (Q1536736): no home venue (P115)
 - FIN Järvenpään Palloseura (Q6320020): no home venue (P115)
-- FIN Käpylän Pallo (Q6453430): no home venue (P115)
-- FIN Pallokerho-35 (Q3052343): no home venue (P115)
+- FIN Käpylän Pallo (Q6453430): no home venue (P115) on Wikidata; using Brahenkenttä from the Wikipedia infobox
+- FIN Pallokerho-35 (Q3052343): no home venue (P115) on Wikidata; using Oulunkylä Stadium from the Wikipedia infobox
 - FIN Veikkausliiga: excluded Klubi-04 (Q2106369), part of club Q208584 (P831)
 - FIN Veikkausliiga: excluded SJK Akatemia (Q11870986), part of club Q2185704 (P831)
 - FRO 07 Vestur (Q161217): no home venue (P115)
@@ -755,9 +741,9 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - GEO FC Shevardeni-1906 Tbilisi (Q3648810): no home venue (P115)
 - GEO FC Spaeri (Q109236652): no home venue (P115)
 - GEO FC Sulori Vani (Q5425189): no home venue (P115)
-- GEO FC Telavi (Q60658427): no home venue (P115)
+- GEO FC Telavi (Q60658427): no home venue (P115) on Wikidata; using Municipal Stadium from the Wikipedia infobox
 - GEO FC Zooveti (Q3544330): no home venue (P115)
-- GEO Meshakhte Tkibuli (Q5425058): no home venue (P115)
+- GEO Meshakhte Tkibuli (Q5425058): no home venue (P115) on Wikidata; using Vladimer Bochorishvili Stadium from the Wikipedia infobox
 - GEO Sakuri Tsalenjikha (Q10670734): no home venue (P115)
 - GER SC Freiburg (Q106394): several home venues (Dreisamstadion, Europa-Park-Stadion); first one shown, set stadiumIds in overrides.json to choose
 - GRE A.P.S. Zakynthos (Q3292651): no home venue (P115)
@@ -772,7 +758,7 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - HUN Baktalórántháza VSE (Q568519): no home venue (P115)
 - HUN Barcsi SC (Q722972): no home venue (P115)
 - HUN Budafoki MTE (Q9181272): no home venue (P115)
-- HUN Ceglédi VSE (Q1052685): no home venue (P115)
+- HUN Ceglédi VSE (Q1052685): no home venue (P115) on Wikidata; using Malomtó széli stadion from the Wikipedia infobox
 - HUN Cigánd SE (Q20438735): no home venue (P115)
 - HUN FC Ajka (Q608448): no home venue (P115)
 - HUN FC Felcsút (Q994717): no home venue (P115)
@@ -781,36 +767,36 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - HUN Kaposvölgye VSC (Q1104331): no home venue (P115)
 - HUN Kisvárda FC (Q19861407): no home venue (P115)
 - HUN Kozármisleny SE (Q610881): no home venue (P115)
-- HUN Mosonmagyaróvári TE (Q20439445): no home venue (P115)
+- HUN Mosonmagyaróvári TE (Q20439445): no home venue (P115) on Wikidata; using Wittmann Antal park from the Wikipedia infobox
 - HUN Orosháza FC (Q7103862): stadium Mátrai- Stadion has no coordinates
 - HUN Soroksár SC (Q1290413): no home venue (P115)
-- HUN Tatabányai SC (Q785203): no home venue (P115)
+- HUN Tatabányai SC (Q785203): no home venue (P115) on Wikidata; using Városi Stadion from the Wikipedia infobox
 - HUN Tiszakécske FC (Q281076): no home venue (P115)
 - HUN Várda SE (Q1461967): no home venue (P115)
 - IRL Athlone Town F.C. (Q755656): stadium Athlone Town Stadium has no coordinates
 - IRL Cobh Ramblers F.C. (Q1104682): stadium St Colman's Park has no coordinates
 - IRL Treaty United F.C. (Q105628356): no home venue (P115) on Wikidata; using Markets Field from the Wikipedia infobox
-- ISL FH men's football (Q97516218): no home venue (P115)
+- ISL FH men's football (Q97516218): no home venue (P115) on Wikidata; using Kaplakriki from the Wikipedia infobox
 - ISL HK Kópavogur (Q139504898): several home venues (Kópavogsvöllur, Kórinn fjölnota knatthús); first one shown, set stadiumIds in overrides.json to choose
 - ISL Haukar (Q1151908): no home venue (P115)
 - ISL Keflavík Football Club (Q835853): current member of both tiers
 - ISL Knattspyrnufélag Fjallabyggðar (Q1719034): no home venue (P115)
 - ISL Knattspyrnufélagið Fram (Q752278): current member of both tiers
-- ISL Leiknir Reykjavík (Q2647768): no home venue (P115)
-- ISL Njarðvík FC (Q56833019): no home venue (P115)
+- ISL Leiknir Reykjavík (Q2647768): no home venue (P115) on Wikidata; using Leiknisvöllur from the Wikipedia infobox
+- ISL Njarðvík FC (Q56833019): no home venue (P115) on Wikidata; using Njarðtaksvöllurinn from the Wikipedia infobox
 - ISL Ungmennafélagið Leiknir (Q14636641): no home venue (P115)
-- ISL Vestri (Q113407279): no home venue (P115)
-- ISL Þór Akureyri men's football (Q74116224): no home venue (P115)
+- ISL Vestri (Q113407279): no home venue (P115) on Wikidata; using Q7825697 from the Wikipedia infobox
+- ISL Þór Akureyri men's football (Q74116224): no home venue (P115) on Wikidata; using Þórsvöllur from the Wikipedia infobox
 - ISR F.C. Kafr Qasim (Q18126320): several home venues (Lod Municipal Stadium, Kfar Qassem Football Stadium); first one shown, set stadiumIds in overrides.json to choose
 - ISR F.C. Kiryat Yam (Q124487430): no home venue (P115)
 - ISR Ironi Modi'in F.C. (Q18352179): no home venue (P115)
-- ISR Maccabi Bnei Reineh F.C. (Q106750915): no home venue (P115)
+- ISR Maccabi Bnei Reineh F.C. (Q106750915): no home venue (P115) on Wikidata; using Barel Stadium from the Wikipedia infobox
 - ISR Maccabi Kiryat Gat F.C. (Q2012138): no home venue (P115)
-- ITA Carrarese Calcio (Q650365): no home venue (P115)
-- KAZ FC Altai Semey (Q23057839): no home venue (P115)
+- ITA Carrarese Calcio (Q650365): no home venue (P115) on Wikidata; using Stadio dei Marmi from the Wikipedia infobox
+- KAZ FC Altai Semey (Q23057839): no home venue (P115) on Wikidata; using Vostok Stadium from the Wikipedia infobox
 - KAZ FC Avangard (Q5424828): no home venue (P115)
 - KAZ FC BGS (Q4736523): no home venue (P115)
-- KAZ FC Baikonur (Q21659260): no home venue (P115)
+- KAZ FC Baikonur (Q21659260): no home venue (P115) on Wikidata; using Gany Muratbayev Stadium from the Wikipedia infobox
 - KAZ FC Bolat (Q891262): no home venue (P115)
 - KAZ FC CSKA Almaty (Q4502972): no home venue (P115)
 - KAZ FC Ekibastuz (Q2655709): no home venue (P115)
@@ -833,7 +819,7 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - KOS KF Feronikeli (Q1228264): current member of both tiers
 - KOS KF Flamurtari (Q1391848): no home venue (P115)
 - KOS KF Fushë Kosova (Q991727): no home venue (P115)
-- KOS KF Istogu (Q1718612): no home venue (P115)
+- KOS KF Istogu (Q1718612): no home venue (P115) on Wikidata; using Stadiumi "Demush Mavraj" from the Wikipedia infobox
 - KOS KF KEK (Q1519407): no home venue (P115)
 - KOS KF Kosova Prishtinë (Q6329432): no home venue (P115)
 - KOS KF Malisheva (Q85772919): no home venue (P115)
@@ -841,16 +827,15 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - KOS KF Vitia (Q25103764): no home venue (P115)
 - KOS KF Vullnetari (Q1718622): no home venue (P115)
 - KOS KF Vushtrria (Q1718614): current member of both tiers
-- LTU FA Šiauliai (Q16478096): no home venue (P115)
-- LTU FC Džiugas (Q12654311): no home venue (P115)
+- LTU FA Šiauliai (Q16478096): no home venue (P115) on Wikidata; using Šiauliai City Stadium from the Wikipedia infobox
+- LTU FC Džiugas (Q12654311): no home venue (P115) on Wikidata; using Telšiai city stadium from the Wikipedia infobox
 - LTU FC Hegelmann (Q12654265): no home venue (P115)
 - LTU FK Koralas (Q25496727): no home venue (P115)
 - LTU FK Kražantė (Q12654341): no home venue (P115)
 - LTU FK Lokomotyvas Radviliškis (Q16450761): no home venue (P115)
 - LTU FK Minija (Q6865261): no home venue (P115)
 - LTU FK Mykolo Riomerio universitetas (Q31199140): no home venue (P115)
-- LTU FK Nacionalinė futbolo akademija (Q31199501): no home venue (P115)
-- LTU FK Transinvest (Q117206645): no home venue (P115)
+- LTU FK Nacionalinė futbolo akademija (Q31199501): no home venue (P115) on Wikidata; using Jonava City Stadium from the Wikipedia infobox
 - LTU FK Šilas (Q12654339): no home venue (P115)
 - LTU First League: excluded FK Žalgiris B (Q31198746)
 - LUX FC Atert Bissen (Q3063068): no home venue (P115)
@@ -864,28 +849,31 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - LUX US Mondorf-les-Bains (Q1119349): no home venue (P115)
 - LVA AFA Olaine (Q19365063): no home venue (P115)
 - LVA FK Alfa (Q4063648): no home venue (P115)
-- LVA FK Auda (Q1388798): no home venue (P115)
+- LVA FK Auda (Q1388798): no home venue (P115) on Wikidata; using Skonto Stadium from the Wikipedia infobox
 - LVA FK Beitar (Q117038735): no home venue (P115)
 - LVA FK Grobiņa (Q28024243): no home venue (P115)
 - LVA FK Jūrnieks (Q3755086): no home venue (P115)
 - LVA FK Metta (Q1576467): no home venue (P115)
 - LVA FK Multibanka Rīga (Q5426257): no home venue (P115)
 - LVA FK Staiceles Bebri (Q19577091): no home venue (P115)
-- LVA JFC Kauguri Jūrmala (Q3737204): no home venue (P115)
+- LVA JFC Kauguri Jūrmala (Q3737204): no home venue (P115) on Wikidata; using Sloka from the Wikipedia infobox
 - LVA Jēkabpils SC (Q4174260): no home venue (P115)
 - LVA Leevon PPK (Q97221741): no home venue (P115)
 - LVA Ogre United (Q134883767): no home venue (P115)
 - LVA RAF Jelgava (Q30115743): no home venue (P115)
 - LVA RTU FC (Q24175211): no home venue (P115)
-- LVA SK Super Nova (Q57652441): no home venue (P115)
+- LVA SK Super Nova (Q57652441): no home venue (P115) on Wikidata; using Jānis Skredelis' stadium from the Wikipedia infobox
 - LVA Salaspils FC (Q19365065): no home venue (P115)
 - LVA Tukums 2000 (Q4465069): no home venue (P115)
 - MDA CSF Spartanii Selemet (Q93147456): no home venue (P115)
-- MDA FC Dacia Buiucani (Q5424880): no home venue (P115)
+- MDA FC Bălți (Q782989): current member of both tiers
+- MDA FC Dacia Buiucani (Q5424880): no home venue (P115) on Wikidata; using Nisporeni Stadium from the Wikipedia infobox
+- MDA FC Stăuceni (Q125843692): no home venue (P115)
 - MDA FC Vulturii Cutezători (Q127923053): no home venue (P115)
-- MDA FC Zimbru-2 Chișinău (Q12175012): no home venue (P115)
+- MDA FC Zimbru-2 Chișinău (Q12175012): no home venue (P115) on Wikidata; using Zimbru Stadium from the Wikipedia infobox
 - MDA FCM Ungheni (Q2870109): no home venue (P115)
-- MDA Real Sireti (Q141167520): no home venue (P115)
+- MDA Real Sireti (Q141167520): current member of both tiers
+- MDA Real Sireti (Q141167520): no home venue (P115) on Wikidata; using Nisporeni Stadium from the Wikipedia infobox
 - MDA Victoria Bardar (Q7926577): no home venue (P115)
 - MKD FK Arsimi (Q17070649): no home venue (P115) on Wikidata; using Gradski stadion Gostivar from the Wikipedia infobox
 - MKD FK Gorno Lisiče (Q5426144): several home venues (Cementarnica Stadium, Gorno Lisiče Stadium); first one shown, set stadiumIds in overrides.json to choose
@@ -896,7 +884,7 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - MKD FK Shkupi (Q16839383): current member of both tiers
 - MKD FK Skopje (Q995132): no home venue (P115)
 - MLT Attard F.C. (Q58247): no home venue (P115)
-- MLT Birzebbuga St. Peters F.C. (Q393281): no home venue (P115)
+- MLT Birzebbuga St. Peters F.C. (Q393281): no home venue (P115) on Wikidata; using Centenary Stadium from the Wikipedia infobox
 - MLT Fgura United F.C. (Q239173): no home venue (P115)
 - MLT Gudja United F.C. (Q393286): no home venue (P115)
 - MLT St. Lucia F.C. (Q142581): no home venue (P115)
@@ -904,7 +892,8 @@ Airbus UK Broughton F.C., Cefn Druids A.F.C., Newtown A.F.C.
 - MLT Zebbug Rangers F.C. (Q312423): no home venue (P115)
 - MNE FK Grafičar Podgorica (Q5426149): no home venue (P115)
 - MNE FK Ibar (Q5426164): no home venue (P115)
-- MNE OFK Mladost Donja Gorica (Q96397011): no home venue (P115)
+- MNE FK Otrant (Q5426288): current member of both tiers
+- MNE OFK Mladost Donja Gorica (Q96397011): no home venue (P115) on Wikidata; using Stari Ribnjak Stadium from the Wikipedia infobox
 - NIR Annagh United F.C. (Q2212732): no home venue (P115)
 - NIR Armagh City F.C. (Q2448170): no home venue (P115)
 - NIR Bangor F.C. (Q806549): no home venue (P115)

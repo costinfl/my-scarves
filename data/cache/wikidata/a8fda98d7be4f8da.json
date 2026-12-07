@@ -1,0 +1,201 @@
+{
+  "query": "SELECT ?s ?sLabel ?coord ?cap WHERE {\n  VALUES ?s { wd:Q1017678 wd:Q1017683 wd:Q1017952 wd:Q1018006 wd:Q1018636 wd:Q12333481 wd:Q12334297 wd:Q12336593 wd:Q12339427 wd:Q12370689 wd:Q124408663 wd:Q1281756 wd:Q12910 wd:Q131127 wd:Q135110334 wd:Q139973818 wd:Q15217986 wd:Q1563106 wd:Q15694367 wd:Q16311622 wd:Q1748 wd:Q175459 wd:Q1757 wd:Q180333 wd:Q1806793 wd:Q186237 wd:Q18625006 wd:Q1863 wd:Q1897942 wd:Q19313 wd:Q193229 wd:Q19401452 wd:Q194037 wd:Q194366 wd:Q1953 wd:Q2059396 wd:Q20736911 wd:Q208293 wd:Q20987674 wd:Q213 wd:Q225 wd:Q227 wd:Q2279580 wd:Q2280 wd:Q231517 wd:Q239266 wd:Q239989 wd:Q2400432 wd:Q241116 wd:Q2503458 wd:Q25247414 wd:Q25346119 wd:Q257282 wd:Q2590363 wd:Q261024 wd:Q262326 wd:Q265477 wd:Q2678 wd:Q2728139 wd:Q2923539 wd:Q3035854 wd:Q3153676 wd:Q31583 wd:Q329633 wd:Q33 wd:Q3354065 wd:Q343908 wd:Q384834 wd:Q388224 wd:Q391033 wd:Q391159 wd:Q3992 wd:Q406222 wd:Q4661715 wd:Q47034 wd:Q48836893 wd:Q48836970 wd:Q48837444 wd:Q504058 wd:Q5245085 wd:Q544985 wd:Q5749546 wd:Q58780 wd:Q61358370 wd:Q622671 wd:Q65043065 wd:Q6506 wd:Q660453 wd:Q677582 wd:Q677723 wd:Q7168854 wd:Q73438091 wd:Q735815 wd:Q7383667 wd:Q740863 wd:Q745364 wd:Q929605 wd:Q963038 wd:Q994179 wd:Q994203 }\n  FILTER EXISTS { ?s wdt:P31/wdt:P279* ?c . ?c rdfs:label ?cl . FILTER(STR(?cl) = \"sports venue\") }\n  OPTIONAL { ?s wdt:P625 ?coord }\n  OPTIONAL { ?s wdt:P1083 ?cap }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". }\n}",
+  "fetchedAt": "2026-12-06T23:29:26.289Z",
+  "rows": [
+    {
+      "s": "http://www.wikidata.org/entity/Q262326",
+      "coord": "Point(4.298333 50.834167)",
+      "cap": "21500",
+      "sLabel": "Lotto Park"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q265477",
+      "coord": "Point(3.10527778 50.95194444)",
+      "cap": "9700",
+      "sLabel": "Schiervelde Stadion"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q384834",
+      "coord": "Point(28.490277777 54.222361111)",
+      "cap": "5402",
+      "sLabel": "Haradski Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q544985",
+      "coord": "Point(16.586276 49.227162)",
+      "cap": "12550",
+      "sLabel": "Městský fotbalový stadion Srbská"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q622671",
+      "coord": "Point(4.334083333 50.895705555)",
+      "cap": "50024",
+      "sLabel": "King Baudouin Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q677582",
+      "coord": "Point(3.987222 51.116389)",
+      "cap": "9560",
+      "sLabel": "Daknamstadion"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q1806793",
+      "coord": "Point(27.470278 42.5125)",
+      "cap": "18037",
+      "sLabel": "Lazur Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q2059396",
+      "coord": "Point(30.229305555 55.198472222)",
+      "cap": "8144",
+      "sLabel": "Vitebsky Central Sport Complex"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q2279580",
+      "coord": "Point(4.310556 50.855)",
+      "cap": "11000",
+      "sLabel": "Edmond Machtens Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q2503458",
+      "coord": "Point(46.400674 39.207787)",
+      "cap": "3500",
+      "sLabel": "Gandzasar Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q2590363",
+      "coord": "Point(27.416553 53.904439)",
+      "cap": "4500",
+      "sLabel": "Dinamo-Yuni Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q2728139",
+      "coord": "Point(18.695833 45.545)",
+      "cap": "22050",
+      "sLabel": "Gradski Vrt Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q2923539",
+      "coord": "Point(24.94916667 60.1875)",
+      "cap": "1200",
+      "sLabel": "Brahenkenttä"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q3153676",
+      "coord": "Point(5.307222 51.239444)",
+      "cap": "12911",
+      "sLabel": "Soevereinstadion"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q5245085",
+      "coord": "Point(27.9125 43.218611)",
+      "cap": "8000",
+      "sLabel": "Spartak Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q5749546",
+      "coord": "Point(48.06 39.86972222)",
+      "cap": "8500",
+      "sLabel": "Imishli City Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q7168854",
+      "coord": "Point(33.083889 35.129167)",
+      "cap": "3500",
+      "sLabel": "Peristerona Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q7383667",
+      "coord": "Point(20.091992 41.115875)",
+      "cap": "12300",
+      "sLabel": "Ruzhdi Bizhuta Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q12333481",
+      "coord": "Point(10.211 56.1787)",
+      "sLabel": "Riisvangen Stadion"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q12334297",
+      "coord": "Point(9.0378 56.5682)",
+      "cap": "10000",
+      "sLabel": "Skive Stadion"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q12336593",
+      "coord": "Point(8.70209 56.9688)",
+      "sLabel": "Lerpytter Stadion"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q12339427",
+      "coord": "Point(12.4934 55.7181)",
+      "sLabel": "Tingbjerg Idrætspark"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q12370689",
+      "coord": "Point(24.713515 59.382458)",
+      "sLabel": "Männiku Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q15217986",
+      "coord": "Point(44.55527778 40.22111111)",
+      "cap": "1500",
+      "sLabel": "Football Academy Stadium (Yerevan)"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q15694367",
+      "coord": "Point(5.50372 50.6004)",
+      "cap": "14328",
+      "sLabel": "Stade du Pairay"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q16311622",
+      "coord": "Point(44.0453 40.1647)",
+      "cap": "10000",
+      "sLabel": "Armavir City Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q18625006",
+      "coord": "Point(24.61654 59.35043)",
+      "sLabel": "Laagri Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q19401452",
+      "coord": "Point(17.682576 43.061883)",
+      "sLabel": "Stadium Perica-Pero Pavlović"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q20736911",
+      "coord": "Point(24.96253 60.234757)",
+      "cap": "2200",
+      "sLabel": "Oulunkylä Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q20987674",
+      "coord": "Point(44.64555556 40.40861111)",
+      "sLabel": "Charentsavan City Stadium"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q25346119",
+      "coord": "Point(17.788272222 44.153836111)",
+      "cap": "3500",
+      "sLabel": "Gradski Stadion Vitez"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q73438091",
+      "coord": "Point(14.877402 48.115159)",
+      "sLabel": "Ertl Glas Stadion"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q135110334",
+      "coord": "Point(4.201314 50.4775034)",
+      "cap": "8050",
+      "sLabel": "Easi Arena"
+    },
+    {
+      "s": "http://www.wikidata.org/entity/Q139973818",
+      "coord": "Point(23.132222222 63.844166666)",
+      "sLabel": "Kokkola Areena"
+    }
+  ]
+}

@@ -1,143 +1,7 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q219592 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q219592 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-14T19:05:31.712Z",
+  "fetchedAt": "2026-12-06T23:22:36.778Z",
   "rows": [
-    {
-      "article": "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga",
-      "kind": "league"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Austrian_Football_Bundesliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1953%E2%80%9354_Austrian_football_championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1954%E2%80%9355_Austrian_football_championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1958%E2%80%9359_Austrian_football_championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1960%E2%80%9361_Austrian_football_championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1963%E2%80%9364_Austrian_football_championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1966%E2%80%9367_Austrian_football_championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1996%E2%80%9397_Austrian_Football_Bundesliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Austrian_Football_Bundesliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Austrian_football_championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1948%E2%80%9349_Austrian_football_championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Austrian_Football_Bundesliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1957%E2%80%9358_Austrian_football_championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1971%E2%80%9372_Austrian_football_championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Austrian_Football_Bundesliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1952%E2%80%9353_Austrian_football_championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1995%E2%80%9396_Austrian_Football_Bundesliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Austrian_Football_Bundesliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1976%E2%80%9377_Austrian_Football_Bundesliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1930%E2%80%9331_Austrian_football_championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1937%E2%80%9338_Austrian_football_championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1947%E2%80%9348_Austrian_football_championship",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1914%E2%80%9315_Austrian_First_Class",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Austrian_Football_Bundesliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1922%E2%80%9323_Austrian_First_Class",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Austrian_Football_Bundesliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Austrian_Football_Bundesliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Austrian_Football_Bundesliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Austrian_Football_Bundesliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Austrian_Football_Bundesliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Austrian_Football_Bundesliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Austrian_Football_Bundesliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Austrian_Football_Bundesliga",
-      "kind": "season"
-    },
     {
       "article": "https://en.wikipedia.org/wiki/1924%E2%80%9325_Austrian_First_League",
       "kind": "season"
@@ -171,43 +35,39 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Austrian_Football_Bundesliga",
+      "article": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Austrian_Football_Bundesliga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Austrian_Football_Bundesliga",
+      "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Austrian_Football_Bundesliga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1912%E2%80%9313_Austrian_First_Class",
+      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Austrian_Football_Bundesliga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Austrian_Football_Bundesliga",
+      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Austrian_Football_Bundesliga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Austrian_Football_Bundesliga",
+      "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Austrian_Football_Bundesliga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2013%E2%80%9314_Austrian_Football_Bundesliga",
+      "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Austrian_Football_Bundesliga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1951%E2%80%9352_Austrian_football_championship",
+      "article": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Austrian_Football_Bundesliga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Austrian_Football_Bundesliga",
+      "article": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Austrian_Football_Bundesliga",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Austrian_Football_Bundesliga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Austrian_Football_Bundesliga",
+      "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Austrian_Football_Bundesliga",
       "kind": "season"
     },
     {
@@ -313,6 +173,106 @@
     {
       "article": "https://en.wikipedia.org/wiki/1991%E2%80%9392_Austrian_Football_Bundesliga",
       "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1953%E2%80%9354_Austrian_football_championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1954%E2%80%9355_Austrian_football_championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1958%E2%80%9359_Austrian_football_championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1960%E2%80%9361_Austrian_football_championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1963%E2%80%9364_Austrian_football_championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1966%E2%80%9367_Austrian_football_championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1996%E2%80%9397_Austrian_Football_Bundesliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Austrian_Football_Bundesliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Austrian_football_championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1948%E2%80%9349_Austrian_football_championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Austrian_Football_Bundesliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1957%E2%80%9358_Austrian_football_championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1971%E2%80%9372_Austrian_football_championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Austrian_Football_Bundesliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1952%E2%80%9353_Austrian_football_championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1995%E2%80%9396_Austrian_Football_Bundesliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Austrian_Football_Bundesliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1976%E2%80%9377_Austrian_Football_Bundesliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1930%E2%80%9331_Austrian_football_championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1937%E2%80%9338_Austrian_football_championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1947%E2%80%9348_Austrian_football_championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1914%E2%80%9315_Austrian_First_Class",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Austrian_Football_Bundesliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1922%E2%80%9323_Austrian_First_Class",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/Austrian_Football_Bundesliga",
+      "kind": "league"
     },
     {
       "article": "https://en.wikipedia.org/wiki/1913%E2%80%9314_Austrian_First_Class",
@@ -440,6 +400,46 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1987%E2%80%9388_Austrian_Football_Bundesliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2014%E2%80%9315_Austrian_Football_Bundesliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Austrian_Football_Bundesliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1912%E2%80%9313_Austrian_First_Class",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Austrian_Football_Bundesliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Austrian_Football_Bundesliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2013%E2%80%9314_Austrian_Football_Bundesliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1951%E2%80%9352_Austrian_football_championship",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Austrian_Football_Bundesliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Austrian_Football_Bundesliga",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Austrian_Football_Bundesliga",
       "kind": "season"
     }
   ]

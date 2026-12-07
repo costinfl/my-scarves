@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-10-15T07:34:35.689Z",
+  "fetchedAt": "2026-12-06T23:55:03.195Z",
   "version": 2,
   "entity": {
     "id": "Q2744247",
@@ -26,6 +26,16 @@
                 "numeric-id": 23444,
                 "id": "Q23444"
               }
+            }
+          }
+        }
+      ],
+      "P7361": [
+        {
+          "rank": "normal",
+          "mainsnak": {
+            "datavalue": {
+              "value": "64174"
             }
           }
         }

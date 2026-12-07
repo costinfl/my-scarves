@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q2270893 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q2270893 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T09:31:43.482Z",
+  "fetchedAt": "2026-12-06T23:50:31.251Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Erovnuli_Liga_2",
@@ -88,10 +88,6 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1996%E2%80%9397_Pirveli_Liga",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Pirveli_Liga",
       "kind": "season"
     },
     {

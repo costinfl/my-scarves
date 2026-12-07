@@ -123,7 +123,7 @@
     "name": "Juventus Stadium",
     "lat": 45.109594,
     "lon": 7.641247,
-    "capacity": 41689
+    "capacity": 41700
   },
   {
     "qid": "Q64858",
@@ -3908,6 +3908,13 @@
     "capacity": 8800
   },
   {
+    "qid": "Q1610381",
+    "name": "Herman Vanderpoortenstadion",
+    "lat": 51.144167,
+    "lon": 4.573611,
+    "capacity": 14538
+  },
+  {
     "qid": "Q1611857",
     "name": "Romssa Arena",
     "lat": 69.648872,
@@ -4666,7 +4673,7 @@
     "name": "Stade Marcel Tribut",
     "lat": 51.03555556,
     "lon": 2.39027778,
-    "capacity": 4200
+    "capacity": 4933
   },
   {
     "qid": "Q2325894",
@@ -5378,6 +5385,13 @@
     "capacity": 1500
   },
   {
+    "qid": "Q3495908",
+    "name": "Stade Yvan Georges",
+    "lat": 49.5625,
+    "lon": 5.53059,
+    "capacity": 4000
+  },
+  {
     "qid": "Q3496024",
     "name": "Stade Raoul-Barrière",
     "lat": 43.33633,
@@ -5566,6 +5580,13 @@
     "capacity": 25000
   },
   {
+    "qid": "Q3623304",
+    "name": "Bonchuk Stadium",
+    "lat": 42.275556,
+    "lon": 23.135556,
+    "capacity": 16050
+  },
+  {
     "qid": "Q3623321",
     "name": "Gradski Stadium",
     "lat": 43.848056,
@@ -5715,7 +5736,7 @@
   },
   {
     "qid": "Q4032454",
-    "name": "Bakcell Arena",
+    "name": "Neftçi Arena",
     "lat": 40.400163,
     "lon": 49.944019,
     "capacity": 15000
@@ -5838,11 +5859,24 @@
     "lon": 24.3225
   },
   {
+    "qid": "Q4355477",
+    "name": "Hristo Botev Stadium",
+    "lat": 42.86,
+    "lon": 25.319722,
+    "capacity": 14000
+  },
+  {
     "qid": "Q4355613",
     "name": "Panayot Volov Stadium",
     "lat": 43.276667,
     "lon": 26.944167,
     "capacity": 12000
+  },
+  {
+    "qid": "Q4356844",
+    "name": "Iskar Stadium",
+    "lat": 42.32222222,
+    "lon": 23.55916667
   },
   {
     "qid": "Q4366184",
@@ -7569,6 +7603,13 @@
     "capacity": 5000
   },
   {
+    "qid": "Q15242633",
+    "name": "Lokomotiv Stadium (Gorna Oryahovitsa)",
+    "lat": 43.13333333,
+    "lon": 25.7,
+    "capacity": 12000
+  },
+  {
     "qid": "Q15251379",
     "name": "Matija Gubec Stadium",
     "lat": 45.94890833,
@@ -7610,8 +7651,8 @@
   {
     "qid": "Q15831231",
     "name": "Nakhchivan City Stadium",
-    "lat": 39.20888889,
-    "lon": 45.41222222,
+    "lat": 39.219247222,
+    "lon": 45.413363888,
     "capacity": 12800
   },
   {
@@ -8107,6 +8148,12 @@
     "lon": 17.5926924
   },
   {
+    "qid": "Q25517915",
+    "name": "Maardu linnastaadion",
+    "lat": 59.479722222,
+    "lon": 25.022777777
+  },
+  {
     "qid": "Q26253987",
     "name": "Kolos Stadium",
     "lat": 49.985833333,
@@ -8516,6 +8563,12 @@
     "lat": 41.636611111,
     "lon": -0.901805555,
     "capacity": 43110
+  },
+  {
+    "qid": "Q139007600",
+    "name": "FK Transinvest stadium",
+    "lat": 54.8066,
+    "lon": 25.165
   },
   {
     "qid": "Q140038602",

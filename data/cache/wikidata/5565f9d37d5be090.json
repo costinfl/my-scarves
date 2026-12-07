@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q216022 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q216022 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-14T19:05:17.354Z",
+  "fetchedAt": "2026-12-06T23:23:28.535Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Belgian_Pro_League",
@@ -32,6 +32,34 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Belgian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1922%E2%80%9323_Belgian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1954%E2%80%9355_Belgian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1969%E2%80%9370_Belgian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1951%E2%80%9352_Belgian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1937%E2%80%9338_Belgian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1989%E2%80%9390_Belgian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1985%E2%80%9386_Belgian_First_Division",
       "kind": "season"
     },
     {
@@ -115,34 +143,6 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1922%E2%80%9323_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1954%E2%80%9355_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1969%E2%80%9370_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1951%E2%80%9352_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1937%E2%80%9338_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1989%E2%80%9390_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1985%E2%80%9386_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
       "article": "https://en.wikipedia.org/wiki/1907%E2%80%9308_Belgian_First_Division",
       "kind": "season"
     },
@@ -171,31 +171,67 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Belgian_First_Division_A",
+      "article": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Belgian_First_Division",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Belgian_Pro_League",
+      "article": "https://en.wikipedia.org/wiki/1981%E2%80%9382_Belgian_First_Division",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Belgian_First_Division_A",
+      "article": "https://en.wikipedia.org/wiki/1990%E2%80%9391_Belgian_First_Division",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Belgian_First_Division_A",
+      "article": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Belgian_Pro_League",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Belgian_First_Division_A",
+      "article": "https://en.wikipedia.org/wiki/1992%E2%80%9393_Belgian_First_Division",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Belgian_First_Division_A",
+      "article": "https://en.wikipedia.org/wiki/1972%E2%80%9373_Belgian_First_Division",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Belgian_First_Division_A",
+      "article": "https://en.wikipedia.org/wiki/2002%E2%80%9303_Belgian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1977%E2%80%9378_Belgian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1967%E2%80%9368_Belgian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1925%E2%80%9326_Belgian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1924%E2%80%9325_Belgian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1931%E2%80%9332_Belgian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1932%E2%80%9333_Belgian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1935%E2%80%9336_Belgian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1943%E2%80%9344_Belgian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1927%E2%80%9328_Belgian_First_Division",
       "kind": "season"
     },
     {
@@ -259,42 +295,6 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1943%E2%80%9344_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1977%E2%80%9378_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1967%E2%80%9368_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1925%E2%80%9326_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1924%E2%80%9325_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1931%E2%80%9332_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1932%E2%80%9333_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1927%E2%80%9328_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1935%E2%80%9336_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
       "article": "https://en.wikipedia.org/wiki/1934%E2%80%9335_Belgian_First_Division",
       "kind": "season"
     },
@@ -320,50 +320,6 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1962%E2%80%9363_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Belgian_Pro_League",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Belgian_Pro_League",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Belgian_Pro_League",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1981%E2%80%9382_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1990%E2%80%9391_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Belgian_Pro_League",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1992%E2%80%9393_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1972%E2%80%9373_Belgian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2002%E2%80%9303_Belgian_First_Division",
       "kind": "season"
     },
     {
@@ -408,6 +364,34 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1938%E2%80%9339_Belgian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Belgian_First_Division_A",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Belgian_Pro_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Belgian_First_Division_A",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Belgian_First_Division_A",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Belgian_First_Division_A",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Belgian_First_Division_A",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Belgian_First_Division_A",
       "kind": "season"
     },
     {
@@ -464,6 +448,22 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1961%E2%80%9362_Belgian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Belgian_Pro_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Belgian_Pro_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Belgian_Pro_League",
       "kind": "season"
     },
     {

@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=55.984800&lon=22.242400&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":172532650,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":702531603,\"lat\":\"55.9848470\",\"lon\":\"22.2425662\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.853284504458713e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Birutės g., Senamiestis, Telšiai, Telšių miesto seniūnija, Telšių rajono savivaldybė, Telšių apskritis, 87119, Lietuva\",\"address\":{\"road\":\"Birutės g.\",\"suburb\":\"Senamiestis\",\"town\":\"Telšiai\",\"county\":\"Telšių miesto seniūnija\",\"state_district\":\"Telšių rajono savivaldybė\",\"ISO3166-2-lvl5\":\"LT-51\",\"state\":\"Telšių apskritis\",\"ISO3166-2-lvl4\":\"LT-TE\",\"postcode\":\"87119\",\"country\":\"Lietuva\",\"country_code\":\"lt\"},\"boundingbox\":[\"55.9842779\",\"55.9853295\",\"22.2418490\",\"22.2432801\"]}",
+  "fetchedAt": "2026-12-06T23:55:39.582Z"
+}

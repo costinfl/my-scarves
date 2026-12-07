@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=56.568200&lon=9.037800&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":164047299,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":735336263,\"lat\":\"56.5682438\",\"lon\":\"9.0378927\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.503242542148497e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Engvej, Glattrup, Skive, Skive Kommune, Region Midtjylland, 7800, Danmark\",\"address\":{\"road\":\"Engvej\",\"suburb\":\"Glattrup\",\"town\":\"Skive\",\"municipality\":\"Skive Kommune\",\"state\":\"Region Midtjylland\",\"ISO3166-2-lvl4\":\"DK-82\",\"postcode\":\"7800\",\"country\":\"Danmark\",\"country_code\":\"dk\"},\"boundingbox\":[\"56.5676813\",\"56.5688062\",\"9.0369388\",\"9.0388472\"]}",
+  "fetchedAt": "2026-12-06T23:29:45.086Z"
+}

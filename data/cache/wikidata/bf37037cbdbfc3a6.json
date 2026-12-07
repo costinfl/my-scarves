@@ -1,10 +1,42 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q210836 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q210836 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T09:31:53.384Z",
+  "fetchedAt": "2026-12-06T23:52:45.619Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Besta_deild_karla",
       "kind": "league"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2010_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1977_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2006_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2007_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2009_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2008_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2004_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2005_%C3%9Arvalsdeild",
+      "kind": "season"
     },
     {
       "article": "https://en.wikipedia.org/wiki/1984_%C3%9Arvalsdeild",
@@ -36,38 +68,6 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1996_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2021_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2022_Besta_deild_karla",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2023_Besta_deild_karla",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2024_Besta_deild_karla",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2025_Besta_deild_karla",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2019_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2020_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2026_Besta_deild_karla",
       "kind": "season"
     },
     {
@@ -107,6 +107,74 @@
       "kind": "season"
     },
     {
+      "article": "https://en.wikipedia.org/wiki/2021_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2022_Besta_deild_karla",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2023_Besta_deild_karla",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2024_Besta_deild_karla",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2025_Besta_deild_karla",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2019_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2020_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2026_Besta_deild_karla",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1914_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1927_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1948_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1951_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1958_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1959_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1970_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1972_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2003_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
       "article": "https://en.wikipedia.org/wiki/1960_%C3%9Arvalsdeild",
       "kind": "season"
     },
@@ -136,94 +204,6 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1974_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2010_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1977_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2006_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2007_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2009_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2008_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2004_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2005_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1973_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1976_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1987_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1988_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1994_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2002_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1962_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1937_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1939_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1965_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1971_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1946_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1928_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1915_%C3%9Arvalsdeild",
       "kind": "season"
     },
     {
@@ -287,42 +267,6 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1914_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1927_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1948_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1951_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1958_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1959_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1970_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1972_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2003_%C3%9Arvalsdeild",
-      "kind": "season"
-    },
-    {
       "article": "https://en.wikipedia.org/wiki/1918_%C3%9Arvalsdeild",
       "kind": "season"
     },
@@ -380,6 +324,34 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1999_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1973_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1976_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1987_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1988_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1994_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2002_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1962_%C3%9Arvalsdeild",
       "kind": "season"
     },
     {
@@ -472,6 +444,34 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1929_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1937_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1939_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1965_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1971_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1946_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1928_%C3%9Arvalsdeild",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1915_%C3%9Arvalsdeild",
       "kind": "season"
     }
   ]

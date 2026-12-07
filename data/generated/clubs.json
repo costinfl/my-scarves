@@ -728,6 +728,25 @@
     "officialWebsite": "https://fcpyunik.am/"
   },
   {
+    "qid": "Q137212488",
+    "name": "FC Sardarapat",
+    "association": "ARM",
+    "leagues": [
+      {
+        "league": "Q237181",
+        "tier": 1,
+        "season": "2026-27"
+      },
+      {
+        "league": "Q2299810",
+        "tier": 2,
+        "season": "2026-27"
+      }
+    ],
+    "stadiumIds": [],
+    "officialWebsite": "https://www.sardarapatfc.am/fr/accueil/"
+  },
+  {
     "qid": "Q134937660",
     "name": "FC Syunik",
     "association": "ARM",
@@ -800,20 +819,6 @@
       "Q637116"
     ],
     "officialWebsite": "http://lafc.do.am/"
-  },
-  {
-    "qid": "Q137212488",
-    "name": "Sardarapat F. C.",
-    "association": "ARM",
-    "leagues": [
-      {
-        "league": "Q2299810",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
-    "stadiumIds": [],
-    "officialWebsite": "https://www.sardarapatfc.am/fr/accueil/"
   },
   {
     "qid": "Q2035348",
@@ -1360,7 +1365,8 @@
     ],
     "stadiumIds": [
       "Q15831231"
-    ]
+    ],
+    "officialWebsite": "https://anpfc.az/"
   },
   {
     "qid": "Q129315609",
@@ -1698,7 +1704,7 @@
   },
   {
     "qid": "Q132159651",
-    "name": "Imishli",
+    "name": "İmişli FK",
     "association": "AZE",
     "leagues": [
       {
@@ -2010,7 +2016,13 @@
     "qid": "Q1065328",
     "name": "F.C. Verbroedering Dender Eendracht Hekelgem",
     "association": "BEL",
-    "leagues": [],
+    "leagues": [
+      {
+        "league": "Q23925620",
+        "tier": 2,
+        "season": "2026-27"
+      }
+    ],
     "stadiumIds": [
       "Q2744854"
     ],
@@ -2020,13 +2032,7 @@
     "qid": "Q113884742",
     "name": "Jong Genk",
     "association": "BEL",
-    "leagues": [
-      {
-        "league": "Q23925620",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [
       "Q925654"
     ]
@@ -2046,6 +2052,20 @@
       "Q1057087"
     ],
     "officialWebsite": "http://www.beerschotwilrijk.be"
+  },
+  {
+    "qid": "Q2308515",
+    "name": "K. Patro Eisden Maasmechelen",
+    "association": "BEL",
+    "leagues": [
+      {
+        "league": "Q23925620",
+        "tier": 2,
+        "season": "2026-27"
+      }
+    ],
+    "stadiumIds": [],
+    "officialWebsite": "https://patroeisden.com/"
   },
   {
     "qid": "Q1423718",
@@ -2072,6 +2092,11 @@
         "league": "Q216022",
         "tier": 1,
         "season": "2026-27"
+      },
+      {
+        "league": "Q23925620",
+        "tier": 2,
+        "season": "2026-27"
       }
     ],
     "stadiumIds": [
@@ -2081,8 +2106,8 @@
     "logoFile": "KRC Genk Logo 2016.svg"
   },
   {
-    "qid": "Q1053917",
-    "name": "K.S.V. Roeselare",
+    "qid": "Q95183770",
+    "name": "K.S.C. Lokeren-Temse",
     "association": "BEL",
     "leagues": [
       {
@@ -2091,6 +2116,13 @@
         "season": "2026-27"
       }
     ],
+    "stadiumIds": []
+  },
+  {
+    "qid": "Q1053917",
+    "name": "K.S.V. Roeselare",
+    "association": "BEL",
+    "leagues": [],
     "stadiumIds": [
       "Q265477"
     ]
@@ -2136,6 +2168,11 @@
         "league": "Q216022",
         "tier": 1,
         "season": "2026-27"
+      },
+      {
+        "league": "Q23925620",
+        "tier": 2,
+        "season": "2026-27"
       }
     ],
     "stadiumIds": [
@@ -2163,6 +2200,16 @@
     "qid": "Q370206",
     "name": "KV Oostende",
     "association": "BEL",
+    "leagues": [],
+    "stadiumIds": [
+      "Q2639454"
+    ],
+    "officialWebsite": "http://www.kvo.be/"
+  },
+  {
+    "qid": "Q2313985",
+    "name": "Lierse Kempenzonen",
+    "association": "BEL",
     "leagues": [
       {
         "league": "Q23925620",
@@ -2171,9 +2218,9 @@
       }
     ],
     "stadiumIds": [
-      "Q2639454"
+      "Q1610381"
     ],
-    "officialWebsite": "http://www.kvo.be/"
+    "officialWebsite": "https://www.lierse.com/"
   },
   {
     "qid": "Q1668203",
@@ -2183,11 +2230,6 @@
       {
         "league": "Q216022",
         "tier": 1,
-        "season": "2026-27"
-      },
-      {
-        "league": "Q23925620",
-        "tier": 2,
         "season": "2026-27"
       }
     ],
@@ -2210,6 +2252,36 @@
     ],
     "officialWebsite": "https://ohleuven.com/",
     "logoFile": "Oud-Heverlee Löwen.svg"
+  },
+  {
+    "qid": "Q650917",
+    "name": "R.E. Virton",
+    "association": "BEL",
+    "leagues": [
+      {
+        "league": "Q23925620",
+        "tier": 2,
+        "season": "2026-27"
+      }
+    ],
+    "stadiumIds": [
+      "Q3495908"
+    ],
+    "officialWebsite": "https://revirton.be/"
+  },
+  {
+    "qid": "Q1347229",
+    "name": "R.F.C. de Liège",
+    "association": "BEL",
+    "leagues": [
+      {
+        "league": "Q23925620",
+        "tier": 2,
+        "season": "2026-27"
+      }
+    ],
+    "stadiumIds": [],
+    "officialWebsite": "https://fcliege.be/"
   },
   {
     "qid": "Q187528",
@@ -2308,21 +2380,15 @@
     "qid": "Q291937",
     "name": "Royale Union Tubize-Braine",
     "association": "BEL",
-    "leagues": [
-      {
-        "league": "Q23925620",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [
       "Q2110834"
     ],
     "officialWebsite": "https://www.rutb.be/"
   },
   {
-    "qid": "Q20979061",
-    "name": "RWDM Brussels",
+    "qid": "Q114056326",
+    "name": "RSCA Futures",
     "association": "BEL",
     "leagues": [
       {
@@ -2331,6 +2397,14 @@
         "season": "2026-27"
       }
     ],
+    "stadiumIds": [],
+    "officialWebsite": "https://www.rsca.be/fr/teams/futures"
+  },
+  {
+    "qid": "Q20979061",
+    "name": "RWDM Brussels",
+    "association": "BEL",
+    "leagues": [],
     "stadiumIds": [],
     "officialWebsite": "https://www.rwdm.brussels/",
     "logoFile": "Rwdmolenbeek.svg"
@@ -2371,6 +2445,16 @@
     "qid": "Q115476719",
     "name": "SL16 FC",
     "association": "BEL",
+    "leagues": [],
+    "stadiumIds": [
+      "Q959934",
+      "Q17620899"
+    ]
+  },
+  {
+    "qid": "Q2456491",
+    "name": "Sporting Hasselt",
+    "association": "BEL",
     "leagues": [
       {
         "league": "Q23925620",
@@ -2378,10 +2462,8 @@
         "season": "2026-27"
       }
     ],
-    "stadiumIds": [
-      "Q959934",
-      "Q17620899"
-    ]
+    "stadiumIds": [],
+    "officialWebsite": "https://www.sportinghasselt.be/"
   },
   {
     "qid": "Q509170",
@@ -3193,7 +3275,8 @@
     "stadiumIds": [
       "Q384834"
     ],
-    "logoFile": "ФК Арсенал Дзяржынск.gif"
+    "logoFile": "ФК Арсенал Дзяржынск.gif",
+    "officialWebsite": "https://fcarsenal.by/"
   },
   {
     "qid": "Q90922797",
@@ -3680,13 +3763,7 @@
     "qid": "Q414625",
     "name": "Akademik Sofia",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [
       "Q4700079"
     ],
@@ -3712,26 +3789,14 @@
     "qid": "Q2741487",
     "name": "F.C. Pirin Razlog",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": []
   },
   {
     "qid": "Q5423724",
     "name": "F.C. Sozopol",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [
       "Q20036684"
     ],
@@ -3741,13 +3806,7 @@
     "qid": "Q5423737",
     "name": "F.C. Vitosha Bistritsa",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [
       "Q39046436"
     ],
@@ -3773,13 +3832,7 @@
     "qid": "Q1136989",
     "name": "FC Bansko",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [],
     "officialWebsite": "https://fcbansko.com"
   },
@@ -3787,19 +3840,20 @@
     "qid": "Q16827963",
     "name": "FC Botev Galabovo",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [],
     "officialWebsite": "http://botev-galabovo.com"
   },
   {
     "qid": "Q2301724",
     "name": "FC Chavdar Etropole",
+    "association": "BUL",
+    "leagues": [],
+    "stadiumIds": []
+  },
+  {
+    "qid": "Q21181106",
+    "name": "FC Chernomorets 1919 Burgas",
     "association": "BUL",
     "leagues": [
       {
@@ -3808,7 +3862,8 @@
         "season": "2026-27"
       }
     ],
-    "stadiumIds": []
+    "stadiumIds": [],
+    "officialWebsite": "http://www.chernomoretz1919.com/"
   },
   {
     "qid": "Q26223027",
@@ -3843,6 +3898,19 @@
     "officialWebsite": "https://fcdunav.eu/"
   },
   {
+    "qid": "Q119729112",
+    "name": "FC Fratria",
+    "association": "BUL",
+    "leagues": [
+      {
+        "league": "Q797414",
+        "tier": 2,
+        "season": "2026-27"
+      }
+    ],
+    "stadiumIds": []
+  },
+  {
     "qid": "Q5765870",
     "name": "FC Hebar 1918",
     "association": "BUL",
@@ -3862,26 +3930,14 @@
     "qid": "Q28405132",
     "name": "FC Kariana Erden",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": []
   },
   {
     "qid": "Q12297389",
     "name": "FC Levski Karlovo",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [],
     "logoFile": "FK Levski Karlovo (logo).svg"
   },
@@ -3902,8 +3958,8 @@
     "officialWebsite": "http://lokomotivsofia.bg"
   },
   {
-    "qid": "Q3658328",
-    "name": "FC Malesh Mikrevo",
+    "qid": "Q2591893",
+    "name": "FC Lokomotiv Gorna Oryahovitsa",
     "association": "BUL",
     "leagues": [
       {
@@ -3912,19 +3968,23 @@
         "season": "2026-27"
       }
     ],
+    "stadiumIds": [
+      "Q15242633"
+    ],
+    "officialWebsite": "http://lokomotivgo.com/"
+  },
+  {
+    "qid": "Q3658328",
+    "name": "FC Malesh Mikrevo",
+    "association": "BUL",
+    "leagues": [],
     "stadiumIds": []
   },
   {
     "qid": "Q12297401",
     "name": "FC Oborishte",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [],
     "officialWebsite": "http://fcoborishte.com/"
   },
@@ -3948,13 +4008,7 @@
     "qid": "Q5423722",
     "name": "FC Slivnishki Geroy",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": []
   },
   {
@@ -3990,8 +4044,8 @@
     "officialWebsite": "https://ofkvihren.com"
   },
   {
-    "qid": "Q1389002",
-    "name": "Neftochimic Burgas 1986",
+    "qid": "Q2965871",
+    "name": "FC Yantra",
     "association": "BUL",
     "leagues": [
       {
@@ -4000,6 +4054,17 @@
         "season": "2026-27"
       }
     ],
+    "stadiumIds": [
+      "Q4355477"
+    ],
+    "officialWebsite": "http://fcyantragabrovo.com/gabrovo/",
+    "logoFile": "Logo Yantra.png"
+  },
+  {
+    "qid": "Q1389002",
+    "name": "Neftochimic Burgas 1986",
+    "association": "BUL",
+    "leagues": [],
     "stadiumIds": [
       "Q1806793"
     ]
@@ -4024,13 +4089,7 @@
     "qid": "Q610456",
     "name": "OFC Sliven 2000",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [
       "Q1058669"
     ],
@@ -4040,13 +4099,7 @@
     "qid": "Q3888015",
     "name": "PFC Belite orli Pleven",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [
       "Q4882949"
     ]
@@ -4065,20 +4118,14 @@
     "stadiumIds": [
       "Q303387"
     ],
-    "officialWebsite": "http://www.beroe.bg/",
+    "officialWebsite": "https://beroeclub.com",
     "logoFile": "BeroeLogo.png"
   },
   {
     "qid": "Q4961901",
     "name": "PFC Brestnik 1948",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [
       "Q4892310"
     ],
@@ -4088,13 +4135,7 @@
     "qid": "Q7119066",
     "name": "PFC Chavdar Byala Slatina",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [],
     "officialWebsite": "http://pfcchavdar.tk/"
   },
@@ -4119,13 +4160,7 @@
     "qid": "Q1136977",
     "name": "PFC Chernomorets Pomorie",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [
       "Q389625"
     ],
@@ -4168,7 +4203,13 @@
     "qid": "Q762017",
     "name": "PFC Dobrudzha Dobrich",
     "association": "BUL",
-    "leagues": [],
+    "leagues": [
+      {
+        "league": "Q797414",
+        "tier": 2,
+        "season": "2026-27"
+      }
+    ],
     "stadiumIds": [
       "Q5309428",
       "Q27795907"
@@ -4178,13 +4219,7 @@
     "qid": "Q1578815",
     "name": "PFC Kaliakra Kavarna",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [
       "Q15234685"
     ]
@@ -4210,13 +4245,7 @@
     "qid": "Q20718277",
     "name": "PFC Litex Lovech II",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [
       "Q1541269"
     ],
@@ -4226,13 +4255,7 @@
     "qid": "Q1868622",
     "name": "PFC Lokomotiv Mezdra",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [
       "Q851679"
     ],
@@ -4282,8 +4305,8 @@
     "officialWebsite": "http://www.ludogorets.com/all_news.php"
   },
   {
-    "qid": "Q7119073",
-    "name": "PFC Minyor Radnevo",
+    "qid": "Q1520817",
+    "name": "PFC Marek Dupnitsa",
     "association": "BUL",
     "leagues": [
       {
@@ -4292,6 +4315,17 @@
         "season": "2026-27"
       }
     ],
+    "stadiumIds": [
+      "Q3623304"
+    ],
+    "officialWebsite": "https://marek1915.com",
+    "logoFile": "Marekold3.png"
+  },
+  {
+    "qid": "Q7119073",
+    "name": "PFC Minyor Radnevo",
+    "association": "BUL",
+    "leagues": [],
     "stadiumIds": []
   },
   {
@@ -4327,8 +4361,8 @@
     "officialWebsite": "https://ofcnesebar.com"
   },
   {
-    "qid": "Q2684577",
-    "name": "PFC Shumen 2010",
+    "qid": "Q2034147",
+    "name": "PFC Rilski Sportist Samokov",
     "association": "BUL",
     "leagues": [
       {
@@ -4337,6 +4371,16 @@
         "season": "2026-27"
       }
     ],
+    "stadiumIds": [
+      "Q4356844"
+    ],
+    "officialWebsite": "https://pfcrilskisportist.com"
+  },
+  {
+    "qid": "Q2684577",
+    "name": "PFC Shumen 2010",
+    "association": "BUL",
+    "leagues": [],
     "stadiumIds": [
       "Q4355613"
     ],
@@ -4379,13 +4423,7 @@
     "qid": "Q1388695",
     "name": "PFC Svetkavitsa",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [
       "Q5277416"
     ],
@@ -4411,13 +4449,7 @@
     "qid": "Q3625019",
     "name": "POFC Rakovski",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [],
     "officialWebsite": "https://fkrakovski.com"
   },
@@ -4425,13 +4457,7 @@
     "qid": "Q2238669",
     "name": "Septemvri Simitli",
     "association": "BUL",
-    "leagues": [
-      {
-        "league": "Q797414",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": []
   },
   {
@@ -5221,7 +5247,7 @@
       }
     ],
     "stadiumIds": [],
-    "officialWebsite": "https://www.pacomonia.com/"
+    "officialWebsite": "https://o29m.com"
   },
   {
     "qid": "Q17442894",
@@ -7964,7 +7990,9 @@
         "season": "2026-27"
       }
     ],
-    "stadiumIds": [],
+    "stadiumIds": [
+      "Q25517915"
+    ],
     "officialWebsite": "http://www.fcmaardu.ee/"
   },
   {
@@ -9111,7 +9139,7 @@
     "stadiumIds": [
       "Q2325881"
     ],
-    "officialWebsite": "http://www.usldunkerque.com"
+    "officialWebsite": "https://www.usldunkerque.com/"
   },
   {
     "qid": "Q212269",
@@ -11072,6 +11100,21 @@
     "officialWebsite": "https://www.olympiacos.org"
   },
   {
+    "qid": "Q25535620",
+    "name": "P.A.S. Pyrgos",
+    "association": "GRE",
+    "leagues": [
+      {
+        "league": "Q63980269",
+        "tier": 2,
+        "season": "2026-27"
+      }
+    ],
+    "stadiumIds": [
+      "Q7263521"
+    ]
+  },
+  {
     "qid": "Q4122219",
     "name": "Panathinaikos F.C.",
     "association": "GRE",
@@ -11151,21 +11194,6 @@
       "Q1141292"
     ],
     "officialWebsite": "https://www.paokfc.gr"
-  },
-  {
-    "qid": "Q25535620",
-    "name": "PAS Pyrgos 1968",
-    "association": "GRE",
-    "leagues": [
-      {
-        "league": "Q63980269",
-        "tier": 2,
-        "season": "2026-27"
-      }
-    ],
-    "stadiumIds": [
-      "Q7263521"
-    ]
   },
   {
     "qid": "Q43375974",
@@ -14413,7 +14441,13 @@
     "qid": "Q1735177",
     "name": "Kaspii Aqtau",
     "association": "KAZ",
-    "leagues": [],
+    "leagues": [
+      {
+        "league": "Q326422",
+        "tier": 1,
+        "season": "2026-27"
+      }
+    ],
     "stadiumIds": [
       "Q8070634"
     ],
@@ -15143,7 +15177,9 @@
         "season": "2026-27"
       }
     ],
-    "stadiumIds": [],
+    "stadiumIds": [
+      "Q139007600"
+    ],
     "officialWebsite": "https://fktransinvest.lt"
   },
   {
@@ -16023,6 +16059,11 @@
         "league": "Q384531",
         "tier": 1,
         "season": "2026-27"
+      },
+      {
+        "league": "Q370184",
+        "tier": 2,
+        "season": "2026-27"
       }
     ],
     "stadiumIds": [
@@ -16107,6 +16148,19 @@
     "officialWebsite": "http://www.fc-sheriff.com/"
   },
   {
+    "qid": "Q125843692",
+    "name": "FC Stăuceni",
+    "association": "MDA",
+    "leagues": [
+      {
+        "league": "Q370184",
+        "tier": 2,
+        "season": "2026-27"
+      }
+    ],
+    "stadiumIds": []
+  },
+  {
     "qid": "Q127923053",
     "name": "FC Vulturii Cutezători",
     "association": "MDA",
@@ -16186,6 +16240,11 @@
       {
         "league": "Q384531",
         "tier": 1,
+        "season": "2026-27"
+      },
+      {
+        "league": "Q370184",
+        "tier": 2,
         "season": "2026-27"
       }
     ],
@@ -17138,13 +17197,7 @@
     "qid": "Q1164490",
     "name": "FK Jedinstvo Bijelo Polje",
     "association": "MNE",
-    "leagues": [
-      {
-        "league": "Q271271",
-        "tier": 1,
-        "season": "2026-27"
-      }
-    ],
+    "leagues": [],
     "stadiumIds": [
       "Q5591983"
     ]
@@ -17199,6 +17252,11 @@
     "name": "FK Otrant",
     "association": "MNE",
     "leagues": [
+      {
+        "league": "Q271271",
+        "tier": 1,
+        "season": "2026-27"
+      },
       {
         "league": "Q325597",
         "tier": 2,

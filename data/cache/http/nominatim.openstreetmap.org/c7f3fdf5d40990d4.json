@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=44.153836&lon=17.788272&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":65770728,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":970036983,\"lat\":\"44.1538545\",\"lon\":\"17.7882871\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":6.363546196684242e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"325 Brdska Brigada, Stari Vitez, Vitez, Općina Vitez, Srednjobosanski kanton / Županija Središnja Bosna, Federacija Bosne i Hercegovine, 72250, Bosna i Hercegovina / Босна и Херцеговина\",\"address\":{\"road\":\"325 Brdska Brigada\",\"quarter\":\"Stari Vitez\",\"city_district\":\"Vitez\",\"town\":\"Vitez\",\"municipality\":\"Općina Vitez\",\"state_district\":\"Srednjobosanski kanton / Županija Središnja Bosna\",\"state\":\"Federacija Bosne i Hercegovine\",\"ISO3166-2-lvl4\":\"BA-BIH\",\"postcode\":\"72250\",\"country\":\"Bosna i Hercegovina / Босна и Херцеговина\",\"country_code\":\"ba\"},\"boundingbox\":[\"44.1532982\",\"44.1544108\",\"17.7875411\",\"17.7890331\"]}",
+  "fetchedAt": "2026-12-06T23:29:46.492Z"
+}

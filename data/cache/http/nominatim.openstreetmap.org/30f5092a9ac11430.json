@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=64.075833&lon=-21.938611&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":273019766,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":477754510,\"lat\":\"64.0757824\",\"lon\":\"-21.9383457\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.745708400087003e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Bæjarhraun, Hafnarfjarðarkaupstaður, Höfuðborgarsvæðið, 220, Ísland\",\"address\":{\"road\":\"Bæjarhraun\",\"town\":\"Hafnarfjarðarkaupstaður\",\"ISO3166-2-lvl6\":\"IS-HAF\",\"state_district\":\"Höfuðborgarsvæðið\",\"ISO3166-2-lvl5\":\"IS-1\",\"postcode\":\"220\",\"country\":\"Ísland\",\"country_code\":\"is\"},\"boundingbox\":[\"64.0752303\",\"64.0763345\",\"-21.9397847\",\"-21.9369068\"]}",
+  "fetchedAt": "2026-12-06T23:55:46.384Z"
+}

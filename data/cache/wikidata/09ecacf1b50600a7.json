@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q155965 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q155965 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T07:31:51.161Z",
+  "fetchedAt": "2026-12-06T23:24:35.670Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Cypriot_First_Division",
@@ -72,6 +72,42 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1968%E2%80%9369_Cypriot_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Cypriot_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1950%E2%80%9351_Cypriot_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Cypriot_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1957%E2%80%9358_Cypriot_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1952%E2%80%9353_Cypriot_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1977%E2%80%9378_Cypriot_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1976%E2%80%9377_Cypriot_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1980%E2%80%9381_Cypriot_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1961%E2%80%9362_Cypriot_First_Division",
       "kind": "season"
     },
     {
@@ -179,39 +215,35 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2009%E2%80%9310_Cypriot_First_Division",
+      "article": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Cypriot_First_Division",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1950%E2%80%9351_Cypriot_First_Division",
+      "article": "https://en.wikipedia.org/wiki/2000%E2%80%9301_Cypriot_First_Division",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Cypriot_First_Division",
+      "article": "https://en.wikipedia.org/wiki/2001%E2%80%9302_Cypriot_First_Division",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1957%E2%80%9358_Cypriot_First_Division",
+      "article": "https://en.wikipedia.org/wiki/1997%E2%80%9398_Cypriot_First_Division",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1952%E2%80%9353_Cypriot_First_Division",
+      "article": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Cypriot_First_Division",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1977%E2%80%9378_Cypriot_First_Division",
+      "article": "https://en.wikipedia.org/wiki/1934%E2%80%9335_Cypriot_First_Division",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1976%E2%80%9377_Cypriot_First_Division",
+      "article": "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cypriot_First_Division",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1980%E2%80%9381_Cypriot_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1961%E2%80%9362_Cypriot_First_Division",
+      "article": "https://en.wikipedia.org/wiki/1940%E2%80%9341_Cypriot_First_Division",
       "kind": "season"
     },
     {
@@ -244,58 +276,6 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1970%E2%80%9371_Cypriot_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Cypriot_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Cypriot_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Cypriot_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Cypriot_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Cypriot_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Cypriot_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2000%E2%80%9301_Cypriot_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2001%E2%80%9302_Cypriot_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1997%E2%80%9398_Cypriot_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2008%E2%80%9309_Cypriot_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1934%E2%80%9335_Cypriot_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1937%E2%80%9338_Cypriot_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1940%E2%80%9341_Cypriot_First_Division",
       "kind": "season"
     },
     {
@@ -360,6 +340,26 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Cypriot_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Cypriot_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Cypriot_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Cypriot_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Cypriot_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Cypriot_First_Division",
       "kind": "season"
     }
   ]

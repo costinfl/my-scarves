@@ -1,106 +1,10 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q732721 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q732721 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-15T07:30:44.121Z",
+  "fetchedAt": "2026-12-06T23:52:35.653Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_II",
       "kind": "league"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1964_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1965_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1960%E2%80%9361_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1961%E2%80%9362_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1962%E2%80%9363_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1963_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1959%E2%80%9360_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1955_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1956_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1957_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1957%E2%80%9358_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1958%E2%80%9359_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1954_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1952_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1912%E2%80%9313_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1951_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1950_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1947%E2%80%9348_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1948%E2%80%9349_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1949%E2%80%9350_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1946%E2%80%9347_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1909%E2%80%9310_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1910%E2%80%9311_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1911%E2%80%9312_Nemzeti_Bajnoks%C3%A1g_II",
-      "kind": "season"
     },
     {
       "article": "https://en.wikipedia.org/wiki/1906_Nemzeti_Bajnoks%C3%A1g_II",
@@ -264,6 +168,102 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1945_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1964_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1965_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1960%E2%80%9361_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1961%E2%80%9362_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1962%E2%80%9363_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1963_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1959%E2%80%9360_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1955_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1956_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1957_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1957%E2%80%9358_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1958%E2%80%9359_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1954_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1952_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1912%E2%80%9313_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1951_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1950_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1947%E2%80%9348_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1948%E2%80%9349_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1949%E2%80%9350_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1946%E2%80%9347_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1909%E2%80%9310_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1910%E2%80%9311_Nemzeti_Bajnoks%C3%A1g_II",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1911%E2%80%9312_Nemzeti_Bajnoks%C3%A1g_II",
       "kind": "season"
     },
     {

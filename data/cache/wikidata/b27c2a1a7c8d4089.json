@@ -1,6 +1,6 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q194052 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q194052 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-14T19:05:01.180Z",
+  "fetchedAt": "2026-12-06T23:53:10.330Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_B",
@@ -9,6 +9,42 @@
     {
       "article": "https://en.wikipedia.org/wiki/Serie_B",
       "kind": "league"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1946%E2%80%9347_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1952%E2%80%9353_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1956%E2%80%9357_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1958%E2%80%9359_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1949%E2%80%9350_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1953%E2%80%9354_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1971%E2%80%9372_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1950%E2%80%9351_Serie_B",
+      "kind": "season"
     },
     {
       "article": "https://en.wikipedia.org/wiki/1947%E2%80%9348_Serie_B",
@@ -48,78 +84,6 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1974%E2%80%9375_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1946%E2%80%9347_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1952%E2%80%9353_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1956%E2%80%9357_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1958%E2%80%9359_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1949%E2%80%9350_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1953%E2%80%9354_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1971%E2%80%9372_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2010%E2%80%9311_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1950%E2%80%9351_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_B",
       "kind": "season"
     },
     {
@@ -163,6 +127,42 @@
       "kind": "season"
     },
     {
+      "article": "https://en.wikipedia.org/wiki/1936%E2%80%9337_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1937%E2%80%9338_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1938%E2%80%9339_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1942%E2%80%9343_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1932%E2%80%9333_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1929%E2%80%9330_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1930%E2%80%9331_Serie_B",
+      "kind": "season"
+    },
+    {
       "article": "https://en.wikipedia.org/wiki/1948%E2%80%9349_Serie_B",
       "kind": "season"
     },
@@ -199,39 +199,31 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1936%E2%80%9337_Serie_B",
+      "article": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Serie_B",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1937%E2%80%9338_Serie_B",
+      "article": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Serie_B",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1938%E2%80%9339_Serie_B",
+      "article": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Serie_B",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1942%E2%80%9343_Serie_B",
+      "article": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Serie_B",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1998%E2%80%9399_Serie_B",
+      "article": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Serie_B",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2006%E2%80%9307_Serie_B",
+      "article": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Serie_B",
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1932%E2%80%9333_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1929%E2%80%9330_Serie_B",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1930%E2%80%9331_Serie_B",
+      "article": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Serie_B",
       "kind": "season"
     },
     {
@@ -371,10 +363,6 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Serie_B",
-      "kind": "season"
-    },
-    {
       "article": "https://en.wikipedia.org/wiki/1993%E2%80%9394_Serie_B",
       "kind": "season"
     },
@@ -392,6 +380,18 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/1997%E2%80%9398_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2016%E2%80%9317_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Serie_B",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_B",
       "kind": "season"
     }
   ]
