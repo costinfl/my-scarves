@@ -1,5 +1,5 @@
 import { noEnrichment, type Enrichment } from './catalog.ts';
-import type { Association, Club, LeagueImportResult, LeagueInfo, Stadium } from './types.ts';
+import type { Association, Club, LeagueImportResult, LeagueInfo, Pack, Scarf, Stadium } from './types.ts';
 
 export interface CoverageInput {
   season: string;
@@ -9,10 +9,13 @@ export interface CoverageInput {
   stadiums: Stadium[];
   report: Record<string, LeagueImportResult[]>;
   enrichment?: Enrichment;
+  /** My collection, to list clubs that stay on the site only because I own a scarf of them or put them in a pack. */
+  scarves?: Scarf[];
+  packs?: Pack[];
 }
 
 /** Markdown coverage report: one row per association, then per-league detail for review. */
-export function coverageMarkdown({ season, associations, leagues, clubs, stadiums, report, enrichment = noEnrichment }: CoverageInput): string {
+export function coverageMarkdown({ season, associations, leagues, clubs, stadiums, report, enrichment = noEnrichment, scarves = [], packs = [] }: CoverageInput): string {
   const stadiumById = new Map(stadiums.map((s) => [s.qid, s]));
   const current = clubs.filter((c) => c.leagues.some((m) => m.season === season));
   // Wikidata's venue first; the Wikipedia infobox ground only when Wikidata has none.
@@ -113,6 +116,30 @@ export function coverageMarkdown({ season, associations, leagues, clubs, stadium
     if (typeof home === 'string') issues.push(`- ${c.association} ${c.name} (${c.qid}): plays abroad, home association ${home}`);
     else if (Array.isArray(home)) issues.push(`- ${c.association} ${c.name} (${c.qid}): located in several countries (${home.join(', ')}); home left unset`);
   }
+  out.push('', ...keptOutsideLeagues({ season, clubs, scarves, packs }))
   out.push('', '## To review', '', ...(issues.length ? issues.sort() : ['Nothing.']), '');
   return out.join('\n');
+}
+
+/**
+ * Clubs I keep a scarf or a pack entry for that have no tier 1/2 membership this season (relegated, folded,
+ * merged, renamed). The catalogue keeps them under their latest known league, so nothing is lost; this list
+ * is where a season refresh shows me which ones to look at. Club QIDs unknown to the import are listed too.
+ */
+export function keptOutsideLeagues({ season, clubs, scarves, packs }: { season: string; clubs: Club[]; scarves: Scarf[]; packs: Pack[] }): string[] {
+  const byQid = new Map(clubs.map((c) => [c.qid, c]));
+  const wanted = new Map<string, string[]>();
+  for (const s of scarves) wanted.set(s.clubQid, [...(wanted.get(s.clubQid) ?? []), 'scarf']);
+  for (const p of packs) for (const q of p.clubs) wanted.set(q, [...(wanted.get(q) ?? []), `pack "${p.name}"`]);
+  const lines: string[] = [];
+  for (const [q, why] of [...wanted].sort(([a], [b]) => Number(a.slice(1)) - Number(b.slice(1)))) {
+    const c = byQid.get(q);
+    const reason = [...new Set(why)].join(', ');
+    if (!c) lines.push(`- ${q}: not in the imported clubs at all (${reason})`);
+    else if (!c.leagues.some((m) => m.season === season)) {
+      const last = c.leagues.map((m) => m.season).sort().at(-1);
+      lines.push(`- ${c.association} ${c.name} (${q}): not in tier 1/2 in ${season}${last ? `, last seen ${last}` : ''} (${reason})`);
+    }
+  }
+  return ['## Kept outside tier 1/2', '', 'Clubs I own a scarf of or put in a pack that are not in a tier 1/2 league this season. They stay on the site; nothing is lost.', '', ...(lines.length ? lines : ['None.'])];
 }

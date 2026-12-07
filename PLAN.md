@@ -77,6 +77,10 @@ progress stats ("37 of N"), responsive, offline-capable.
   Welsh clubs in England, Liechtenstein in Switzerland, Monaco in France, Russia, associations with no real tier 2.
 - P6 Phone admin page: add or edit scarves via a fine-grained GitHub token (this repo only, kept in the browser),
   committing through the GitHub API; backup/export; yearly season-refresh job.
+  Season refresh: built. `import.yml` runs on 15 Aug, 15 Sep and 15 Oct (the new season's lists appear on Wikidata and
+  Wikipedia a few weeks after it starts), takes all associations in sequential batches on one branch and opens one PR.
+  A run without changes opens no PR. Manual runs accept `ALL` and are batched the same way.
+  Clubs I own a scarf of that left tier 1/2 stay on the site and are listed under "Kept outside tier 1/2" in the report.
 
 ## 8. Risks and open items
 - Wikidata coverage is uneven for tier-2 clubs. If P118 is sparse, fall back to Wikipedia season pages.
@@ -85,3 +89,33 @@ progress stats ("37 of N"), responsive, offline-capable.
 - Repo visibility: free Pages needs a public repo, so photos and trademarked logos are public. Decision needed.
 - Repo size: resize every photo, keep photos under about 300 MB in total.
 - Edits go live about a minute after a push.
+## 9. Backlog (not built yet)
+Roughly in the order I would build them. Ask before starting one.
+
+### "Other clubs": clubs outside tier 1/2 that I still want in the catalogue
+Scenario: a club is not in the leagues the import covers, but I own a scarf of it or want it listed.
+It fell out of the leagues (relegated, bankrupt, split, merged, no longer exists), or was never in them:
+- Gloria Buzău: a 2007-08 scarf (the Bunica season, the arranged match against Steaua).
+- FC United of Manchester and Fleetwood Town (EFL League Two): I support them, but those leagues are not imported.
+- Brescia, the club Hagi played for, which no longer exists as it was.
+
+Idea:
+- A third kind of league, "Other clubs", per association (working name; "Outside tier 1/2" or "Elsewhere" are alternatives).
+  Clubs in it are not touched by the season import, so the refresh can never drop them.
+- `data/manual/other-clubs.json` is my list: club name + association (+ optional Wikidata QID when the name is ambiguous).
+  The pipeline never writes there.
+- `npm run add-club -- "Fleetwood Town" ENG` finds the club on Wikidata/Wikipedia (the Wikidata QID stays the key), checks that
+  it is a football club, and writes its details (name, stadium, logo, colours, blurb as `draft`) to `data/generated/`,
+  through the same enrich stages as the other clubs. Only Wikidata/Wikipedia data, nothing invented.
+- Runs on demand when I add a name to the list (workflow, opens a data PR like the import), and the season refresh calls it
+  for the clubs listed under "Kept outside tier 1/2" in its report.
+- Until it has run, the club shows on the page as "pending update" with the name only; the scarf and photos are never lost.
+- Open questions: how to show a defunct club (years active, successor), whether a club can be in both an imported league
+  and "Other clubs" (no: the imported league wins), and what happens to a scarf when the QID of a merged club changes.
+
+### Other ideas
+- Collection backup/export (the rest of P6): one download with `scarves.json` and the photos.
+- "Next to get" suggestions from packs, countries and gaps.
+- Install and offline use on the phone.
+- Rivalries on the club page; badge timeline.
+- Rename scarf ids; edit scarves from the CLI; fallback for decoding very large photos.
