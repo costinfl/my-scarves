@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=44.376750&lon=26.203917&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":61017629,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":696079539,\"lat\":\"44.3766453\",\"lon\":\"26.2037478\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":0.3592022808514427,\"addresstype\":\"leisure\",\"name\":\"Stadionul Inter Gaz\",\"display_name\":\"Stadionul Inter Gaz, Strada Leordeni, Leordeni, Popești-Leordeni, Ilfov, 077160, România\",\"address\":{\"leisure\":\"Stadionul Inter Gaz\",\"road\":\"Strada Leordeni\",\"suburb\":\"Leordeni\",\"village\":\"Leordeni\",\"town\":\"Popești-Leordeni\",\"county\":\"Ilfov\",\"ISO3166-2-lvl4\":\"RO-IF\",\"postcode\":\"077160\",\"country\":\"România\",\"country_code\":\"ro\"},\"boundingbox\":[\"44.3760768\",\"44.3772137\",\"26.2031150\",\"26.2043806\"]}",
+  "fetchedAt": "2026-12-07T00:11:10.930Z"
+}

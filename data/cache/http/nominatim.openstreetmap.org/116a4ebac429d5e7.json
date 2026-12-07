@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=54.719700&lon=-5.800280&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":275073139,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":40351151,\"lat\":\"54.7197132\",\"lon\":\"-5.8002861\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.690775921258896e-05,\"addresstype\":\"leisure\",\"name\":\"Belfast Loughshore Hotel Arena\",\"display_name\":\"Belfast Loughshore Hotel Arena, Taylor's Avenue, Barn, Carrickfergus, Mid and East Antrim District, County Antrim, Northern Ireland / Tuaisceart Éireann, BT38 7DP, United Kingdom\",\"address\":{\"leisure\":\"Belfast Loughshore Hotel Arena\",\"road\":\"Taylor's Avenue\",\"suburb\":\"Barn\",\"town\":\"Carrickfergus\",\"municipality\":\"Mid and East Antrim District\",\"ISO3166-2-lvl7\":\"GB-MEA\",\"county\":\"County Antrim\",\"state\":\"Northern Ireland / Tuaisceart Éireann\",\"ISO3166-2-lvl4\":\"GB-NIR\",\"postcode\":\"BT38 7DP\",\"country\":\"United Kingdom\",\"country_code\":\"gb\"},\"boundingbox\":[\"54.7192595\",\"54.7201667\",\"-5.8012267\",\"-5.7993454\"]}",
+  "fetchedAt": "2026-12-07T00:10:55.557Z"
+}

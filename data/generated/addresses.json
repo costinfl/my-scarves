@@ -727,6 +727,10 @@
     "text": "Junácka, 831 03 Bratislava",
     "osmUrl": "https://www.openstreetmap.org/way/881762781"
   },
+  "Q392306": {
+    "text": "Cesta olympionikov, 974 01 Banská Bystrica",
+    "osmUrl": "https://www.openstreetmap.org/relation/11840991"
+  },
   "Q392308": {
     "text": "Björnsonova, 080 01 Prešov",
     "osmUrl": "https://www.openstreetmap.org/way/1383625551"
@@ -1539,6 +1543,10 @@
     "text": "Stadiono g. 2, 02106 Vilnius",
     "osmUrl": "https://www.openstreetmap.org/way/8591790"
   },
+  "Q968244": {
+    "text": "Rua Professor Egas Moniz, 4795-080 Aves",
+    "osmUrl": "https://www.openstreetmap.org/way/828183932"
+  },
   "Q970178": {
     "text": "Ljubljanska cesta / Strada di Ljubljana, 6000 Koper / Capodistria",
     "osmUrl": "https://www.openstreetmap.org/way/200133728"
@@ -2147,6 +2155,10 @@
     "text": "Bahariye Caddesi, 38170 Melikgazi",
     "osmUrl": "https://www.openstreetmap.org/way/866949532"
   },
+  "Q1507977": {
+    "text": "Akhisar Caddesi, 45020 Şehzadeler",
+    "osmUrl": "https://www.openstreetmap.org/way/501040115"
+  },
   "Q1509390": {
     "text": "Мерседес-Центр, MD-5727 Tiraspolul Nou",
     "osmUrl": "https://www.openstreetmap.org/way/536613998"
@@ -2166,6 +2178,10 @@
   "Q1528840": {
     "text": "აკაკი ხორავას ქუჩა, 4600 ქუთაისი",
     "osmUrl": "https://www.openstreetmap.org/way/1182005186"
+  },
+  "Q1532041": {
+    "text": "Strada Parcului, 420035 Bistrița",
+    "osmUrl": "https://www.openstreetmap.org/way/344412642"
   },
   "Q1535592": {
     "text": "U Viktorie, 120 09 Praha",
@@ -2210,6 +2226,10 @@
   "Q1565485": {
     "text": "Włodzimierza Smolarka, 92-230 Łódź",
     "osmUrl": "https://www.openstreetmap.org/way/483116885"
+  },
+  "Q1568614": {
+    "text": "Genetaleden, 151 65 Södertälje",
+    "osmUrl": "https://www.openstreetmap.org/way/110379390"
   },
   "Q1569166": {
     "text": "Via Antonio Gramsci, 52100 La Pace",
@@ -2262,6 +2282,10 @@
   "Q1637255": {
     "text": "Rowanhill Place, KA1 1UN Kilmarnock",
     "osmUrl": "https://www.openstreetmap.org/way/116475823"
+  },
+  "Q1638077": {
+    "text": "Карађорђев трг, 23101 Зрењанин",
+    "osmUrl": "https://www.openstreetmap.org/way/663220322"
   },
   "Q1649384": {
     "text": "Bulevar Ivice Osima, 71000 Sarajevo",
@@ -2583,6 +2607,10 @@
     "text": "улица Серышева, 680028 Хабаровск",
     "osmUrl": "https://www.openstreetmap.org/way/188014390"
   },
+  "Q2074256": {
+    "text": "Çeşmeli Sokak, 14500 Bolu Merkez",
+    "osmUrl": "https://www.openstreetmap.org/way/199535306"
+  },
   "Q2075609": {
     "text": "შოთა რუსთაველის ქუჩა, 3900 სამტრედია",
     "osmUrl": "https://www.openstreetmap.org/way/233363775"
@@ -2759,6 +2787,10 @@
     "text": "Wiosenna, 15-323 Białystok",
     "osmUrl": "https://www.openstreetmap.org/way/60413560"
   },
+  "Q2499385": {
+    "text": "вулиця Фріца Гленца, 88017 Ужгород",
+    "osmUrl": "https://www.openstreetmap.org/way/227141155"
+  },
   "Q2499412": {
     "text": "Չեխովի փողոց, 0039 Երևան",
     "osmUrl": "https://www.openstreetmap.org/way/405984685"
@@ -2898,6 +2930,10 @@
   "Q2986461": {
     "text": "Кенесары көшесі 14, 010000 Астана",
     "osmUrl": "https://www.openstreetmap.org/way/503596292"
+  },
+  "Q2993138": {
+    "text": "Холодноярська вулиця, 49000 Дніпро",
+    "osmUrl": "https://www.openstreetmap.org/way/262402653"
   },
   "Q3059095": {
     "text": "Avenida Doutor José Pontes, 2720-454 São Brás",
@@ -3707,9 +3743,17 @@
     "text": "Inni í Dal, 210 Sandur",
     "osmUrl": "https://www.openstreetmap.org/way/497911997"
   },
+  "Q6039076": {
+    "text": "Poyraz Sokak, 34893 Pendik",
+    "osmUrl": "https://www.openstreetmap.org/way/547282935"
+  },
   "Q6045919": {
     "text": "Fatih Sultan Mehmet Bulvarı, 43030 Kütahya Merkez",
     "osmUrl": "https://www.openstreetmap.org/way/316893655"
+  },
+  "Q6047639": {
+    "text": "Yiğitler Sokağı, 10200 Bandırma",
+    "osmUrl": "https://www.openstreetmap.org/way/145360305"
   },
   "Q6083752": {
     "text": "Camino de la Hoya de Tejedores, 02006 Albacete",
@@ -3754,6 +3798,10 @@
   "Q6416328": {
     "text": "הירדן, 1103106 קרית שמונה",
     "osmUrl": "https://www.openstreetmap.org/way/580466863"
+  },
+  "Q6427922": {
+    "text": "Обрада Радивојевића, 11550 Лазаревац",
+    "osmUrl": "https://www.openstreetmap.org/way/284562248"
   },
   "Q6428584": {
     "text": "Πανόρμου, 691 00 Κομοτηνή",
@@ -3814,6 +3862,10 @@
   "Q6744485": {
     "text": "Nyíri Ferenc utca, 2700 Cegléd",
     "osmUrl": "https://www.openstreetmap.org/way/237116962"
+  },
+  "Q6770953": {
+    "text": "Garryowen Road, Limerick",
+    "osmUrl": "https://www.openstreetmap.org/way/1433645085"
   },
   "Q6773214": {
     "text": "Pjazza Madonna ta' Pompei, MXK 1412 Marsaxlokk",
@@ -4023,6 +4075,10 @@
     "text": "Kollárova, 258 01 Vlašim",
     "osmUrl": "https://www.openstreetmap.org/way/256144491"
   },
+  "Q7596313": {
+    "text": "Бањичка, 31103 Градска општина Ужице",
+    "osmUrl": "https://www.openstreetmap.org/way/165356597"
+  },
   "Q7596318": {
     "text": "Ježdovečka ulica 3B, 10250 Lučko",
     "osmUrl": "https://www.openstreetmap.org/way/776264049"
@@ -4091,6 +4147,10 @@
     "text": "Strada Frații Neumann, 310399 Arad",
     "osmUrl": "https://www.openstreetmap.org/way/849731689"
   },
+  "Q7596400": {
+    "text": "Strada Leordeni, 077160 Popești-Leordeni",
+    "osmUrl": "https://www.openstreetmap.org/way/696079539"
+  },
   "Q7596404": {
     "text": "Strada Traian Lalescu, 410424 Oradea",
     "osmUrl": "https://www.openstreetmap.org/way/433060015"
@@ -4146,6 +4206,14 @@
   "Q7664532": {
     "text": "Kossuth Lajos sugárút, 6724 Szeged",
     "osmUrl": "https://www.openstreetmap.org/way/96704051"
+  },
+  "Q7670493": {
+    "text": "2633, 985 52 Ružiná",
+    "osmUrl": "https://www.openstreetmap.org/way/7346423"
+  },
+  "Q7690231": {
+    "text": "Taylor's Avenue, BT38 7DP Carrickfergus",
+    "osmUrl": "https://www.openstreetmap.org/way/40351151"
   },
   "Q7699089": {
     "text": "ილია ჭავჭავაძის ქუჩა, 5500 ჭიათურა",
@@ -4335,6 +4403,10 @@
     "text": "Івана Ткаченка вулиця, 83062 Донецьк",
     "osmUrl": "https://www.openstreetmap.org/way/113717223"
   },
+  "Q12157157": {
+    "text": "Колонківська вулиця, 50031 Кривий Ріг",
+    "osmUrl": "https://www.openstreetmap.org/way/30839902"
+  },
   "Q12279167": {
     "text": "бул. Беломорски, 6600 Кърджали",
     "osmUrl": "https://www.openstreetmap.org/way/146910693"
@@ -4438,6 +4510,10 @@
   "Q15217986": {
     "text": "Մարշալ Բաբաջանյանի փողոց, 0040 Երևան",
     "osmUrl": "https://www.openstreetmap.org/way/475605311"
+  },
+  "Q15221997": {
+    "text": "ул. \"Живко Брајковски\", 1230 Гостивар",
+    "osmUrl": "https://www.openstreetmap.org/way/86097594"
   },
   "Q15228765": {
     "text": "Harbour Highway, BT40 3EU Larne",
@@ -4627,6 +4703,10 @@
     "text": "Kerkük Caddesi, 54000 Adapazarı",
     "osmUrl": "https://www.openstreetmap.org/way/1268642439"
   },
+  "Q17778488": {
+    "text": "Magnar Isaksens vei 1, 6514 Kristiansund",
+    "osmUrl": "https://www.openstreetmap.org/node/4134871473"
+  },
   "Q18125190": {
     "text": "Leoforos Kyriakou Matsi, 7102 Αραδίππου",
     "osmUrl": "https://www.openstreetmap.org/way/281855321"
@@ -4699,6 +4779,10 @@
     "text": "שיטה, 7135287 לוד",
     "osmUrl": "https://www.openstreetmap.org/way/83461696"
   },
+  "Q20713389": {
+    "text": "Ffordd Llaneilian, LL29 8UN Old Colwyn",
+    "osmUrl": "https://www.openstreetmap.org/way/87718347"
+  },
   "Q20736911": {
     "text": "Käskynhaltijantie 11, 00640 Helsinki",
     "osmUrl": "https://www.openstreetmap.org/way/30410445"
@@ -4714,6 +4798,10 @@
   "Q20987674": {
     "text": "Երիտասարդության փողոց, 2501 Չարենցավան",
     "osmUrl": "https://www.openstreetmap.org/way/1081174306"
+  },
+  "Q20988336": {
+    "text": "Prof. Dr. Necmettin Erbakan Bulvarı, 21050 Kayapınar",
+    "osmUrl": "https://www.openstreetmap.org/way/674429982"
   },
   "Q20988339": {
     "text": "1411/4. Sokak, 35060 Bornova",
@@ -4895,6 +4983,10 @@
     "text": "Qara Qarayev küç., 0116 Masazır",
     "osmUrl": "https://www.openstreetmap.org/way/844406465"
   },
+  "Q51316938": {
+    "text": "вулиця Лисенка, 31200 Волочиськ",
+    "osmUrl": "https://www.openstreetmap.org/way/560451328"
+  },
   "Q55074091": {
     "text": "Paxton Terrace, N17 0FH London",
     "osmUrl": "https://www.openstreetmap.org/node/12595913181"
@@ -4931,9 +5023,17 @@
     "text": "Smærugøta, 826 Trongisvágur",
     "osmUrl": "https://www.openstreetmap.org/node/4227817891"
   },
+  "Q65220595": {
+    "text": "1040. Sokak, 06300 Keçiören",
+    "osmUrl": "https://www.openstreetmap.org/way/355400921"
+  },
   "Q66566716": {
     "text": "Smiltenes tehnikums - Mēri - Lobērģi, LV-4729 Smiltene",
     "osmUrl": "https://www.openstreetmap.org/way/812815677"
+  },
+  "Q72284933": {
+    "text": "949. Sokak, 34230 Esenler",
+    "osmUrl": "https://www.openstreetmap.org/way/498796917"
   },
   "Q73438091": {
     "text": "Stadthallestraße, 3300 Amstetten",
@@ -4967,6 +5067,10 @@
     "text": "Semerkand Sokağı, 34766 Ümraniye",
     "osmUrl": "https://www.openstreetmap.org/way/395918110"
   },
+  "Q98603296": {
+    "text": "Myrdalsvegen, 5118 Bergen",
+    "osmUrl": "https://www.openstreetmap.org/node/11728105075"
+  },
   "Q99194551": {
     "text": "Via della Vigna, 33054 Lignano Sabbiadoro",
     "osmUrl": "https://www.openstreetmap.org/way/178082150"
@@ -4978,6 +5082,18 @@
   "Q105834123": {
     "text": "КХ-61, 161200 Түркістан",
     "osmUrl": "https://www.openstreetmap.org/way/1012341133"
+  },
+  "Q106633421": {
+    "text": "Marsh Lane, CH6 5PJ Flint",
+    "osmUrl": "https://www.openstreetmap.org/way/59109888"
+  },
+  "Q108414747": {
+    "text": "Фрушкогорска, 24300 Бачка Топола",
+    "osmUrl": "https://www.openstreetmap.org/way/376176821"
+  },
+  "Q109256863": {
+    "text": "Okurlar Caddesi, 34510 Esenyurt",
+    "osmUrl": "https://www.openstreetmap.org/way/315614036"
   },
   "Q109452443": {
     "text": "Çorum-Ankara yolu, 19100 Yaydiğin",
@@ -4994,6 +5110,10 @@
   "Q109652707": {
     "text": "Stolarska, 05-827 Grodzisk Mazowiecki",
     "osmUrl": "https://www.openstreetmap.org/way/42802413"
+  },
+  "Q109652716": {
+    "text": "Милоша Поцерца, 15300 Лозница",
+    "osmUrl": "https://www.openstreetmap.org/way/1250756947"
   },
   "Q110135553": {
     "text": "Лисец, 1040 Скопје",
@@ -5027,6 +5147,14 @@
     "text": "Muuseumi tee 7, 51009 Tartu linn",
     "osmUrl": "https://www.openstreetmap.org/way/1003277403"
   },
+  "Q121891235": {
+    "text": "вулиця Зелені Луки, 03084 Золочівська сільська громада",
+    "osmUrl": "https://www.openstreetmap.org/way/1420326526"
+  },
+  "Q122418128": {
+    "text": "Краља Петра првог, 16000 Лесковац",
+    "osmUrl": "https://www.openstreetmap.org/way/1201608829"
+  },
   "Q123246078": {
     "text": "Nowa Bukowa 1, 40-803 Katowice",
     "osmUrl": "https://www.openstreetmap.org/node/13031765832"
@@ -5038,6 +5166,14 @@
   "Q123885906": {
     "text": "M-18, 71340 Olovo",
     "osmUrl": "https://www.openstreetmap.org/way/295491275"
+  },
+  "Q124683250": {
+    "text": "Винахідницька вулиця, 36013 Полтава",
+    "osmUrl": "https://www.openstreetmap.org/way/124905785"
+  },
+  "Q126003232": {
+    "text": "вулиця Мисківська, 16122 Кудрівка",
+    "osmUrl": "https://www.openstreetmap.org/way/216402410"
   },
   "Q129980668": {
     "text": "Stadion köz, 4400 Nyíregyháza",

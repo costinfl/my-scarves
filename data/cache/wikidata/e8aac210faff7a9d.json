@@ -1,58 +1,10 @@
 {
   "query": "SELECT ?article ?kind WHERE {\n  { ?season wdt:P3450 wd:Q353508 . ?article schema:about ?season ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"season\" AS ?kind) }\n  UNION\n  { ?article schema:about wd:Q353508 ; schema:isPartOf <https://en.wikipedia.org/> . BIND(\"league\" AS ?kind) }\n}",
-  "fetchedAt": "2026-10-14T19:06:15.920Z",
+  "fetchedAt": "2026-12-07T00:07:21.844Z",
   "rows": [
     {
       "article": "https://en.wikipedia.org/wiki/Norwegian_First_Division",
       "kind": "league"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1974_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2002_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2003_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2004_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2012_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2005_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2006_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2007_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2008_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2009_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2010_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/2013_Norwegian_First_Division",
-      "kind": "season"
     },
     {
       "article": "https://en.wikipedia.org/wiki/2001_Norwegian_First_Division",
@@ -111,11 +63,63 @@
       "kind": "season"
     },
     {
+      "article": "https://en.wikipedia.org/wiki/1984_Norwegian_Second_Division",
+      "kind": "season"
+    },
+    {
       "article": "https://en.wikipedia.org/wiki/1985_Norwegian_Second_Division",
       "kind": "season"
     },
     {
       "article": "https://en.wikipedia.org/wiki/1993_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/1974_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2002_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2003_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2004_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2012_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2005_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2006_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2007_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2008_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2009_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2010_Norwegian_First_Division",
+      "kind": "season"
+    },
+    {
+      "article": "https://en.wikipedia.org/wiki/2013_Norwegian_First_Division",
       "kind": "season"
     },
     {
@@ -163,7 +167,7 @@
       "kind": "season"
     },
     {
-      "article": "https://en.wikipedia.org/wiki/1984_Norwegian_Second_Division",
+      "article": "https://en.wikipedia.org/wiki/1968_Norwegian_Second_Division",
       "kind": "season"
     },
     {
@@ -216,10 +220,6 @@
     },
     {
       "article": "https://en.wikipedia.org/wiki/2026_Norwegian_First_Division",
-      "kind": "season"
-    },
-    {
-      "article": "https://en.wikipedia.org/wiki/1968_Norwegian_Second_Division",
       "kind": "season"
     },
     {

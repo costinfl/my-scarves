@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=48.435556&lon=35.005556&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":191963926,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":262402653,\"lat\":\"48.4356746\",\"lon\":\"35.0055326\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":6.80086976424356e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Холодноярська вулиця, Чечелівський район, Дніпро, Дніпровська міська громада, Дніпровський район, Дніпропетровська область, 49000, Україна\",\"address\":{\"road\":\"Холодноярська вулиця\",\"suburb\":\"Чечелівський район\",\"city\":\"Дніпро\",\"municipality\":\"Дніпровська міська громада\",\"district\":\"Дніпровський район\",\"state\":\"Дніпропетровська область\",\"ISO3166-2-lvl4\":\"UA-12\",\"postcode\":\"49000\",\"country\":\"Україна\",\"country_code\":\"ua\"},\"boundingbox\":[\"48.4351710\",\"48.4361781\",\"35.0049999\",\"35.0060661\"]}",
+  "fetchedAt": "2026-12-07T00:11:06.921Z"
+}

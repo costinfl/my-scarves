@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=45.386769&lon=20.398686&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":65040109,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":663220322,\"lat\":\"45.3867431\",\"lon\":\"20.3986910\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":6.31029221026477e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Карађорђев трг, МЗ Центар, Зрењанин, Град Зрењанин, Средњобанатски управни округ, Војводина, 23101, Србија\",\"address\":{\"road\":\"Карађорђев трг\",\"quarter\":\"МЗ Центар\",\"city\":\"Зрењанин\",\"municipality\":\"Град Зрењанин\",\"county\":\"Средњобанатски управни округ\",\"ISO3166-2-lvl6\":\"RS-02\",\"province\":\"Војводина\",\"ISO3166-2-lvl4\":\"RS-VO\",\"postcode\":\"23101\",\"country\":\"Србија\",\"country_code\":\"rs\"},\"boundingbox\":[\"45.3861994\",\"45.3872873\",\"20.3979174\",\"20.3994653\"]}",
+  "fetchedAt": "2026-12-07T00:11:21.235Z"
+}

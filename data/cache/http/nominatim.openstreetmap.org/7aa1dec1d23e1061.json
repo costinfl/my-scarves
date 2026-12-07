@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=40.338100&lon=27.984800&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":62766901,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":145360305,\"lat\":\"40.3382400\",\"lon\":\"27.9848581\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.339360646977977e-05,\"addresstype\":\"leisure\",\"name\":\"17 Eylül Stadyumu\",\"display_name\":\"17 Eylül Stadyumu, Yiğitler Sokağı, Konaktur, 600 Evler Mahallesi, Bandırma, Balıkesir, Marmara Bölgesi, 10200, Türkiye\",\"address\":{\"leisure\":\"17 Eylül Stadyumu\",\"road\":\"Yiğitler Sokağı\",\"quarter\":\"Konaktur\",\"suburb\":\"600 Evler Mahallesi\",\"town\":\"Bandırma\",\"province\":\"Balıkesir\",\"ISO3166-2-lvl4\":\"TR-10\",\"region\":\"Marmara Bölgesi\",\"postcode\":\"10200\",\"country\":\"Türkiye\",\"country_code\":\"tr\"},\"boundingbox\":[\"40.3376076\",\"40.3388730\",\"27.9841226\",\"27.9855927\"]}",
+  "fetchedAt": "2026-12-07T00:10:48.779Z"
+}

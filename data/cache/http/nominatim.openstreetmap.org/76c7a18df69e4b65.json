@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=47.993611&lon=33.435833&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":203487169,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":30839902,\"lat\":\"47.9938737\",\"lon\":\"33.4362022\",\"category\":\"leisure\",\"type\":\"stadium\",\"place_rank\":30,\"importance\":6.476157778281862e-05,\"addresstype\":\"leisure\",\"name\":\"КЗРК\",\"display_name\":\"КЗРК, Колонківська вулиця, Собачівка, Покровський район, Кривий Ріг, Криворізька міська громада, Криворізький район, Дніпропетровська область, 50031, Україна\",\"address\":{\"leisure\":\"КЗРК\",\"road\":\"Колонківська вулиця\",\"quarter\":\"Собачівка\",\"borough\":\"Покровський район\",\"city\":\"Кривий Ріг\",\"municipality\":\"Криворізька міська громада\",\"district\":\"Криворізький район\",\"state\":\"Дніпропетровська область\",\"ISO3166-2-lvl4\":\"UA-12\",\"postcode\":\"50031\",\"country\":\"Україна\",\"country_code\":\"ua\"},\"boundingbox\":[\"47.9931523\",\"47.9945365\",\"33.4353180\",\"33.4370393\"]}",
+  "fetchedAt": "2026-12-07T00:11:13.086Z"
+}

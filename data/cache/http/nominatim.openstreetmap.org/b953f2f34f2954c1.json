@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=44.383864&lon=20.266086&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":63819415,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":284562248,\"lat\":\"44.3838497\",\"lon\":\"20.2663184\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":0.28779482241276744,\"addresstype\":\"leisure\",\"name\":\"Стадион ФК Колубара\",\"display_name\":\"Стадион ФК Колубара, Обрада Радивојевића, Стадион, Лазаревац, Градска општина Лазаревац, Град Београд, Централна Србија, 11550, Србија\",\"address\":{\"leisure\":\"Стадион ФК Колубара\",\"road\":\"Обрада Радивојевића\",\"neighbourhood\":\"Стадион\",\"town\":\"Лазаревац\",\"city\":\"Градска општина Лазаревац\",\"county\":\"Град Београд\",\"ISO3166-2-lvl6\":\"RS-00\",\"province\":\"Централна Србија\",\"postcode\":\"11550\",\"country\":\"Србија\",\"country_code\":\"rs\"},\"boundingbox\":[\"44.3833444\",\"44.3843551\",\"20.2658079\",\"20.2668291\"]}",
+  "fetchedAt": "2026-12-07T00:10:56.704Z"
+}

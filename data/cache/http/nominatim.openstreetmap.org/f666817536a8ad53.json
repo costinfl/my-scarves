@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=50.324499&lon=30.649855&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":191793918,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":1420326526,\"lat\":\"50.3244175\",\"lon\":\"30.6499063\",\"category\":\"leisure\",\"type\":\"stadium\",\"place_rank\":30,\"importance\":5.000152590214416e-05,\"addresstype\":\"leisure\",\"name\":\"Стадіон ФК \\\"Лівий Берег\\\"\",\"display_name\":\"Стадіон ФК \\\"Лівий Берег\\\", вулиця Зелені Луки, Зелені Луки, Золочівська сільська громада, Бориспільський район, Київська область, 03084, Україна\",\"address\":{\"leisure\":\"Стадіон ФК \\\"Лівий Берег\\\"\",\"road\":\"вулиця Зелені Луки\",\"allotments\":\"Зелені Луки\",\"municipality\":\"Золочівська сільська громада\",\"district\":\"Бориспільський район\",\"state\":\"Київська область\",\"ISO3166-2-lvl4\":\"UA-32\",\"postcode\":\"03084\",\"country\":\"Україна\",\"country_code\":\"ua\"},\"boundingbox\":[\"50.3238440\",\"50.3249664\",\"30.6489146\",\"30.6508958\"]}",
+  "fetchedAt": "2026-12-07T00:11:15.393Z"
+}

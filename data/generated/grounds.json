@@ -1,10 +1,24 @@
 {
+  "Q118919": {
+    "qid": "Q109256863",
+    "name": "Esenyurt Necmi Kadıoğlu Stadium",
+    "lon": 28.697777777,
+    "lat": 41.024166666,
+    "source": "https://en.wikipedia.org/wiki/Ey%C3%BCpspor"
+  },
   "Q212119": {
     "qid": "Q19401452",
     "name": "Stadium Perica-Pero Pavlović",
     "lon": 17.682576,
     "lat": 43.061883,
     "source": "https://en.wikipedia.org/wiki/NK_GO%C5%A0K_Gabela"
+  },
+  "Q217607": {
+    "qid": "Q98603296",
+    "name": "Åsane Arena",
+    "lon": 5.314611111,
+    "lat": 60.469638888,
+    "source": "https://en.wikipedia.org/wiki/%C3%85sane_Fotball"
   },
   "Q239624": {
     "qid": "Q12333481",
@@ -34,6 +48,14 @@
     "lon": 14.415416944,
     "lat": 35.896611111,
     "source": "https://en.wikipedia.org/wiki/Bir%C5%BCebbu%C4%A1a_St._Peter's_F.C."
+  },
+  "Q496190": {
+    "qid": "Q17778488",
+    "name": "Kristiansund Stadion",
+    "lon": 7.719222222,
+    "lat": 63.125,
+    "capacity": 4444,
+    "source": "https://en.wikipedia.org/wiki/Kristiansund_BK"
   },
   "Q536651": {
     "qid": "Q135110334",
@@ -65,12 +87,50 @@
     "lat": 47.5565,
     "source": "https://en.wikipedia.org/wiki/Tatab%C3%A1nyai_SC"
   },
+  "Q806415": {
+    "qid": "Q6047639",
+    "name": "17 Eylül Stadium",
+    "lon": 27.9848,
+    "lat": 40.3381,
+    "source": "https://en.wikipedia.org/wiki/Band%C4%B1rmaspor"
+  },
+  "Q828297": {
+    "qid": "Q108414747",
+    "name": "TSC Arena",
+    "lon": 19.627244,
+    "lat": 45.815822,
+    "source": "https://en.wikipedia.org/wiki/FK_TSC"
+  },
   "Q867882": {
     "qid": "Q12336593",
     "name": "Lerpytter Stadion",
     "lon": 8.70209,
     "lat": 56.9688,
     "source": "https://en.wikipedia.org/wiki/Thisted_FC"
+  },
+  "Q869907": {
+    "qid": "Q668606",
+    "name": "Stade Olympique de la Pontaise",
+    "lon": 6.625,
+    "lat": 46.534,
+    "capacity": 50000,
+    "source": "https://en.wikipedia.org/wiki/FC_Stade_Lausanne_Ouchy"
+  },
+  "Q891679": {
+    "qid": "Q2074256",
+    "name": "Bolu Atatürk Stadium",
+    "lon": 31.6069,
+    "lat": 40.736,
+    "capacity": 9000,
+    "source": "https://en.wikipedia.org/wiki/Boluspor"
+  },
+  "Q921158": {
+    "qid": "Q392309",
+    "name": "Štadión FC ViOn",
+    "lon": 18.403889,
+    "lat": 48.399167,
+    "capacity": 4000,
+    "source": "https://en.wikipedia.org/wiki/KFC_Kom%C3%A1rno"
   },
   "Q925973": {
     "qid": "Q15694367",
@@ -96,6 +156,20 @@
     "capacity": 4000,
     "source": "https://en.wikipedia.org/wiki/Cegl%C3%A9di_VSE"
   },
+  "Q1231804": {
+    "qid": "Q20988336",
+    "name": "Diyarbakır Stadium",
+    "lon": 40.12,
+    "lat": 37.942,
+    "source": "https://en.wikipedia.org/wiki/Amed_S.F.K."
+  },
+  "Q1347349": {
+    "qid": "Q6039076",
+    "name": "Pendik Stadium",
+    "lon": 29.22766455,
+    "lat": 40.887957601,
+    "source": "https://en.wikipedia.org/wiki/Pendikspor"
+  },
   "Q1388798": {
     "qid": "Q1474452",
     "name": "Skonto Stadium",
@@ -103,6 +177,13 @@
     "lat": 56.961372,
     "capacity": 8087,
     "source": "https://en.wikipedia.org/wiki/FK_Auda"
+  },
+  "Q1536956": {
+    "qid": "Q65220595",
+    "name": "Ankara Aktepe Stadium",
+    "lon": 32.88073889,
+    "lat": 39.99915833,
+    "source": "https://en.wikipedia.org/wiki/Ankara_Ke%C3%A7i%C3%B6reng%C3%BCc%C3%BC_S.K."
   },
   "Q1552445": {
     "qid": "Q25346119",
@@ -142,12 +223,35 @@
     "lat": 48.115159,
     "source": "https://en.wikipedia.org/wiki/SKU_Amstetten"
   },
+  "Q2479641": {
+    "qid": "Q20713389",
+    "name": "Llanelian Road",
+    "lon": -3.6997,
+    "lat": 53.2822,
+    "source": "https://en.wikipedia.org/wiki/Colwyn_Bay_F.C."
+  },
+  "Q2541808": {
+    "qid": "Q7690231",
+    "name": "Taylors Avenue",
+    "lon": -5.80028,
+    "lat": 54.7197,
+    "capacity": 5000,
+    "source": "https://en.wikipedia.org/wiki/Carrick_Rangers_F.C."
+  },
   "Q2647768": {
     "qid": "Q86752109",
     "name": "Leiknisvöllur",
     "lon": -21.819444444,
     "lat": 64.1025,
     "source": "https://en.wikipedia.org/wiki/Leiknir_Reykjav%C3%ADk"
+  },
+  "Q2662732": {
+    "qid": "Q6427922",
+    "name": "Kolubara Stadium",
+    "lon": 20.266086111,
+    "lat": 44.383863888,
+    "capacity": 2000,
+    "source": "https://en.wikipedia.org/wiki/FK_Kolubara"
   },
   "Q3052343": {
     "qid": "Q20736911",
@@ -157,6 +261,21 @@
     "capacity": 2200,
     "source": "https://en.wikipedia.org/wiki/PK-35_(men)"
   },
+  "Q3063273": {
+    "qid": "Q478000",
+    "name": "Rajko Mitić Stadium",
+    "lon": 20.464722222,
+    "lat": 44.783333333,
+    "capacity": 55538,
+    "source": "https://en.wikipedia.org/wiki/RFK_Grafi%C4%8Dar_Beograd"
+  },
+  "Q3073748": {
+    "qid": "Q106633421",
+    "name": "Cae-y-Castell",
+    "lon": -3.125777777,
+    "lat": 53.249166666,
+    "source": "https://en.wikipedia.org/wiki/Flint_Town_United_F.C."
+  },
   "Q3737204": {
     "qid": "Q4423910",
     "name": "Sloka",
@@ -164,6 +283,14 @@
     "lat": 56.9495911,
     "capacity": 2800,
     "source": "https://en.wikipedia.org/wiki/FK_Kauguri_J%C5%ABrmala"
+  },
+  "Q4863629": {
+    "qid": "Q109652716",
+    "name": "Lagator Stadium",
+    "lon": 19.230742111,
+    "lat": 44.539212305,
+    "capacity": 8030,
+    "source": "https://en.wikipedia.org/wiki/FK_Loznica"
   },
   "Q5424880": {
     "qid": "Q123663199",
@@ -187,6 +314,21 @@
     "lat": 59.382458,
     "source": "https://en.wikipedia.org/wiki/FC_N%C3%B5mme_United"
   },
+  "Q5426131": {
+    "qid": "Q122418128",
+    "name": "Dubočica Stadium",
+    "lon": 21.959828,
+    "lat": 42.99017,
+    "source": "https://en.wikipedia.org/wiki/GFK_Dubo%C4%8Dica"
+  },
+  "Q5426189": {
+    "qid": "Q7596313",
+    "name": "Stadion Krčagovo",
+    "lon": 19.852582,
+    "lat": 43.849482,
+    "capacity": 1500,
+    "source": "https://en.wikipedia.org/wiki/FK_Jedinstvo_Putevi"
+  },
   "Q6453430": {
     "qid": "Q2923539",
     "name": "Brahenkenttä",
@@ -195,6 +337,14 @@
     "capacity": 1200,
     "source": "https://en.wikipedia.org/wiki/K%C3%A4pyl%C3%A4n_Pallo"
   },
+  "Q6715606": {
+    "qid": "Q7670493",
+    "name": "TJ Baník Stadium",
+    "lon": 19.55,
+    "lat": 48.4333,
+    "capacity": 1200,
+    "source": "https://en.wikipedia.org/wiki/MFK_Zvolen"
+  },
   "Q12050697": {
     "qid": "Q544985",
     "name": "Městský fotbalový stadion Srbská",
@@ -202,6 +352,13 @@
     "lat": 49.227162,
     "capacity": 12550,
     "source": "https://en.wikipedia.org/wiki/SK_Artis_Brno"
+  },
+  "Q12106319": {
+    "qid": "Q51316938",
+    "name": "Yunist Stadium, Volochysk",
+    "lon": 26.209893,
+    "lat": 49.53987,
+    "source": "https://en.wikipedia.org/wiki/FC_Ahrobiznes_Volochysk"
   },
   "Q12175012": {
     "qid": "Q239295",
@@ -226,6 +383,27 @@
     "lat": 55.9367,
     "capacity": 3000,
     "source": "https://en.wikipedia.org/wiki/FA_%C5%A0iauliai"
+  },
+  "Q17070649": {
+    "qid": "Q15221997",
+    "name": "Gradski stadion Gostivar",
+    "lon": 20.901447483,
+    "lat": 41.791345629,
+    "capacity": 1000,
+    "source": "https://en.wikipedia.org/wiki/KF_Arsimi"
+  },
+  "Q18411460": {
+    "qid": "Q1507977",
+    "name": "Manisa 19 Mayıs Stadium",
+    "lon": 27.4396,
+    "lat": 38.6233,
+    "capacity": 16597,
+    "source": "https://en.wikipedia.org/wiki/Manisa_F.K."
+  },
+  "Q18539440": {
+    "qid": "Q28230311",
+    "name": "Stadionul Dumitru Mătărău",
+    "source": "https://en.wikipedia.org/wiki/CSL_%C8%98tef%C4%83ne%C8%99ti"
   },
   "Q20439445": {
     "qid": "Q60785621",
@@ -272,6 +450,29 @@
     "capacity": 4500,
     "source": "https://en.wikipedia.org/wiki/FC_Dinamo-2_Minsk"
   },
+  "Q25436464": {
+    "qid": "Q2993138",
+    "name": "Stadium Meteor",
+    "lon": 35.005556,
+    "lat": 48.435556,
+    "capacity": 24381,
+    "source": "https://en.wikipedia.org/wiki/FC_VPK-Ahro_Shevchenkivka"
+  },
+  "Q30962897": {
+    "qid": "Q2499385",
+    "name": "Avanhard Stadium, Uzhhorod",
+    "lon": 22.276389,
+    "lat": 48.623611,
+    "capacity": 12000,
+    "source": "https://en.wikipedia.org/wiki/FC_Uzhhorod"
+  },
+  "Q31192116": {
+    "qid": "Q72284933",
+    "name": "Esenler Stadium",
+    "lon": 28.880007021,
+    "lat": 41.053887873,
+    "source": "https://en.wikipedia.org/wiki/Esenler_Erokspor"
+  },
   "Q31198354": {
     "qid": "Q2728139",
     "name": "Gradski Vrt Stadium",
@@ -288,12 +489,51 @@
     "capacity": 2580,
     "source": "https://en.wikipedia.org/wiki/FK_Be1"
   },
+  "Q33501180": {
+    "qid": "Q392306",
+    "name": "SNP Stadium",
+    "lon": 19.131503,
+    "lat": 48.731947,
+    "capacity": 10000,
+    "source": "https://en.wikipedia.org/wiki/MFK_Dukla_Bansk%C3%A1_Bystrica"
+  },
+  "Q54877936": {
+    "qid": "Q2499385",
+    "name": "Avanhard Stadium, Uzhhorod",
+    "lon": 22.276389,
+    "lat": 48.623611,
+    "capacity": 12000,
+    "source": "https://en.wikipedia.org/wiki/FC_Mynai"
+  },
+  "Q55189861": {
+    "qid": "Q2507017",
+    "name": "Cherkasy Arena",
+    "lon": 32.0547,
+    "lat": 49.4361,
+    "capacity": 10321,
+    "source": "https://en.wikipedia.org/wiki/FC_LNZ_Cherkasy"
+  },
+  "Q55593565": {
+    "qid": "Q7596400",
+    "name": "Stadionul Inter Gaz",
+    "lon": 26.20391667,
+    "lat": 44.37675,
+    "source": "https://en.wikipedia.org/wiki/SC_Pope%C8%99ti-Leordeni"
+  },
   "Q56275728": {
     "qid": "Q18625006",
     "name": "Laagri Stadium",
     "lon": 24.61654,
     "lat": 59.35043,
     "source": "https://en.wikipedia.org/wiki/Harju_JK_Laagri"
+  },
+  "Q56677281": {
+    "qid": "Q1532041",
+    "name": "Stadionul Gloria",
+    "lon": 24.502778,
+    "lat": 47.130833,
+    "capacity": 7800,
+    "source": "https://en.wikipedia.org/wiki/CS_Gloria_Bistri%C8%9Ba_(football)"
   },
   "Q56833019": {
     "qid": "Q86752123",
@@ -316,6 +556,22 @@
     "lat": 41.91165,
     "capacity": 12000,
     "source": "https://en.wikipedia.org/wiki/FC_Telavi"
+  },
+  "Q61373501": {
+    "qid": "Q2507146",
+    "name": "Yuvileiny Stadium",
+    "lon": 34.799722,
+    "lat": 50.902222,
+    "capacity": 30000,
+    "source": "https://en.wikipedia.org/wiki/FC_Alians_Lypova_Dolyna"
+  },
+  "Q64363556": {
+    "qid": "Q543404",
+    "name": "Stožice Stadium",
+    "lon": 14.521389,
+    "lat": 46.081111,
+    "capacity": 16038,
+    "source": "https://en.wikipedia.org/wiki/NK_Bravo"
   },
   "Q74112200": {
     "qid": "Q20987674",
@@ -354,6 +610,14 @@
     "capacity": 6000,
     "source": "https://en.wikipedia.org/wiki/FH_(men's_football)"
   },
+  "Q98656510": {
+    "qid": "Q3585",
+    "name": "Metalist Stadium",
+    "lon": 36.261703,
+    "lat": 49.980858,
+    "capacity": 40003,
+    "source": "https://en.wikipedia.org/wiki/FC_Metalist_Kharkiv"
+  },
   "Q101625593": {
     "qid": "Q265477",
     "name": "Schiervelde Stadion",
@@ -362,6 +626,21 @@
     "capacity": 9700,
     "source": "https://en.wikipedia.org/wiki/Club_NXT"
   },
+  "Q104841018": {
+    "qid": "Q12157157",
+    "name": "Hirnyk Stadium, Kryvyi Rih",
+    "lon": 33.435833333,
+    "lat": 47.993611111,
+    "capacity": 2500,
+    "source": "https://en.wikipedia.org/wiki/FC_Kryvbas_Kryvyi_Rih"
+  },
+  "Q105628356": {
+    "qid": "Q6770953",
+    "name": "Markets Field",
+    "lon": -8.6145,
+    "lat": 52.6603,
+    "source": "https://en.wikipedia.org/wiki/Treaty_United_F.C."
+  },
   "Q106750915": {
     "qid": "Q127871",
     "name": "Barel Stadium",
@@ -369,6 +648,21 @@
     "lat": 32.6898,
     "capacity": 5200,
     "source": "https://en.wikipedia.org/wiki/Maccabi_Bnei_Reineh_F.C."
+  },
+  "Q107466898": {
+    "qid": "Q121891235",
+    "name": "Arena Livyi Bereh",
+    "lon": 30.649855,
+    "lat": 50.324499,
+    "capacity": 4700,
+    "source": "https://en.wikipedia.org/wiki/FC_Livyi_Bereh_Kyiv"
+  },
+  "Q107653964": {
+    "qid": "Q124683250",
+    "name": "Molodizhnyi Stadium",
+    "lon": 34.533027777,
+    "lat": 49.624611111,
+    "source": "https://en.wikipedia.org/wiki/SC_Poltava"
   },
   "Q112072621": {
     "qid": "Q7383667",
@@ -394,6 +688,14 @@
     "capacity": 2000,
     "source": "https://en.wikipedia.org/wiki/Vestri_(men's_football)"
   },
+  "Q113541238": {
+    "qid": "Q7596404",
+    "name": "Stadionul Iuliu Bodola",
+    "lon": 21.93,
+    "lat": 47.071944,
+    "capacity": 11067,
+    "source": "https://en.wikipedia.org/wiki/FC_Bihor_Oradea_(2022)"
+  },
   "Q114056326": {
     "qid": "Q262326",
     "name": "Lotto Park",
@@ -402,6 +704,14 @@
     "capacity": 21500,
     "source": "https://en.wikipedia.org/wiki/RSCA_Futures"
   },
+  "Q116950171": {
+    "qid": "Q1568614",
+    "name": "Södertälje fotbollsarena",
+    "lon": 17.570436431,
+    "lat": 59.187558701,
+    "capacity": 9500,
+    "source": "https://en.wikipedia.org/wiki/Nordic_United_FC"
+  },
   "Q119729112": {
     "qid": "Q5245085",
     "name": "Spartak Stadium",
@@ -409,6 +719,21 @@
     "lat": 43.218611,
     "capacity": 8000,
     "source": "https://en.wikipedia.org/wiki/FC_Fratria"
+  },
+  "Q120458868": {
+    "qid": "Q126003232",
+    "name": "Kudrivka Arena",
+    "lon": 32.628945837,
+    "lat": 51.646460888,
+    "source": "https://en.wikipedia.org/wiki/FC_Kudrivka"
+  },
+  "Q120775987": {
+    "qid": "Q968244",
+    "name": "Estádio do CD das Aves",
+    "lon": -8.411789,
+    "lat": 41.366932,
+    "capacity": 6230,
+    "source": "https://en.wikipedia.org/wiki/AVS_Futebol_SAD"
   },
   "Q125360483": {
     "qid": "Q384834",
@@ -441,6 +766,14 @@
     "lat": 40.1647,
     "capacity": 10000,
     "source": "https://en.wikipedia.org/wiki/FC_Sardarapat"
+  },
+  "Q140302346": {
+    "qid": "Q1638077",
+    "name": "Stadion Karađorđev park",
+    "lon": 20.398686,
+    "lat": 45.386769,
+    "capacity": 13500,
+    "source": "https://en.wikipedia.org/wiki/FK_Proleter_023"
   },
   "Q141167520": {
     "qid": "Q123663199",

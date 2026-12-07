@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=43.849482&lon=19.852582&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":57077950,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":165356597,\"lat\":\"43.8497539\",\"lon\":\"19.8528177\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":6.130083161664786e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Бањичка, Крчагово, Месна заједница Крчагово, Ужице, Градска општина Ужице, Град Ужице, Златиборски управни округ, Централна Србија, 31103, Србија\",\"address\":{\"road\":\"Бањичка\",\"suburb\":\"Крчагово\",\"city_district\":\"Ужице\",\"city\":\"Градска општина Ужице\",\"municipality\":\"Град Ужице\",\"county\":\"Златиборски управни округ\",\"ISO3166-2-lvl6\":\"RS-16\",\"province\":\"Централна Србија\",\"postcode\":\"31103\",\"country\":\"Србија\",\"country_code\":\"rs\"},\"boundingbox\":[\"43.8492226\",\"43.8502084\",\"19.8523449\",\"19.8532879\"]}",
+  "fetchedAt": "2026-12-07T00:11:01.544Z"
+}

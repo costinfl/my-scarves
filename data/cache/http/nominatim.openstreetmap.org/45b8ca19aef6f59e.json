@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=51.646461&lon=32.628946&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":192582359,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":216402410,\"lat\":\"51.6450847\",\"lon\":\"32.6297130\",\"category\":\"highway\",\"type\":\"tertiary\",\"place_rank\":26,\"importance\":0.053373921568627414,\"addresstype\":\"tertiary\",\"name\":\"вулиця Мисківська\",\"display_name\":\"вулиця Мисківська, Кудрівка, Сосницька селищна громада, Корюківський район, Чернігівська область, 16122, Україна\",\"address\":{\"road\":\"вулиця Мисківська\",\"village\":\"Кудрівка\",\"municipality\":\"Сосницька селищна громада\",\"district\":\"Корюківський район\",\"state\":\"Чернігівська область\",\"ISO3166-2-lvl4\":\"UA-74\",\"postcode\":\"16122\",\"country\":\"Україна\",\"country_code\":\"ua\"},\"boundingbox\":[\"51.6446107\",\"51.6495956\",\"32.6289038\",\"32.6338757\"]}",
+  "fetchedAt": "2026-12-07T00:11:18.956Z"
+}

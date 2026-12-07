@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=49.539870&lon=26.209893&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":191246034,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":560451328,\"lat\":\"49.5398606\",\"lon\":\"26.2098505\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":5.7153429465125775e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"вулиця Лисенка, Волочиськ, Волочиська міська громада, Хмельницький район, Хмельницька область, 31200, Україна\",\"address\":{\"road\":\"вулиця Лисенка\",\"town\":\"Волочиськ\",\"municipality\":\"Волочиська міська громада\",\"district\":\"Хмельницький район\",\"state\":\"Хмельницька область\",\"ISO3166-2-lvl4\":\"UA-68\",\"postcode\":\"31200\",\"country\":\"Україна\",\"country_code\":\"ua\"},\"boundingbox\":[\"49.5393698\",\"49.5403514\",\"26.2093488\",\"26.2103521\"]}",
+  "fetchedAt": "2026-12-07T00:11:03.579Z"
+}
