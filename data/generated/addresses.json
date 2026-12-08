@@ -119,6 +119,10 @@
     "text": "Via Umberto Pettini, 05100 Terni",
     "osmUrl": "https://www.openstreetmap.org/way/73298116"
   },
+  "Q94946": {
+    "text": "Via Benedetto Castelli, 25154 Brescia",
+    "osmUrl": "https://www.openstreetmap.org/way/124100363"
+  },
   "Q115372": {
     "text": "Viale Giancarlo Puecher, 22100 Tavernola",
     "osmUrl": "https://www.openstreetmap.org/way/110018188"
@@ -978,6 +982,10 @@
   "Q618519": {
     "text": "Proletariaadi, 20707 Narva linn",
     "osmUrl": "https://www.openstreetmap.org/way/42218047"
+  },
+  "Q619024": {
+    "text": "Highbury Avenue, FY7 7DL Fleetwood",
+    "osmUrl": "https://www.openstreetmap.org/way/219273944"
   },
   "Q619094": {
     "text": "Middleton Gardens, BH7 7BT Bournemouth",
@@ -3543,6 +3551,10 @@
     "text": "Atatürk Caddesi, 10100 Altıeylül",
     "osmUrl": "https://www.openstreetmap.org/way/623201732"
   },
+  "Q4858016": {
+    "text": "Lightbowne Road 330, M40 0FJ Manchester",
+    "osmUrl": "https://www.openstreetmap.org/node/11645867484"
+  },
   "Q4868482": {
     "text": "המגילה, 5960403 ראשון לציון",
     "osmUrl": "https://www.openstreetmap.org/way/854477012"
@@ -4162,6 +4174,10 @@
   "Q7596415": {
     "text": "Strada Butovăț, 320003 Reșița",
     "osmUrl": "https://www.openstreetmap.org/way/287504258"
+  },
+  "Q7596428": {
+    "text": "Bulevardul Mareșal Alexandru Averescu, 120262 Buzău",
+    "osmUrl": "https://www.openstreetmap.org/way/1210020415"
   },
   "Q7596430": {
     "text": "Splaiul Independenței, 240292 Poenari",

@@ -119,6 +119,11 @@
     "source": "https://en.wikipedia.org/wiki/SSC_Bari",
     "status": "draft"
   },
+  "Q6651": {
+    "text": "Brescia Calcio, commonly referred to as Brescia, was an Italian football club based in Brescia, Lombardy. The team last played in Serie B, the second tier of professional Italian football.",
+    "source": "https://en.wikipedia.org/wiki/Brescia_Calcio",
+    "status": "draft"
+  },
   "Q6673": {
     "text": "Associazione Sportiva Cittadella, commonly referred to as Cittadella, is an Italian professional football club based in the city of Cittadella, Veneto, currently playing in Serie C Group A, following relegation in the 2024–25 season.",
     "source": "https://en.wikipedia.org/wiki/AS_Cittadella",
@@ -372,6 +377,11 @@
   "Q18232": {
     "text": "Koninklijke Atletiek Associatie Gent, often simply known as Gent or by their nickname De Buffalo's, is a Belgian professional sports club, based in the city of Ghent, East Flanders. Their football team is the best known section within the club and has been playing in the Belgian First Division A since the 1989–90 season. They won the national league once, in 2014–15, in addition to four Belgian Cup victories.",
     "source": "https://en.wikipedia.org/wiki/KAA_Gent",
+    "status": "draft"
+  },
+  "Q18274": {
+    "text": "Football Club United of Manchester, more commonly known as FC United, is a professional football club based in Moston, Manchester, England, that competes in the Northern Premier League, the seventh tier of the English football league system, and plays home matches at Broadhurst Park.",
+    "source": "https://en.wikipedia.org/wiki/F.C._United_of_Manchester",
     "status": "draft"
   },
   "Q18519": {
@@ -772,6 +782,11 @@
   "Q48911": {
     "text": "Football Club Lorient, commonly referred to as FC Lorient, is a French professional association football club based in Lorient, Brittany. The club was founded in 1926 and currently competes in Ligue 1, having been promoted from Ligue 2 at the end of the 2024–25 season. Lorient plays its home matches at the Stade Yves Allainmat, named after the former mayor of Lorient.",
     "source": "https://en.wikipedia.org/wiki/FC_Lorient",
+    "status": "draft"
+  },
+  "Q48941": {
+    "text": "Fleetwood Town Football Club is a professional association football club based in Fleetwood, Lancashire, England. The team competes in EFL League Two, the fourth level of the English football league system.",
+    "source": "https://en.wikipedia.org/wiki/Fleetwood_Town_F.C.",
     "status": "draft"
   },
   "Q49711": {
@@ -4512,6 +4527,11 @@
   "Q941152": {
     "text": "Haverfordwest County Association Football Club is a Welsh professional football team based in Haverfordwest, Wales. They currently play in the Cymru Premier.",
     "source": "https://en.wikipedia.org/wiki/Haverfordwest_County_A.F.C.",
+    "status": "draft"
+  },
+  "Q944169": {
+    "text": "Asociația Sportivă Fotbal Club Buzău, commonly known as Gloria Buzău or simply as Buzău, was a Romanian professional football club based in the city of Buzău, Buzău County.",
+    "source": "https://en.wikipedia.org/wiki/FC_Gloria_Buz%C4%83u",
     "status": "draft"
   },
   "Q945043": {

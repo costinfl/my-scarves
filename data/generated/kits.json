@@ -94,6 +94,12 @@
     "socks": "#FFFFFF",
     "source": "https://en.wikipedia.org/wiki/Ascoli_Calcio_1898_FC"
   },
+  "Q6651": {
+    "body": "#0033FF",
+    "shorts": "#0033FF",
+    "socks": "#0033FF",
+    "source": "https://en.wikipedia.org/wiki/Brescia_Calcio"
+  },
   "Q6673": {
     "body": "#8D0000",
     "shorts": "#8D0000",
@@ -320,6 +326,12 @@
     "shorts": "#0023DD",
     "socks": "#0023DD",
     "source": "https://en.wikipedia.org/wiki/KAA_Gent"
+  },
+  "Q18274": {
+    "body": "#E00000",
+    "shorts": "#FFFFFF",
+    "socks": "#000000",
+    "source": "https://en.wikipedia.org/wiki/F.C._United_of_Manchester"
   },
   "Q18519": {
     "body": "#CE131A",
@@ -658,6 +670,12 @@
     "shorts": "#601F24",
     "socks": "#600020",
     "source": "https://en.wikipedia.org/wiki/NK_Triglav_Kranj"
+  },
+  "Q48941": {
+    "body": "#FF0000",
+    "shorts": "#FFFFFF",
+    "socks": "#FF0000",
+    "source": "https://en.wikipedia.org/wiki/Fleetwood_Town_F.C."
   },
   "Q49711": {
     "body": "#0000FF",

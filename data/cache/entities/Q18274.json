@@ -1,0 +1,33 @@
+{
+  "fetchedAt": "2026-12-08T05:29:33.804Z",
+  "version": 2,
+  "entity": {
+    "id": "Q18274",
+    "claims": {
+      "P6364": [
+        {
+          "rank": "normal",
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 3142,
+                "id": "Q3142"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sitelinks": {
+      "enwiki": {
+        "title": "F.C. United of Manchester"
+      }
+    },
+    "labels": {
+      "en": {
+        "value": "F.C. United of Manchester"
+      }
+    }
+  }
+}

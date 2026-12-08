@@ -157,6 +157,15 @@
     ],
     "source": "wikidata"
   },
+  "Q6651": {
+    "primary": "#0000FF",
+    "secondary": "#FFFFFF",
+    "names": [
+      "blue",
+      "white"
+    ],
+    "source": "wikidata"
+  },
   "Q6703": {
     "primary": "#0000FF",
     "secondary": "#FFFFFF",
@@ -400,6 +409,13 @@
     "primary": "#007FFF",
     "names": [
       "azure"
+    ],
+    "source": "wikidata"
+  },
+  "Q18274": {
+    "primary": "#FF0000",
+    "names": [
+      "red"
     ],
     "source": "wikidata"
   },
@@ -835,6 +851,15 @@
     "names": [
       "black",
       "orange"
+    ],
+    "source": "wikidata"
+  },
+  "Q48941": {
+    "primary": "#FFFFFF",
+    "secondary": "#FF0000",
+    "names": [
+      "white",
+      "red"
     ],
     "source": "wikidata"
   },

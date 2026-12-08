@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=45.146028&lon=26.803333&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":61082493,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":1210020415,\"lat\":\"45.1459530\",\"lon\":\"26.8033335\",\"category\":\"leisure\",\"type\":\"stadium\",\"place_rank\":30,\"importance\":6.216754406038022e-05,\"addresstype\":\"leisure\",\"name\":\"Stadionul Gloria\",\"display_name\":\"Stadionul Gloria, Bulevardul Mareșal Alexandru Averescu, Cartier Nicolae Bălcescu, Buzău, 120262, România\",\"address\":{\"leisure\":\"Stadionul Gloria\",\"road\":\"Bulevardul Mareșal Alexandru Averescu\",\"neighbourhood\":\"Cartier Nicolae Bălcescu\",\"city\":\"Buzău\",\"county\":\"Buzău\",\"ISO3166-2-lvl4\":\"RO-BZ\",\"postcode\":\"120262\",\"country\":\"România\",\"country_code\":\"ro\"},\"boundingbox\":[\"45.1454327\",\"45.1464792\",\"26.8027892\",\"26.8038804\"]}",
+  "fetchedAt": "2026-12-08T05:29:42.874Z"
+}

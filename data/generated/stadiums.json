@@ -210,6 +210,13 @@
     "capacity": 17460
   },
   {
+    "qid": "Q94946",
+    "name": "Stadio Mario Rigamonti",
+    "lat": 45.570556,
+    "lon": 10.236944,
+    "capacity": 16308
+  },
+  {
     "qid": "Q115372",
     "name": "Stadio Giuseppe Sinigaglia",
     "lat": 45.81388889,
@@ -1705,6 +1712,13 @@
     "lat": 59.36347,
     "lon": 28.18465,
     "capacity": 1065
+  },
+  {
+    "qid": "Q619024",
+    "name": "Highbury Stadium",
+    "lat": 53.916508,
+    "lon": -3.024728,
+    "capacity": 5327
   },
   {
     "qid": "Q619094",
@@ -6072,6 +6086,13 @@
     "capacity": 15800
   },
   {
+    "qid": "Q4858016",
+    "name": "Broadhurst Park",
+    "lat": 53.5167,
+    "lon": -2.1804,
+    "capacity": 4400
+  },
+  {
     "qid": "Q4868482",
     "name": "Bat Yam Municipal Stadium",
     "lat": 32.000833333,
@@ -7066,6 +7087,13 @@
     "name": "Stadionul Mircea Chivu",
     "lat": 45.2817,
     "lon": 21.8897
+  },
+  {
+    "qid": "Q7596428",
+    "name": "Municipal Stadium in Buzău",
+    "lat": 45.146028,
+    "lon": 26.803333,
+    "capacity": 18000
   },
   {
     "qid": "Q7596430",

@@ -6605,6 +6605,26 @@
     "officialWebsite": "http://www.evertonfc.com/"
   },
   {
+    "qid": "Q18274",
+    "name": "F.C. United of Manchester",
+    "association": "ENG",
+    "leagues": [],
+    "stadiumIds": [
+      "Q4858016"
+    ],
+    "officialWebsite": "https://www.fc-utd.co.uk/"
+  },
+  {
+    "qid": "Q48941",
+    "name": "Fleetwood Town F.C.",
+    "association": "ENG",
+    "leagues": [],
+    "stadiumIds": [
+      "Q619024"
+    ],
+    "officialWebsite": "https://www.fleetwoodtownfc.com/"
+  },
+  {
     "qid": "Q18708",
     "name": "Fulham F.C.",
     "association": "ENG",
@@ -13350,6 +13370,15 @@
     ],
     "officialWebsite": "https://www.bolognafc.it",
     "logoFile": "Bologna F.C. 1909 logo.svg"
+  },
+  {
+    "qid": "Q6651",
+    "name": "Brescia Calcio",
+    "association": "ITA",
+    "leagues": [],
+    "stadiumIds": [
+      "Q94946"
+    ]
   },
   {
     "qid": "Q1900",
@@ -20511,6 +20540,16 @@
     ],
     "officialWebsite": "https://dinamo1948.ro",
     "logoFile": "FC Dinamo București - logo 2026.svg"
+  },
+  {
+    "qid": "Q944169",
+    "name": "FC Gloria Buzău",
+    "association": "ROU",
+    "leagues": [],
+    "stadiumIds": [
+      "Q7596428"
+    ],
+    "officialWebsite": "http://www.fcgloriabuzau.ro/"
   },
   {
     "qid": "Q1322550",
