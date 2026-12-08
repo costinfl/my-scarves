@@ -10,7 +10,9 @@ import { checkScarfInput, editScarf, makeScarf, PHOTO_SIZE, THUMB_SIZE, thumbOf 
 import { addPendingPhotos, appendScarf, applyScarfDelete, applyScarfEdit, discardPendingPhoto, photoPaths, PHOTOS_DIR, readScarfForm, releasePreviews, resizeToJpeg, scarfFormView, scarfIdFor, SCARVES_PATH } from './scarf-form.ts';
 import { applyEdit, OVERRIDES_PATH, type Edit } from './overrides.ts';
 import { addPack, PACKS_PATH, setMembership, slugify } from './packs-edit.ts';
+import { addToList, candidatesView, lookupClubs, OTHER_CLUBS_PATH } from './other-clubs-edit.ts';
 import {
+  addClubPageView,
   associationView,
   clubView,
   editView,
@@ -107,6 +109,9 @@ async function main() {
     } else if (form.id === 'new-pack-form') {
       e.preventDefault();
       void saveNewPack(store, form);
+    } else if (form.id === 'club-lookup-form') {
+      e.preventDefault();
+      void findClub(form);
     } else if (form.id === 'token-form') {
       e.preventDefault();
       void saveToken(form).then((ok) => ok && render());
@@ -117,6 +122,10 @@ async function main() {
     saveConfig(undefined);
     render();
     status('Token removed from this browser.');
+  });
+  app.addEventListener('click', (e) => {
+    const add = (e.target as HTMLElement).closest<HTMLButtonElement>('button[data-add-club]');
+    if (add) void saveOtherClub(store, add);
   });
   app.addEventListener('click', (e) => {
     const drop = (e.target as HTMLElement).closest<HTMLButtonElement>('button[data-photo-drop]');
@@ -178,7 +187,9 @@ function view(store: Store, route: Route, search: (q: string) => ReturnType<Retu
     case 'home':
       return homeView(store);
     case 'association':
-      return associationView(store, route.code, filter);
+      return associationView(store, route.code, filter, !!loadConfig());
+    case 'addClub':
+      return addClubPageView(store, route.code, !!loadConfig());
     case 'league':
       return leagueView(store, route.qid, filter);
     case 'club':
@@ -368,6 +379,51 @@ async function savePackMembership(store: Store, form: HTMLFormElement): Promise<
     (text) => setMembership(newId ? addPack(text, { id: newId, name: newName }, club.qid) : text, club.qid, ids, shown),
     `Packs of ${club.name} (${club.qid})${newName ? `, new pack: ${newName}` : ''}`,
   );
+}
+
+/** Looks the name up on Wikidata and shows the club (or clubs) to confirm; nothing is saved yet. */
+async function findClub(form: HTMLFormElement): Promise<void> {
+  const name = String(new FormData(form).get('name') ?? '').trim();
+  const button = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
+  const out = app.querySelector<HTMLElement>('#club-candidates')!;
+  button.disabled = true;
+  status('Looking it up…');
+  out.innerHTML = '';
+  try {
+    const pick = await lookupClubs(name, form.dataset.country || undefined);
+    out.innerHTML = candidatesView(pick, name).value;
+    status('');
+  } catch (e) {
+    status(`Lookup failed: ${e instanceof Error ? e.message : String(e)}. Wikidata may be busy; try again in a minute.`);
+  } finally {
+    button.disabled = false;
+  }
+}
+
+/** Commits the chosen club to data/manual/other-clubs.json; a workflow then fetches its details. */
+async function saveOtherClub(store: Store, button: HTMLButtonElement): Promise<void> {
+  const config = loadConfig();
+  const form = app.querySelector<HTMLFormElement>('#club-lookup-form');
+  if (!config || !form) return;
+  const data = new FormData(form);
+  const note = String(data.get('note') ?? '').trim();
+  const entry = { qid: button.dataset.addClub!, name: button.dataset.label!, association: form.dataset.code!, ...(note ? { note } : {}) };
+  app.querySelectorAll<HTMLButtonElement>('button[data-add-club]').forEach((b) => (b.disabled = true));
+  status('Saving…');
+  try {
+    const saved = await updateFile(config, OTHER_CLUBS_PATH, (text) => addToList(text, entry, store.catalog.associations), `Add other club: ${entry.name} (${entry.qid}), ${entry.association}`);
+    notice = saved
+      ? `Saved: ${entry.name}. The site rebuilds in about a minute and shows the club as pending; its details arrive in a data pull request.`
+      : `${entry.name} is already on the list.`;
+    location.hash = href.association(entry.association);
+  } catch (e) {
+    app.querySelectorAll<HTMLButtonElement>('button[data-add-club]').forEach((b) => (b.disabled = false));
+    status(
+      e instanceof GitHubError && e.status === 401
+        ? 'GitHub rejected the token (expired or revoked). Set a new one in Settings.'
+        : `Not saved: ${e instanceof Error ? e.message : String(e)}`,
+    );
+  }
 }
 
 async function saveNewPack(store: Store, form: HTMLFormElement): Promise<void> {

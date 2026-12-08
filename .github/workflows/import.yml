@@ -4,7 +4,7 @@ name: Import clubs
 # so each job's results are pushed as soon as it ends and a slow or failed later job never loses earlier work.
 # Like a Maven multi-module build: each job is a module with its own timeout, run in order.
 #   plan      splits the associations into batches (a job is limited to 30 minutes of importing)
-#   import    clubs and stadiums from Wikidata, one batch after the other
+#   import    clubs and stadiums from Wikidata, one batch after the other (and my other clubs of those associations)
 #   enrich    logos, UEFA ids, colours, palettes, Wikipedia home kits, infobox grounds, blurbs, addresses, cross-border homes
 #   fanshops  visits each club's website; the slowest stage, so it gets its own time budget and
 #             commits whatever it finished even if it runs out of time (the rest is retried next run)
@@ -90,6 +90,11 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run import -- $CODES $IMPORT_REFRESH
+      # Clubs on my list of other clubs (relegated, folded, in leagues not imported) are never dropped by the refresh;
+      # this keeps their details current. A problem in the list must not stop the season import.
+      - name: Fetch the details of my other clubs
+        continue-on-error: true
+        run: npm run other-clubs -- $CODES $IMPORT_REFRESH
       - name: Push to the import branch
         run: |
           git config user.name "github-actions[bot]"

@@ -2,6 +2,7 @@ import type { Scarf } from '../../pipeline/lib/types.ts';
 import type { CatalogClub, Filter, Store } from './data.ts';
 import { applyFilter, associationClubs, currentClubs, FILTERS, owned, packClubs, wallItems, wished, type Pack, type WallFilter } from './data.ts';
 import { FAMILIES, familiesOf } from './colours.ts';
+import { addClubView } from './other-clubs-edit.ts';
 import { newPackForm, packMembershipForm } from './packs-edit.ts';
 import { formatDate, scarfCaption, scarfFacts } from './scarf-facts.ts';
 import { html, type Html } from './html.ts';
@@ -96,7 +97,7 @@ function clubList(clubs: CatalogClub[], store: Store, filter: Filter = 'all', sh
       return html`<li>
         ${thumb && html`<img class="mini" src="${thumbUrl(thumb)}" alt="" loading="lazy">`}
         ${swatch(c)}<a href="${href.club(c.qid)}">${c.name}</a> ${badge(c)}
-        <span class="muted">${showLeague ? `${store.league.get(c.league)?.name ?? ''} · ` : ''}${c.stadium?.name ?? 'stadium unknown'}</span>
+        <span class="muted">${showLeague ? `${store.league.get(c.league)?.name ?? ''} · ` : ''}${c.pending ? 'details pending' : (c.stadium?.name ?? 'stadium unknown')}</span>
       </li>`;
     })}
   </ul>`;
@@ -128,7 +129,7 @@ export function homeView(store: Store): Html {
   `;
 }
 
-export function associationView(store: Store, code: string, filter: Filter): Html {
+export function associationView(store: Store, code: string, filter: Filter, canEdit = false): Html {
   const a = store.association.get(code);
   if (!a) return notFoundView();
   const leagues = store.catalog.leagues.filter((l) => l.association === code).sort((x, y) => x.tier - y.tier);
@@ -152,10 +153,11 @@ export function associationView(store: Store, code: string, filter: Filter): Htm
       ${clubList(abroad, store, filter, true)}
     </section>`}
     ${leagues.length === 0 && abroad.length === 0 && html`<p class="muted">No tier 1 or 2 league.</p>`}
-    ${former.length > 0 &&
+    ${(former.length > 0 || canEdit) &&
     html`<section>
       <h2>Other clubs <small class="muted">not in tier 1 or 2 this season</small></h2>
       ${clubList(former, store, filter)}
+      ${canEdit && html`<p><a href="${href.addClub(a.code)}">Add a club to ${a.name}'s other clubs</a></p>`}
     </section>`}
   `;
 }
@@ -189,22 +191,24 @@ export function clubView(store: Store, qid: string, canEdit = false): Html {
   const c = store.club.get(qid);
   const l = c && store.league.get(c.league);
   const a = c && store.association.get(c.association);
-  if (!c || !l || !a) return notFoundView();
+  // An other club is in no imported league, so it has no league page; it hangs under its country.
+  if (!c || !a || (!l && !c.other)) return notFoundView();
   const s = c.stadium;
   const hasCoords = s?.lat !== undefined && s.lon !== undefined;
   return html`
-    ${crumbs([a.name, href.association(a.code)], [l.name, href.league(l.qid)], [c.name])}
+    ${crumbs([a.name, href.association(a.code)], ...(l ? [[l.name, href.league(l.qid)] as [string, string]] : []), [c.name])}
     ${c.colors && scarfBand(c, 'club-band')}
     <header class="club-head">
       ${logoImg(c)}
       <div>
         <h1>${c.name} ${badge(c)}</h1>
-        <p class="muted">${l.name} · ${a.name}${c.home && ` · from ${store.association.get(c.home)?.name ?? c.home}`}${!c.current && ' · not in tier 1 or 2 this season'}
+        <p class="muted">${l?.name ?? 'Other clubs'} · ${a.name}${c.home && ` · from ${store.association.get(c.home)?.name ?? c.home}`}${!c.current && !c.other && ' · not in tier 1 or 2 this season'}
           ${canEdit && html` · <a href="${href.edit(c.qid)}">Edit</a> · <a href="${href.addScarf(c.qid)}">Add a scarf</a>`}</p>
         ${packChips(store.packsOf.get(c.qid) ?? [])}
       </div>
     </header>
     ${canEdit && packMembershipForm(c, store.catalog.packs)}
+    ${c.pending && html`<p class="pending">Details pending: the logo, colours, stadium and text arrive with the next data update. Your scarves are already here.</p>`}
     ${c.blurb &&
     html`<p class="blurb">${c.blurb.text}
       <small class="muted">From <a href="${c.blurb.source}" rel="noopener" target="_blank">Wikipedia</a>, CC BY-SA 4.0${c.blurb.status === 'draft' && ' · draft'}</small></p>`}
@@ -226,7 +230,7 @@ export function clubView(store: Store, qid: string, canEdit = false): Html {
               ? html`<div id="club-map" class="map small"></div>
                   <p class="muted">${s.lat!.toFixed(4)}, ${s.lon!.toFixed(4)}</p>`
               : html`<p class="muted">No coordinates on Wikidata yet.</p>`}`
-        : html`<p class="muted">No home stadium on Wikidata or in the Wikipedia infobox yet.</p>`}
+        : html`<p class="muted">${c.pending ? 'Not fetched yet.' : 'No home stadium on Wikidata or in the Wikipedia infobox yet.'}</p>`}
     </section>
 
     <section>
@@ -484,6 +488,16 @@ export function editView(store: Store, qid: string, editor: (c: CatalogClub) => 
     ${crumbs([a.name, href.association(a.code)], [c.name, href.club(c.qid)], [title])}
     <h1>${title}: ${c.name}</h1>
     ${canEdit ? editor(c) : html`<p>Editing needs a GitHub token. <a href="${href.settings()}">Set it up in Settings</a>.</p>`}
+  `;
+}
+
+export function addClubPageView(store: Store, code: string, canEdit: boolean): Html {
+  const a = store.association.get(code);
+  if (!a) return notFoundView();
+  return html`
+    ${crumbs([a.name, href.association(a.code)], ['Add a club'])}
+    <h1>Add a club: ${a.name}</h1>
+    ${canEdit ? addClubView(a) : html`<p>Editing needs a GitHub token. <a href="${href.settings()}">Set it up in Settings</a>.</p>`}
   `;
 }
 
