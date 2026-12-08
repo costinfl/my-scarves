@@ -138,6 +138,13 @@ describe('buildCatalog', () => {
     ]);
   });
 
+  it('passes on a logo address only when it is https', () => {
+    const logo = (logoUrl: string) => buildCatalog({ ...input, overrides: { Q10: { logoUrl } } }).clubs[0]!;
+    expect(logo('https://club.example/logo.png').logoUrl).toBe('https://club.example/logo.png');
+    expect(logo('http://club.example/logo.png').logoUrl).toBeUndefined();
+    expect(logo('javascript:alert(1)').logoUrl).toBeUndefined();
+  });
+
   describe('other clubs', () => {
     const mine = { qid: 'Q500', name: 'Fleetwood Town', association: 'ALB' };
     const withOther = (otherClubs: CatalogInput['otherClubs'], extra: Partial<CatalogInput> = {}) => buildCatalog({ ...input, otherClubs, ...extra });
