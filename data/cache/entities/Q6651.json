@@ -1,0 +1,55 @@
+{
+  "fetchedAt": "2026-12-08T05:29:33.804Z",
+  "version": 2,
+  "entity": {
+    "id": "Q6651",
+    "claims": {
+      "P6364": [
+        {
+          "rank": "normal",
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 1088,
+                "id": "Q1088"
+              }
+            }
+          }
+        },
+        {
+          "rank": "normal",
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "entity-type": "item",
+                "numeric-id": 23444,
+                "id": "Q23444"
+              }
+            }
+          }
+        }
+      ],
+      "P7361": [
+        {
+          "rank": "normal",
+          "mainsnak": {
+            "datavalue": {
+              "value": "64105"
+            }
+          }
+        }
+      ]
+    },
+    "sitelinks": {
+      "enwiki": {
+        "title": "Brescia Calcio"
+      }
+    },
+    "labels": {
+      "en": {
+        "value": "Brescia Calcio"
+      }
+    }
+  }
+}

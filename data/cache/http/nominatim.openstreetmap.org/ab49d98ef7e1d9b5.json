@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=45.570556&lon=10.236944&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":75035779,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"way\",\"osm_id\":124100363,\"lat\":\"45.5706300\",\"lon\":\"10.2370350\",\"category\":\"leisure\",\"type\":\"pitch\",\"place_rank\":30,\"importance\":7.271152819099744e-05,\"addresstype\":\"leisure\",\"name\":\"\",\"display_name\":\"Via Benedetto Castelli, Villaggio Giorgio Montini, Mompiano, Zona Nord, Brescia, Lombardia, 25154, Italia\",\"address\":{\"road\":\"Via Benedetto Castelli\",\"quarter\":\"Villaggio Giorgio Montini\",\"suburb\":\"Mompiano\",\"city_district\":\"Zona Nord\",\"city\":\"Brescia\",\"county\":\"Brescia\",\"ISO3166-2-lvl6\":\"IT-BS\",\"region\":\"Lombardia\",\"ISO3166-2-lvl4\":\"IT-25\",\"postcode\":\"25154\",\"country\":\"Italia\",\"country_code\":\"it\"},\"boundingbox\":[\"45.5701253\",\"45.5711347\",\"10.2365130\",\"10.2375569\"]}",
+  "fetchedAt": "2026-12-08T05:29:42.118Z"
+}

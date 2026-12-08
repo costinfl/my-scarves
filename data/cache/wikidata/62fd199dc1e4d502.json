@@ -1,0 +1,59 @@
+{
+  "query": "SELECT ?club ?clubLabel ?website ?logo ?stadium ?stadiumLabel ?rank ?coord ?capacity ?parent ?enwiki WHERE {\n  VALUES ?club { wd:Q18274 wd:Q48941 wd:Q6651 wd:Q944169 }\n  ?club wdt:P31/wdt:P279* wd:Q476028 .\n  OPTIONAL { ?club wdt:P831 ?parent }\n  OPTIONAL { ?enwiki schema:about ?club ; schema:isPartOf <https://en.wikipedia.org/> }\n  \n  OPTIONAL { ?club wdt:P856 ?website }\n  OPTIONAL { ?club wdt:P154 ?logo }\n  OPTIONAL {\n    ?club p:P115 ?venue .\n    ?venue ps:P115 ?stadium ; wikibase:rank ?rank .\n    FILTER(?rank != wikibase:DeprecatedRank)\n    FILTER NOT EXISTS { ?venue pq:P582 ?venueEnd }\n    OPTIONAL { ?stadium wdt:P625 ?coord }\n    OPTIONAL { ?stadium wdt:P1083 ?capacity }\n  }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"en,mul,ro,es,fr,de,it,pt\". }\n}",
+  "fetchedAt": "2026-12-08T05:29:33.091Z",
+  "rows": [
+    {
+      "club": "http://www.wikidata.org/entity/Q944169",
+      "stadium": "http://www.wikidata.org/entity/Q7596428",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(26.803333 45.146028)",
+      "capacity": "18000",
+      "enwiki": "https://en.wikipedia.org/wiki/FC_Gloria_Buz%C4%83u",
+      "website": "http://www.fcgloriabuzau.ro/",
+      "clubLabel": "FC Gloria Buzău",
+      "stadiumLabel": "Municipal Stadium in Buzău"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q6651",
+      "stadium": "http://www.wikidata.org/entity/Q94946",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(10.236944 45.570556)",
+      "capacity": "16308",
+      "enwiki": "https://en.wikipedia.org/wiki/Brescia_Calcio",
+      "clubLabel": "Brescia Calcio",
+      "stadiumLabel": "Stadio Mario Rigamonti"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q6651",
+      "stadium": "http://www.wikidata.org/entity/Q94946",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(10.236944 45.570556)",
+      "capacity": "16308",
+      "enwiki": "https://en.wikipedia.org/wiki/Brescia_Calcio",
+      "clubLabel": "Brescia Calcio",
+      "stadiumLabel": "Stadio Mario Rigamonti"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q18274",
+      "stadium": "http://www.wikidata.org/entity/Q4858016",
+      "rank": "http://wikiba.se/ontology#PreferredRank",
+      "coord": "Point(-2.1804 53.5167)",
+      "capacity": "4400",
+      "enwiki": "https://en.wikipedia.org/wiki/F.C._United_of_Manchester",
+      "website": "https://www.fc-utd.co.uk/",
+      "clubLabel": "F.C. United of Manchester",
+      "stadiumLabel": "Broadhurst Park"
+    },
+    {
+      "club": "http://www.wikidata.org/entity/Q48941",
+      "stadium": "http://www.wikidata.org/entity/Q619024",
+      "rank": "http://wikiba.se/ontology#NormalRank",
+      "coord": "Point(-3.024728 53.916508)",
+      "capacity": "5327",
+      "enwiki": "https://en.wikipedia.org/wiki/Fleetwood_Town_F.C.",
+      "website": "https://www.fleetwoodtownfc.com/",
+      "clubLabel": "Fleetwood Town F.C.",
+      "stadiumLabel": "Highbury Stadium"
+    }
+  ]
+}

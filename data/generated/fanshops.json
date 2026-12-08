@@ -132,7 +132,7 @@
   },
   "Q6703": {
     "status": "unchecked",
-    "checkedAt": "2026-12-06",
+    "checkedAt": "2026-12-08",
     "note": "fetch failed"
   },
   "Q6748": {
@@ -169,7 +169,7 @@
   },
   "Q8623": {
     "status": "unchecked",
-    "checkedAt": "2026-12-06",
+    "checkedAt": "2026-12-08",
     "note": "homepage answered 503"
   },
   "Q8639": {
@@ -393,6 +393,11 @@
     "url": "https://webshop.kaagent.be",
     "status": "candidate",
     "checkedAt": "2026-10-12"
+  },
+  "Q18274": {
+    "url": "https://fcumshop.co.uk",
+    "status": "candidate",
+    "checkedAt": "2026-12-08"
   },
   "Q18519": {
     "url": "https://shop.weareimps.com/",
@@ -814,6 +819,11 @@
     "url": "https://boutique.fclorient.bzh",
     "status": "candidate",
     "checkedAt": "2026-10-12"
+  },
+  "Q48941": {
+    "url": "https://ftfcshop.com",
+    "status": "candidate",
+    "checkedAt": "2026-12-08"
   },
   "Q49711": {
     "status": "none",
@@ -2222,7 +2232,7 @@
   },
   "Q289613": {
     "status": "unchecked",
-    "checkedAt": "2026-12-06",
+    "checkedAt": "2026-12-08",
     "note": "homepage answered 403"
   },
   "Q289707": {
@@ -4232,7 +4242,7 @@
   },
   "Q845043": {
     "status": "unchecked",
-    "checkedAt": "2026-12-06",
+    "checkedAt": "2026-12-08",
     "note": "homepage answered 403"
   },
   "Q845137": {
@@ -4561,6 +4571,11 @@
     "status": "candidate",
     "checkedAt": "2026-10-15"
   },
+  "Q944169": {
+    "status": "unchecked",
+    "checkedAt": "2026-12-08",
+    "note": "fetch failed"
+  },
   "Q945043": {
     "url": "https://shop.galwayunitedfc.ie",
     "status": "candidate",
@@ -4663,7 +4678,7 @@
   },
   "Q1024390": {
     "status": "unchecked",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "note": "fetch failed"
   },
   "Q1024395": {
@@ -5994,7 +6009,7 @@
   },
   "Q2276413": {
     "status": "unchecked",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-08",
     "note": "homepage answered 403"
   },
   "Q2299795": {

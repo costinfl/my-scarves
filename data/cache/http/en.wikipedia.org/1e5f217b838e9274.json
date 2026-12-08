@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1&prop=pageprops&ppprop=wikibase_item&titles=M%C4%83gura%20Stadium%20(Cisn%C4%83die)%7CStadionul%20%C8%98tefan%20Dobay",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"batchcomplete\":true,\"query\":{\"redirects\":[{\"from\":\"Stadionul Ștefan Dobay\",\"to\":\"Ștefan Dobay Stadium\"}],\"pages\":[{\"pageid\":65804900,\"ns\":0,\"title\":\"Ștefan Dobay Stadium\",\"pageprops\":{\"wikibase_item\":\"Q104869472\"}},{\"pageid\":78833857,\"ns\":0,\"title\":\"Măgura Stadium (Cisnădie)\",\"pageprops\":{\"wikibase_item\":\"Q131850818\"}}]}}",
+  "fetchedAt": "2026-12-08T05:29:38.227Z"
+}

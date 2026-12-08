@@ -599,6 +599,15 @@ Clubs I own a scarf of or put in a pack that are not in a tier 1/2 league this s
 
 None.
 
+## Other clubs
+
+Clubs on my list (data/manual/other-clubs.json) that are in no imported tier 1/2 league. The season import never drops them.
+
+- ENG F.C. United of Manchester (Q18274): venue, no logo, blurb
+- ENG Fleetwood Town F.C. (Q48941): venue, no logo, blurb
+- ITA Brescia Calcio (Q6651): venue, logo, blurb
+- ROU FC Gloria Buzău (Q944169): venue, no logo, blurb
+
 ## To review
 
 - ALB AF Elbasani (Q112072621): no home venue (P115) on Wikidata; using Ruzhdi Bizhuta Stadium from the Wikipedia infobox

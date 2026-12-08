@@ -1,0 +1,7 @@
+{
+  "status": 200,
+  "url": "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=53.516700&lon=-2.180400&zoom=18&addressdetails=1",
+  "contentType": "application/json; charset=utf-8",
+  "body": "{\"place_id\":279400293,\"licence\":\"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright\",\"osm_type\":\"node\",\"osm_id\":11645867484,\"lat\":\"53.5166310\",\"lon\":\"-2.1804060\",\"category\":\"club\",\"type\":\"sport\",\"place_rank\":30,\"importance\":7.817273212782509e-05,\"addresstype\":\"club\",\"name\":\"Football Club United of Manchester\",\"display_name\":\"Football Club United of Manchester, 330, Lightbowne Road, Moston, Manchester, Greater Manchester, England, M40 0FJ, United Kingdom\",\"address\":{\"club\":\"Football Club United of Manchester\",\"house_number\":\"330\",\"road\":\"Lightbowne Road\",\"suburb\":\"Moston\",\"city\":\"Manchester\",\"ISO3166-2-lvl8\":\"GB-MAN\",\"state_district\":\"Greater Manchester\",\"state\":\"England\",\"ISO3166-2-lvl4\":\"GB-ENG\",\"postcode\":\"M40 0FJ\",\"country\":\"United Kingdom\",\"country_code\":\"gb\"},\"boundingbox\":[\"53.5165810\",\"53.5166810\",\"-2.1804560\",\"-2.1803560\"]}",
+  "fetchedAt": "2026-12-08T05:29:39.976Z"
+}
