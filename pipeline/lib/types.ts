@@ -98,6 +98,11 @@ export interface ClubEnrichment {
   uefaId?: string;
   /** Which logo to show; default: UEFA badge if there is a UEFA id, else Commons. */
   logoSource?: 'uefa' | 'commons' | 'none';
+  /**
+   * Logo shown straight from this https address (from overrides.json), for a club with no freely licensed logo.
+   * Never copied into the repo, like the UEFA badge. Shown unless I chose a logo explicitly in the editor.
+   */
+  logoUrl?: string;
   colors?: ColorInfo;
   /** Main colours of the badge, offered as suggestions in the editor (never shown as club colours). */
   palette?: string[];

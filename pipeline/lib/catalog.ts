@@ -161,6 +161,8 @@ export function buildCatalog({ associations, leagues, clubs: importedClubs, stad
       ...(c.logo ? { logo: c.logo } : {}),
       ...(c.uefaId ? { uefaId: c.uefaId } : {}),
       ...(c.logoSource ? { logoSource: c.logoSource } : {}),
+      // Only https: a typo or a plain http address would be blocked or leak as mixed content.
+      ...(c.logoUrl?.startsWith('https://') ? { logoUrl: c.logoUrl } : {}),
       ...(c.colors ? { colors: c.colors } : {}),
       ...(c.palette ? { palette: c.palette } : {}),
       ...(c.home && c.home !== association ? { home: c.home } : {}),

@@ -65,7 +65,7 @@ export function editorView(c: CatalogClub): Html {
             UEFA badge ${c.uefaId && html`<img src="${uefaBadge(c.uefaId)}" alt="" referrerpolicy="no-referrer">`}</label>
           <label><input type="radio" name="logo" value="commons" ${(!c.uefaId || c.logoSource === 'commons') && c.logo && c.logoSource !== 'none' ? 'checked' : ''} ${c.logo ? '' : 'disabled'}>
             Commons ${c.logo && html`<img src="${import.meta.env.BASE_URL}logos/${c.logo.file}" alt="">`}</label>
-          <label><input type="radio" name="logo" value="none" ${c.logoSource === 'none' || (!c.uefaId && !c.logo) ? 'checked' : ''}> None</label>
+          <label><input type="radio" name="logo" value="none" ${c.logoSource === 'none' || (!c.uefaId && !c.logo && !c.logoUrl) ? 'checked' : ''}> None</label>
         </div>
         <label class="row">UEFA team page or id <input name="uefa" type="text" value="${c.uefaId ?? ''}" placeholder="https://www.uefa.com/nationalassociations/teams/53030--petrolul/"></label>
         ${resetButton('logo', 'Back to automatic')}

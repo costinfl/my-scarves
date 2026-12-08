@@ -15,9 +15,12 @@ const uefaBadge = (id: string) => uefaBadgeUrl(id);
 const uefaTeam = (id: string) => uefaTeamUrl(id);
 
 /** Which logo a club page shows: my choice, else the UEFA badge, else the Commons file. */
-export function logoChoice(c: CatalogClub): 'uefa' | 'commons' | 'none' {
+export function logoChoice(c: CatalogClub): 'uefa' | 'commons' | 'url' | 'none' {
   if (c.logoSource === 'none') return 'none';
   if (c.logoSource === 'commons' && c.logo) return 'commons';
+  if (c.logoSource === 'uefa' && c.uefaId) return 'uefa';
+  // An address I gave by hand beats the automatic choice.
+  if (c.logoUrl) return 'url';
   if (c.uefaId) return 'uefa';
   return c.logo ? 'commons' : 'none';
 }
@@ -34,6 +37,8 @@ function logoImg(c: CatalogClub): Html {
       ${c.logo ? html`data-fallback="${logoUrl(c.logo.file)}"` : ''}>`;
   }
   if (choice === 'commons') return html`<img class="logo" src="${logoUrl(c.logo!.file)}" alt="${c.name} logo">`;
+  // Embedded from the address I gave (a club site), never copied into the repo; hidden if it stops loading.
+  if (choice === 'url') return html`<img class="logo" src="${c.logoUrl!}" alt="${c.name} logo" referrerpolicy="no-referrer">`;
   return html``;
 }
 
@@ -45,6 +50,9 @@ function logoCredit(c: CatalogClub): Html {
   if (choice === 'commons' && c.logo) {
     return html`<p class="muted credit">Logo: <a href="${c.logo.sourceUrl}" rel="noopener" target="_blank">${c.logo.commonsFile}</a>
       ${c.logo.author && `by ${c.logo.author}, `}${c.logo.license}, via Wikimedia Commons</p>`;
+  }
+  if (choice === 'url') {
+    return html`<p class="muted credit">Logo: <a href="${c.logoUrl!}" rel="noopener" target="_blank">${new URL(c.logoUrl!).host}</a>, shown from there; © the club.</p>`;
   }
   return html``;
 }
