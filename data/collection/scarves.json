@@ -7,5 +7,14 @@
     "photos": [
       "gloria-bistrita-1/1.jpg"
     ]
+  },
+  {
+    "id": "fc-gloria-buzau-1",
+    "clubQid": "Q944169",
+    "status": "owned",
+    "type": "supporter",
+    "photos": [
+      "fc-gloria-buzau-1/1.jpg"
+    ]
   }
 ]
